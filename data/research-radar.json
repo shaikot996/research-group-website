@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:42:58.729Z",
+  "updatedAt": "2026-12-09T00:17:00.818Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -733,56 +733,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.06906",
-      "title": "Can open EFT of inflation generate Supermassive primordial black holes?",
-      "authors": [
-        "Sayantan Choudhury",
-        "Soumen Das",
-        "Bharti Kaushik",
-        "Sudhakar Panda"
-      ],
-      "abstract": "A brief period of slow roll inflation can induce a large non-Gaussianity in the inflationary perturbations so that they can form primordial black holes (PBHs). Here we consider an open quantum system description of the inflaton perturbations within the Schwinger--Keldysh open effective field theory. In addition to the inflaton dynamics, the effect of an unobserved environment introduces an additional damping and a random noise to the mode function. The closed system is recovered, with identical sound speed, by erasing the environment. We investigate the effects of two templates, one normalised to a value of $10^{-5}$ (closed curve) and another normalised to $10^{-2}$ (open curve), each with their respective spectral peak at $k\\simeq1.7\\times10^{2}\\,\\mathrm{Mpc}^{-1}$. This is equivalent to SMBH seed masses of $10^{8}\\,M_\\odot$. We then compare these to the CMB, Lyman-$\\alpha$, COBE/FIRAS, FOSSIL, SKA and LISA data. The $\\mu$-distortion constraint currently represents the main probe and the mass range for the Little Red Dot most appropriately corresponds to this. Under Gaussian statistics, the power spectrum yields $\\log_{10}f_{\\rm PBH}\\simeq-62$, well beyond the detectable range. The Hawking lifetime of such black holes is of order $2\\times10^{91}$ years.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.06906",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.07872",
-      "title": "Fate of the Electroweak Vacuum in Standard Model Warm Inflation",
-      "authors": [
-        "Kyohei Mukaida",
-        "Tenta Tsuji",
-        "Hidenaga Watanabe"
-      ],
-      "abstract": "We show that the very dissipation that sustains Standard Model warm inflation can trigger the decay of the electroweak vacuum. One might instead expect the thermal bath to protect the vacuum by giving the Higgs a positive thermal mass. However, dissipation through QCD sphalerons can generate charge asymmetries large enough to induce Bose-Einstein condensation of the Higgs. As the Higgs condenses, it takes up part of the charge, reducing the chemical potential that drives condensation. By evaluating the free energy at fixed charge densities, we show that the Higgs can either run away or become trapped in a local minimum. Tracking the evolution of the Higgs condensate and accounting for thermal tunneling, we exclude part of the parameter space previously allowed by CMB observations. The Higgs condensate in turn modifies inflaton dissipation, potentially altering inflationary predictions such as the scalar spectral index $n_s$.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.07872",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "astro-ph.CO",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.07959",
-      "title": "A Self-Dual Expansion for De Sitter Yang-Mills Wavefunctions",
-      "authors": [
-        "Yu-tin Huang",
-        "Chia-Kai Kuo",
-        "Yohan Liu",
-        "Jiajie Mei"
-      ],
-      "abstract": "We derive a recursive representation of tree-level Yang--Mills wavefunction coefficients in four-dimensional de Sitter space at arbitrary multiplicity and helicity. The result is organized in terms of a double expansion: the first can be viewed as expanding around generalized self-dual solutions, whilst the second is an organization of the latter in terms of an expansion in maximally helicity-violating vertices, a curved-space counterpart of the Cachazo--Svr\\v{c}ek--Witten (CSW) representation.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.07959",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.08122",
       "title": "Polarized lensing and gravitational wave radiation from rational-exponential magnetic black holes",
       "authors": [
@@ -795,203 +745,6 @@
       "url": "https://arxiv.org/abs/2612.08122",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.08191",
-      "title": "Holographic Warm Inflation",
-      "authors": [
-        "Raman Sundrum",
-        "Zhaohui Xu"
-      ],
-      "abstract": "Warm inflation with thermally induced primordial density fluctuations offers an intriguing alternative to standard inflation, yet robust predictions remain theoretically challenging. We show a controlled theory of warm inflation can arise from a strongly interacting thermal bath with a holographic description in 5D. We find a 5D geometry dual to a steady thermal state supported by slow-roll inflation with approximate 4D scale-invariance. We formulate the interacting quantum state without sensitivity to the pre-inflationary past, leading to well-defined cosmological correlators.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.08191",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.08194",
-      "title": "Towards a holographic interpretation of the Weak Gravity Conjecture",
-      "authors": [
-        "Domenico Orlando",
-        "Nicol\\`o Petri"
-      ],
-      "abstract": "We study a non-perturbative formulation of the Weak Gravity Conjecture in Anti-de Sitter space using holography. The starting point is a gravity model with a cosmological constant, coupled to a $U(1)$ gauge field and a charged complex scalar with a quartic potential. In this context, we focus on charged boson stars, which are regular, horizonless gravitational solitons. These solutions are particularly relevant to the Weak Gravity Conjecture because their energy-charge relation encodes the self-binding energy of charged particles in AdS. In the holographic CFT, boson stars describe a condensed phase in which a global $U(1)$ symmetry is spontaneously broken. We show how to derive the effective theory of the associated Goldstone mode from bulk fluctuations around the boson star background. This leads to a direct relation between the Goldstone speed of sound and the self-binding energy of charged states in AdS. As a consequence, the positive-binding condition associated with the Weak Gravity Conjecture turns out to be related to the stability of Goldstone fluctuations in the dual CFT.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.08194",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.08404",
-      "title": "A new family and islands of 9d non-supersymmetric heterotic strings",
-      "authors": [
-        "Yuta Hamada"
-      ],
-      "abstract": "We study non-supersymmetric heterotic string theories in 9d whose internal $\\mathcal N=(0,1)$ SCFT is a product $V\\otimes\\mathcal W$ of a self-dual chiral spin CFT $V$ with $c=31/2$ and an $\\mathcal N=(1,1)$ SCFT $\\mathcal W$ with $(c_L,c_R)=(3/2,3/2)$. Using the classification of $V$ and the list of known $\\mathcal W$ theories, we identify previously unnoticed connected components of tree-level moduli space of the non-supersymmetric heterotic landscape. To be specific, we find one new family and $24$ isolated non-supersymmetric heterotic theories in 9d. All of them contain tachyons at the tree level.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.08404",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.08930",
-      "title": "Hodge points from two-parameter Calabi-Yau motives",
-      "authors": [
-        "Ilia Gaiur",
-        "Vasily Golyshev",
-        "Matt Kerr",
-        "Eric Pichon-Pharabod"
-      ],
-      "abstract": "We prove the splittings of variation of Hodge structure associated to Calabi-Yau operators at certain fibres. The basic mechanism is the intersection of two Hodge divisors: along each divisor a rank-two factor splits from a variation of type $(1,2,2,1)$, and transversality together with infinitesimal Torelli forces the two splittings to be distinct at the intersection. We formulate this criterion and apply it to several Calabi-Yau operators. With this method, we are able to prove that thirteen points of Calabi-Yau operators are Hodge points. Furthermore, we encounter two orphan Calabi-Yau operators which we prove have a Hodge point as well. We finally discuss an example for which numerical evidence indicates the expected splitting but we were unsuccessful in applying our approach.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.08930",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09262",
-      "title": "Early Dark Energy Realization from a Kination-modified Axion Model",
-      "authors": [
-        "V. K. Oikonomou"
-      ],
-      "abstract": "In this work we present a phenomenological model of a $k$-essence deformed axion, which contains non-canonical kinetic terms. The model is engineered in such a way so that primordially and during the inflationary regime, the canonical kinetic term dominates, however during the late stages of the radiation domination era, and prior to matter/radiation equality, the non-canonical kinetic term dominates and in effect the axion develops an early dark energy quintessential phase. We show numerically that this scenario is realized and also we show that depending on the initial conditions and the values of the free parameters, the total equation of state parameter can deform smoothly from its radiation domination value $w_{tot}=1/3$ to either the matter domination value $w_{tot}=0$ or an early quintessential dark energy value, which in turn deforms in an oscillating way to the matter domination value $w_{tot}=0$. Thus this model shows that a phenomenological realization of the axion early dark energy can be achieved with non-canonical kinetic terms, however we did not examine the clustering properties during the EDE deformation and also the effects on the cosmic microwave background radiation, the analysis stays at a qualitative level.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09262",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09433",
-      "title": "Supersymmetric Structure of the Stochastic Stuart-Landau Oscillator",
-      "authors": [
-        "Ojaswini Sharma",
-        "Aradhya Shukla"
-      ],
-      "abstract": "We investigate the stochastic Stuart-Landau oscillator using supersymmetric quantum mechanics within the Fokker-Planck framework. The drift separates into radial relaxation towards the limit cycle and divergence-free rotational motion. A similarity transformation maps the Fokker-Planck equation to an effective Hamiltonian with commuting radial and rotational parts. In the rotationally invariant sector, the radial Hamiltonian admits an exact supersymmetric factorization. Its normalizable zero mode reproduces the stationary probability density, while the partner radial Hamiltonians possess identical positive energy spectra, subject to compatible operator domains. The radial eigenvalues remain unaffected of rotational part of potential. Accordingly, the real parts determine the decay of the probability modes, while the imaginary parts describe their angular oscillations.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09433",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09529",
-      "title": "Graviton Scattering from a D$p$-brane with Background and Internal Fields",
-      "authors": [
-        "Akbar Khadem-Rabbani",
-        "Davoud Kamani"
-      ],
-      "abstract": "In the framework of the bosonic string theory, we investigate the scattering of the graviton state from a static $Dp$-brane. The brane has been dressed with a $U(1)$ internal gauge potential and the Kalb-Ramond background field. We employ the operator formalism and the boundary state method to compute the tree-level scattering amplitude. The resultant amplitude depends on the brane dimension, external momenta, polarization tensors, internal and background fields. The zero-slope limit of the amplitude will also be discussed.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09529",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09538",
-      "title": "Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations",
-      "authors": [
-        "Ping Wang",
-        "Pin Wang",
-        "Jielei Zhang"
-      ],
-      "abstract": "Cosmological constraints on the total neutrino mass depend on the dark-energy model and observational data. This study combines DESI DR2 baryon acoustic oscillation (BAO) and cosmic microwave background (CMB) data with three supernova samples (Pantheon+, Union3, and DES-Dovekie) to constrain seven cosmological models: $\\Lambda$CDM, $w$CDM, and five dynamical dark energy models, namely the Chevallier-Polarski-Linder (CPL), Barboza-Alcaniz (BA), exponential (EXP), Jassal-Bagla-Padmanabhan (JBP), and logarithmic (LOG) models. The 95% upper limits on the total neutrino mass are $0.0683\\sim0.0706\\,\\mathrm{eV}$ for $\\Lambda$CDM and $0.0631\\sim0.0661\\,\\mathrm{eV}$ for $w$CDM. Among the five dynamical dark-energy models, JBP gives the tightest limits, while LOG gives the weakest. Parameter degeneracies are further examined, and the analysis is extended by allowing $N_{\\rm eff}$ to vary and including cosmic-chronometer (CC) data. Adding CC data generally tightens the neutrino mass limits, while allowing $N_{\\rm eff}$ to vary generally weakens them. In an idealized Y5 BAO precision scenario, the upper limit in $\\Lambda$CDM decreases from $0.0683$ to $0.0618\\,\\mathrm{eV}$. The results indicate that neutrino-mass constraints are sensitive to the dark-energy parameterization, the choice of supernova sample, and observational precision.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09538",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09610",
-      "title": "Genus-one mass shift of heavy type IIA string states from quantum M2 brane",
-      "authors": [
-        "Arkady A. Tseytlin"
-      ],
-      "abstract": "M-theory compactified on a circle of small radius $R_{11}= g_s \\sqrt{\\alpha'}$ is expected to reproduce the perturbative expansion of type IIA string theory. To test this relation beyond the sector of BPS states we use the semiclassical approach proposed in arXiv:2408.10070 and arXiv:2503.09360. We compare the 1-loop correction to the energy of an M2 brane wrapped on the 11d circle with the genus-one (torus) mass shift $\\Delta M^2 \\sim g_s^2$ of the corresponding type IIA string state with large quantum numbers. For an M2 brane that corresponds to a generic classical string solution we derive the leading, order $R_{11}^2 = g_s^2 \\alpha'$, term in the 1-loop M2 brane effective action. It is a local functional that is quartic in the second fundamental form of the string world sheet. For the circular string with two equal spins $J_1=J_2=J$ it gives $\\alpha'\\Delta M^2=-4\\zeta(2)\\, g_s^2 J^{-1}$ at small $g_s$ and large $J$, where $\\zeta(2) =\\sum_{n=1}^\\infty n^{-2}$ comes from the sum over the KK modes. On the string side, the torus two-point function at large $J$ is expected to be dominated by the \"collision\" region, where the two vertex operators approach each other. This region reproduces precisely the same expression, with $\\zeta(2)=\\frac{\\pi^2}{6}$ arising from the volume of the fundamental domain of the modular group. This is supported by the numerical evaluation of the modular integral up to $J\\sim 10^2$. The same agreement is found for the string with winding and for the string with two unequal spins, with the collision contribution having the same universal form as the M2 brane functional. This form may be interpreted as a local term induced by a handle operator inserted on the tree-level world sheet of a string of large size.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09610",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.09887",
-      "title": "The $U(1)$ gauge interaction in a 4D unitary quantum field theory cannot be asymptotically safe",
-      "authors": [
-        "Sorato Nagao",
-        "Hiroshi Suzuki"
-      ],
-      "abstract": "We show that, in four-dimensional (4D) $U(1)$ gauge theory, the gauge coupling cannot be relevant at any fixed point of the Wilsonian renormalization group flow whose continuum limit is unitary (reflection positive); there, the gauge coupling is either irrelevant or marginally irrelevant. The proof uses the gradient flow exact renormalization group, in which the Becchi--Rouet--Stora--Tyutin or gauge symmetry takes a particularly simple form and the flow of the gauge coupling is fixed entirely by the anomalous dimension~$\\gamma_A$ of the gauge field. Reflection positivity at the fixed point then gives $\\gamma_A^*\\geq0$, with equality only when the gauge field is free (in~$D$ dimensions, the inequality is generalized to~$\\gamma_A^*\\geq-\\epsilon$, where $\\epsilon:=(4-D)/2$). No particular form or truncation of the Wilson action is assumed. This result rules out attempts to render the $U(1)$ gauge interaction asymptotically safe by supplementing the minimal coupling with other gauge-invariant interactions, as long as unitarity is maintained. Since the argument relies on the field strength being a physical, gauge-invariant operator, it does not apply when gravity is dynamical at the fixed point. In the leading large-$N_f$ approximation, quantum electrodynamics with the Pauli term possesses a nontrivial fixed point at which the gauge coupling is relevant. At this fixed point, however, $\\gamma_A^*=-1$, and the theory is nonunitary. This fixed point thus provides an explicit example of a nonunitary scale-invariant theory in 4D.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.09887",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.10002",
-      "title": "Probing reheating temperature in non-thermal leptogenesis from inflaton decay",
-      "authors": [
-        "Xinyi Zhang"
-      ],
-      "abstract": "Non-thermal leptogenesis via direct inflaton couplings to right-handed neutrinos (RHNs) naturally connects inflation, baryogenesis, and neutrino physics, offering a minimal framework for describing the early history of the universe. In this work, we extend our previous studies to include contributions from all three generations of RHNs, as is generally necessary in the absence of significant washout. We systematically classify the possible decay scenarios, analyze the corresponding cosmological evolution, and derive analytical expressions for the resulting baryon yields. We demonstrate that compatibility with neutrino oscillation data excludes both the fully delayed-decay scenario and the mixed-decay scenario involving two delayed RHNs and one promptly decaying RHN, even before requiring agreement with the observed baryon yield. For the remaining viable scenarios, we determine the allowed ranges of the reheating temperature through numerical optimization and identify the physical constraints governing their boundaries. We find substantial differences in the viable parameter space compared with the single-generation treatment, highlighting the importance of accounting for contributions from all three RHN generations. These results are obtained without specifying a particular inflationary potential or neutrino flavor model. Our findings establish a direct connection between neutrino oscillation observables and the cosmological evolution underlying non-thermal leptogenesis, providing a more realistic, phenomenologically consistent, and predictive framework that can be further tested through future cosmological observations and neutrino experiments.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.10002",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.10254",
-      "title": "Spontaneous CP Violation in Split Supersymmetry",
-      "authors": [
-        "Shihwen Hor",
-        "Fangchao Liu",
-        "Yuichiro Nakai",
-        "Hajime Otsuka"
-      ],
-      "abstract": "We present a supersymmetric framework to solve the strong CP problem via spontaneous CP violation. A $U(1)$ horizontal symmetry ensures that the determinant of the quark mass matrices remains real while allowing a nonzero Cabibbo-Kobayashi-Maskawa (CKM) phase. Supersymmetry (SUSY) protects the strong CP phase from radiative corrections by virtue of the non-renormalization theorem. However, SUSY breaking reintroduces potentially dangerous corrections through flavor-violating soft terms and anomaly mediation. To address this challenge, we consider split SUSY realized in a five-dimensional no-scale supergravity model with Scherk-Schwarz SUSY breaking. The resulting mass hierarchy between heavy scalar superpartners and relatively light gauginos and higgsinos suppresses radiative corrections to the strong CP phase, while the no-scale structure suppresses potentially dangerous contributions from anomaly mediation. We further examine higher-dimensional operators involving the CP-violating fields and derive constraints on their vacuum expectation values. We demonstrate that the strong CP phase can remain below the experimental bound while accommodating the observed CKM phase and a phenomenologically viable supersymmetric spectrum.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.10254",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.10554",
-      "title": "The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds",
-      "authors": [
-        "Taushif Ahmed",
-        "Sumit Banik",
-        "Syed Mehedi Hasan"
-      ],
-      "abstract": "The primordial trispectrum probes particle self-interactions during inflation. Using Feynman integration techniques, we compute the contact and exchange trispectra of quasi-single-field inflation, exact in the momenta, at the conformally coupled mass in the weak-mixing limit. We express both as multiple polylogarithms, with uniform transcendental weights set by the number of interactions that break conformal symmetry. Fitting the exact finite-mixing contact template to Planck data, we constrain the quartic self-coupling to $|\\lambda|<0.13$ at $95\\%$ CL for $m=\\rho=H$, about sixteen times tighter than the current bound. We estimate that cubic exchange relaxes this limit to $0.14$. Finally, we derive, for the first time, the ratio of the oscillation amplitude of the collapsed trispectrum to the square of the squeezed bispectrum, in closed form for any mixing.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.10554",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1010,6 +763,39 @@
       "url": "https://arxiv.org/abs/2612.11708",
       "category": "Mathematics",
       "primaryCategory": "math.FA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.11700",
+      "title": "de Sitter Quantum Gravity from Observer Bootstrap",
+      "authors": [
+        "Chethan Krishnan"
+      ],
+      "abstract": "We propose a nonperturbative approach to $2+1$-dimensional de Sitter quantum gravity that takes the (analytically continued) Virasoro gluing skeleton as the fundamental object, rather than individual CFTs. This provides a framework for holographic theories naturally formulated in terms of closed Wilson networks representing observers and their interactions, rather than boundary duals. The observer spectrum, couplings and a microscopic torus vacuum closing are to be bootstrapped by imposing gluing consistency, including associativity of observer interactions and compatibility of spherical and torus gluings. A discrete CRT involution relates the two chiral sectors, and together with a bilinear gluing reversal, defines the network adjoint used to impose positivity across $S^2$ cuts in $S^3$. Any solution satisfying the gluing and positivity conditions admits a quantum interpretation in terms of physical preparations and relational probabilities, without a preferred global time. For a macroscopic observer unknot in $S^3$, an $effective$ vacuum-closing prescription yields a semiclassical sphere amplitude, linking entanglement across the horizon to a count of microscopic states compatible with a fixed macroscopic geometry. For empty de Sitter space, its logarithm leads to the Gibbons-Hawking entropy as well as the $-3\\log S_{\\rm dS}$ correction. The same prescription also reproduces the results for conical defects. The sphere amplitude is manifestly non-negative and does not suffer from the phase ambiguity associated to the conformal mode in Euclidean gravity. Our approach suggests that the (macroscopic) Hartle-Hawking wave function describes an ensemble of microscopic states. The analytically continued gluing idea has natural generalizations to higher dimensional de Sitter, with conformal BF theory playing the role of the bootstrap skeleton, as suggested in arXiv:2610.03652.",
+      "published": "2026-12-07T18:57:18.000Z",
+      "url": "https://arxiv.org/abs/2612.11700",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.11696",
+      "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+      "authors": [
+        "Aurora Abbondanza",
+        "Arnab Dhani",
+        "Diganta Bandopadhyay",
+        "Lorenzo Pompili",
+        "Alessandra Buonanno",
+        "Jonathan Gair"
+      ],
+      "abstract": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model inaccuracy, using the difference between two quasicircular models (SEOBNRv5PHM and IMRPhenomTPHM) as a proxy, and missing physics, recovering eccentric SEOBNRv5EHM signals with the same model at zero eccentricity. We extend the analysis to a wider parameter space with a semianalytic likelihood optimization, giving the residual SNR ($ρ_{\\rm res}$), and a Fisher-matrix analysis, each validated against Bayesian results. Both sources of error can significantly bias intrinsic and extrinsic parameters and make the posterior favor the sky position reflected about the detector plane, misleading electromagnetic follow-up. Waveform-model differences leave a $ρ_{\\rm res}$ of up to 15% of the injected SNR (mass ratio $q=4$, large positive primary and negative secondary spin), and a wrong sky mode is selected in up to ~40% of the spin configurations. Neglecting an eccentricity of $e = 0.1$ at a reference frequency of $10^{-4}$ Hz already significantly biases the intrinsic parameters and makes the posterior marginally favor the reflected sky mode. At $e = 0.5$, the fractional residual SNR reaches $\\gtrsim 16$%, and for eccentricities between 0.01 and 0.5 the reflected sky mode is preferred in ~55% to over 80% of the configurations, depending on the spins. High-mass MBHBs require more accurate waveform models, the inclusion of eccentricity, and inference strategies that explore all sky modes.",
+      "published": "2026-12-07T18:55:30.000Z",
+      "url": "https://arxiv.org/abs/2612.11696",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1046,6 +832,40 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.11501",
+      "title": "$\\mathcal{N}=2$ supersymmetry on manifolds with boundary: Projectors and chiral density formulae",
+      "authors": [
+        "Alfredo González Lezcano",
+        "Imtak Jeon"
+      ],
+      "abstract": "We study rigid $\\mathcal{N}=2$ supersymmetric theories on four-dimensional manifolds with boundary. Starting from a family of algebraic boundary projectors, we construct the associated supersymmetric bulk-plus-boundary actions on a flat half-space and investigate the applicability of these projectors to curved backgrounds. We show that these algebraic projectors are generally not compatible with the Killing spinor equations on curved backgrounds, even though particular Killing spinors may satisfy the boundary projection. To overcome this limitation, we develop a construction of geometry-dependent, Killing-spinor-compatible projectors such that the projection of any bulk Killing spinor remains a solution of the Killing spinor equations. Using these projectors, we construct supersymmetric bulk-plus-boundary completions of the $\\mathcal{N}=2$ chiral density formula on a class of Euclidean Weyl multiplet backgrounds. Our examples include an $S^4$ cap, Euclidean $\\mathrm{AdS}_4$, and Euclidean $\\mathrm{AdS}_2 \\times S^2$, with boundaries at general latitudes or finite radial cutoffs. The resulting actions preserve off-shell supersymmetry without imposing boundary conditions on the fields.",
+      "published": "2026-12-07T17:06:04.000Z",
+      "url": "https://arxiv.org/abs/2612.11501",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.11475",
+      "title": "Dark matter as an isopartner of normal matter",
+      "authors": [
+        "Chems eddine Merabet",
+        "Nabil Baouche",
+        "Amine Ahriche",
+        "Phung Van Dong",
+        "Nguyen Huy Thao",
+        "Van Que Tran"
+      ],
+      "abstract": "According to weak isospin symmetry, each fermion belongs to a left-handed doublet, whereas the corresponding right-handed fermions are singlets. We propose a new isospin symmetry, denoted by $SU(2)_{H}$, under which each right-handed fermion is paired with a new isopartner that may belong to the dark sector. We demonstrate that $SU(2)_H$ unifies dark matter and ordinary matter within common multiplets, thereby extending the ordinary matter sector to include a dark sector. We assume that each new dark-sector particle carries a dark charge $D=\\pm 1$, while ordinary standard model fields carry $D=0$. Since $D$ neither commutes nor closes algebraically with the $SU(2)_{H}$ generators, the gauge structure requires an additional Abelian charge, which we call the superdark charge. After gauge symmetry breaking, a residual dark parity, $P_{D}=(-1)^{D}$, remains conserved and stabilizes a dark matter candidate. Furthermore, the framework accommodates small neutrino masses via an inverse seesaw mechanism once sterile fermions are included. We analyze the gauge-boson sector, taking kinetic mixing into account, and diagonalize the scalar sector. Finally, we constrain the model using precision electroweak measurements, dark matter searches, and collider data. The observed relic abundance is obtained through resonant annihilation via the new Higgs boson $H_1$ or the new neutral gauge bosons $Z_{2,3}$; together with the LHC dilepton bound, this confines the $SU(2)_H$ breaking scale to $12.6~\\mathrm{TeV}\\lesssimω\\lesssim 20.5$~TeV in a benchmark scenario, a range that will be largely probed at the high-luminosity LHC.",
+      "published": "2026-12-07T16:56:26.000Z",
+      "url": "https://arxiv.org/abs/2612.11475",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.11432",
       "title": "Witnessing particle entanglement through continuous variable mode correlations",
       "authors": [
@@ -1060,6 +880,40 @@
       "url": "https://arxiv.org/abs/2612.11432",
       "category": "Quantum Information",
       "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.11403",
+      "title": "The Threshold for Primordial Black Hole Formation: Acoustic Response and Shape Parameters",
+      "authors": [
+        "Ilia Musco",
+        "Antonio Riotto"
+      ],
+      "abstract": "In a radiation dominated universe the linear gravitational potential is the uniform volume average of its primordial value within a sphere whose radius is the sound horizon. This simple real-space picture retains the full wavelength dependence and allows us to follow the linear acoustic response of the overdensities that give rise to primordial black holes, relating this response to the geometry of their initial compaction profiles. Using numerical threshold sequences, we show that, although the critical peak compaction depends mainly on the peak-curvature parameter $α$, the critical interior mean can depart substantially from the commonly adopted value $\\simeq0.4$, the so-called \"universal threshold\" in the literature. We characterize these geometrical differences through two further shape parameters, the interior contrast $η$ and the curvature $α_{\\mathrm{av}}$ at the maximum of the averaged compaction, studying their role in the linear acoustic response. We then provide a simple one-parameter threshold fit, improving the accuracy of previous analytic estimates and updating the prescription for representative profiles built from the cosmological power spectrum by incorporating the additional shape parameters. A three-parameter calibration reproduces the thresholds of the families studied to within about one per cent. Together, these results relate the dominant and residual profile dependence of the primordial black hole threshold to the geometry and linear acoustic response of the initial perturbation.",
+      "published": "2026-12-07T16:20:21.000Z",
+      "url": "https://arxiv.org/abs/2612.11403",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.06295",
+      "title": "A Landscape from a Polytope: One Million Candidate de Sitter Vacua",
+      "authors": [
+        "Federico Compagnin",
+        "Nate MacFadden",
+        "Liam McAllister",
+        "Jakob Moritz",
+        "Richard Nally",
+        "Andreas Schachner"
+      ],
+      "abstract": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. First, we confront the issue of Dirac quantization of three-form flux, following an observation of Frey and Polchinski: in many cases, type IIB compactifications with odd-integer flux quanta are inconsistent, unless exotic orientifold planes cancel the anomaly. This mod 2 obstruction presents a significant restriction on the flux landscape. We overcome the obstruction in a novel way, by devising compensator bundles on seven-branes, whose twists cancel the anomaly induced by odd flux quanta. We then construct Calabi-Yau orientifolds and choose quantized fluxes whose anomalies we cancel with specific $\\mathrm{PSO}(8)$ compensator bundles on a divisor hosting four D7-branes and an O7-plane. Next, we present a new and more general ansatz for perturbatively flat vacua, which yields landscapes of nearly degenerate flux vacua whose observables exhibit microscopic relative spacing. Combining these tools, we construct configurations that each include a Klebanov-Strassler throat containing an anti-D3-brane. The supersymmetry-breaking energy of the anti-D3-brane, computed at leading order in $α'$, causes an uplift to a metastable de Sitter vacuum. The 't Hooft coupling $g_s M$, which measures control of the $α'$ expansion, is as large as $g_s M\\approx 3.45$ in our examples. This work provides a new foundation for part of the type IIB landscape.",
+      "published": "2026-12-03T18:56:55.000Z",
+      "url": "https://arxiv.org/abs/2612.06295",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1117,6 +971,22 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.10894",
+      "title": "Nearly Power-law Inflation: Reviving Power-law Inflation elegantly",
+      "authors": [
+        "Suratna Das",
+        "Debadyuiti Ghosh",
+        "Sanil Unnikrishnan"
+      ],
+      "abstract": "Power-law inflation, an alternative to de Sitter inflation, has always been kept away from the limelight primarily because of its inherent graceful exit problem. Though a pure de Sitter evolution has the same drawback, it has been streamlined by adapting to a quasi-de Sitter evolution. In the same spirit, we propose {\\it Nearly Power-law Inflation}, where a time-dependent (decreasing) power-law exponent gradually slows down the accelerated expansion that eventually leads to graceful exit naturally. Such a time-dependent power-law exponent results from an ansatz that we propose on the first Hubble slow-roll parameter. One of the attractive features of Power-law Inflation is that its background quantities are exactly solvable analytically (unlike the case for quasi-de Sitter inflation where the analytical results are slow-roll approximated). Nearly Power-law Inflation, too, retains the same feature. The vanilla {\\it Nearly Power-law Inflation}, just like Power-law inflation, yields too large tensor-to-scalar ratio to be in tune with observations. However, it can be made compatible with present data by going beyond the canonical inflaton dynamics (e.g., non-minimal coupling, or non-canonical kinetic terms, or even dissipation of the inflaton field) without hampering the exact solvability feature of {\\it Nearly Power-law Inflation}. Such modifications to the inflaton dynamics are routinely done in standard quasi-de Sitter inflation to bring down large tensor-to-scalar ratios.",
+      "published": "2026-12-07T11:52:29.000Z",
+      "url": "https://arxiv.org/abs/2612.10894",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.10810",
       "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search",
       "authors": [
@@ -1157,6 +1027,22 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.10554",
+      "title": "The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds",
+      "authors": [
+        "Taushif Ahmed",
+        "Sumit Banik",
+        "Syed Mehedi Hasan"
+      ],
+      "abstract": "The primordial trispectrum probes particle self-interactions during inflation. Using Feynman integration techniques, we compute the contact and exchange trispectra of quasi-single-field inflation, exact in the momenta, at the conformally coupled mass in the weak-mixing limit. We express both as multiple polylogarithms, with uniform transcendental weights set by the number of interactions that break conformal symmetry. Fitting the exact finite-mixing contact template to Planck data, we constrain the quartic self-coupling to $|λ|<0.13$ at $95\\%$ CL for $m=ρ=H$, about sixteen times tighter than the current bound. We estimate that cubic exchange relaxes this limit to $0.14$. Finally, we derive, for the first time, the ratio of the oscillation amplitude of the collapsed trispectrum to the square of the squeezed bispectrum, in closed form for any mixing.",
+      "published": "2026-12-07T07:54:50.000Z",
+      "url": "https://arxiv.org/abs/2612.10554",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.10469",
       "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",
       "authors": [
@@ -1185,6 +1071,23 @@
       "url": "https://arxiv.org/abs/2612.10265",
       "category": "Quantum Information",
       "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.10254",
+      "title": "Spontaneous CP Violation in Split Supersymmetry",
+      "authors": [
+        "Shihwen Hor",
+        "Fangchao Liu",
+        "Yuichiro Nakai",
+        "Hajime Otsuka"
+      ],
+      "abstract": "We present a supersymmetric framework to solve the strong CP problem via spontaneous CP violation. A $U(1)$ horizontal symmetry ensures that the determinant of the quark mass matrices remains real while allowing a nonzero Cabibbo-Kobayashi-Maskawa (CKM) phase. Supersymmetry (SUSY) protects the strong CP phase from radiative corrections by virtue of the non-renormalization theorem. However, SUSY breaking reintroduces potentially dangerous corrections through flavor-violating soft terms and anomaly mediation. To address this challenge, we consider split SUSY realized in a five-dimensional no-scale supergravity model with Scherk-Schwarz SUSY breaking. The resulting mass hierarchy between heavy scalar superpartners and relatively light gauginos and higgsinos suppresses radiative corrections to the strong CP phase, while the no-scale structure suppresses potentially dangerous contributions from anomaly mediation. We further examine higher-dimensional operators involving the CP-violating fields and derive constraints on their vacuum expectation values. We demonstrate that the strong CP phase can remain below the experimental bound while accommodating the observed CKM phase and a phenomenologically viable supersymmetric spectrum.",
+      "published": "2026-12-07T03:17:23.000Z",
+      "url": "https://arxiv.org/abs/2612.10254",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1222,6 +1125,95 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.10002",
+      "title": "Probing reheating temperature in non-thermal leptogenesis from inflaton decay",
+      "authors": [
+        "Xinyi Zhang"
+      ],
+      "abstract": "Non-thermal leptogenesis via direct inflaton couplings to right-handed neutrinos (RHNs) naturally connects inflation, baryogenesis, and neutrino physics, offering a minimal framework for describing the early history of the universe. In this work, we extend our previous studies to include contributions from all three generations of RHNs, as is generally necessary in the absence of significant washout. We systematically classify the possible decay scenarios, analyze the corresponding cosmological evolution, and derive analytical expressions for the resulting baryon yields. We demonstrate that compatibility with neutrino oscillation data excludes both the fully delayed-decay scenario and the mixed-decay scenario involving two delayed RHNs and one promptly decaying RHN, even before requiring agreement with the observed baryon yield. For the remaining viable scenarios, we determine the allowed ranges of the reheating temperature through numerical optimization and identify the physical constraints governing their boundaries. We find substantial differences in the viable parameter space compared with the single-generation treatment, highlighting the importance of accounting for contributions from all three RHN generations. These results are obtained without specifying a particular inflationary potential or neutrino flavor model. Our findings establish a direct connection between neutrino oscillation observables and the cosmological evolution underlying non-thermal leptogenesis, providing a more realistic, phenomenologically consistent, and predictive framework that can be further tested through future cosmological observations and neutrino experiments.",
+      "published": "2026-12-06T20:26:09.000Z",
+      "url": "https://arxiv.org/abs/2612.10002",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.09887",
+      "title": "The $U(1)$ gauge interaction in a 4D unitary quantum field theory cannot be asymptotically safe",
+      "authors": [
+        "Sorato Nagao",
+        "Hiroshi Suzuki"
+      ],
+      "abstract": "We show that, in four-dimensional (4D) $U(1)$ gauge theory, the gauge coupling cannot be relevant at any fixed point of the Wilsonian renormalization group flow whose continuum limit is unitary (reflection positive); there, the gauge coupling is either irrelevant or marginally irrelevant. The proof uses the gradient flow exact renormalization group, in which the Becchi--Rouet--Stora--Tyutin or gauge symmetry takes a particularly simple form and the flow of the gauge coupling is fixed entirely by the anomalous dimension~$γ_A$ of the gauge field. Reflection positivity at the fixed point then gives $γ_A^*\\geq0$, with equality only when the gauge field is free (in~$D$ dimensions, the inequality is generalized to~$γ_A^*\\geq-ε$, where $ε:=(4-D)/2$). No particular form or truncation of the Wilson action is assumed. This result rules out attempts to render the $U(1)$ gauge interaction asymptotically safe by supplementing the minimal coupling with other gauge-invariant interactions, as long as unitarity is maintained. Since the argument relies on the field strength being a physical, gauge-invariant operator, it does not apply when gravity is dynamical at the fixed point. In the leading large-$N_f$ approximation, quantum electrodynamics with the Pauli term possesses a nontrivial fixed point at which the gauge coupling is relevant. At this fixed point, however, $γ_A^*=-1$, and the theory is nonunitary. This fixed point thus provides an explicit example of a nonunitary scale-invariant theory in 4D.",
+      "published": "2026-12-06T17:13:57.000Z",
+      "url": "https://arxiv.org/abs/2612.09887",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.04496",
+      "title": "Primordial Black Holes and Fading Dark Sector in the DESI Era",
+      "authors": [
+        "Luis A. Anchordoqui",
+        "Dieter Lüst"
+      ],
+      "abstract": "The dark dimension scenario connects the observed smallness of dark energy to the existence of a mesoscopic extra spatial dimension of micron size. Within this framework, the cosmological drift of a quintessence field dynamically expands the extra dimension, inducing an exponential coupling between dark matter and dark energy (a model dubbed the fading dark sector) that naturally accounts for the apparent phantom-like dark energy behavior favored by recent DESI observations. While Kaluza--Klein (KK) towers have been invoked as the primary dark matter candidates, herein we demonstrate that five-dimensional primordial black holes (PBHs) with Schwarzschild radii smaller than a micron offer a compelling alternative, because their four-dimensional Einstein-frame mass inherits a direct exponential coupling to the rolling radion. By considering a low reheating temperature of roughly $6~{\\rm MeV}$, thermal freeze-in of bulk graviton states is sufficiently suppressed so that PBHs dominate the dark matter abundance. We show that this PBH-quintessence coupled dark sector successfully reproduces DESI's fading dark matter cosmology without relying on rapid KK tower cascades, and remains fully consistent with all current astrophysical, cosmological, and short-range fifth-force bounds for a compactification radius of $R \\sim 0.1~μ{\\rm m}$.",
+      "published": "2026-12-02T19:00:03.000Z",
+      "url": "https://arxiv.org/abs/2612.04496",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.09610",
+      "title": "Genus-one mass shift of heavy type IIA string states from quantum M2 brane",
+      "authors": [
+        "Arkady A. Tseytlin"
+      ],
+      "abstract": "M-theory compactified on a circle of small radius $R_{11}= g_s \\sqrt{α'}$ is expected to reproduce the perturbative expansion of type IIA string theory. To test this relation beyond the sector of BPS states we use the semiclassical approach proposed in arXiv:2408.10070 and arXiv:2503.09360. We compare the 1-loop correction to the energy of an M2 brane wrapped on the 11d circle with the genus-one (torus) mass shift $ΔM^2 \\sim g_s^2$ of the corresponding type IIA string state with large quantum numbers. For an M2 brane that corresponds to a generic classical string solution we derive the leading, order $R_{11}^2 = g_s^2 α'$, term in the 1-loop M2 brane effective action. It is a local functional that is quartic in the second fundamental form of the string world sheet. For the circular string with two equal spins $J_1=J_2=J$ it gives $α'ΔM^2=-4ζ(2)\\, g_s^2 J^{-1}$ at small $g_s$ and large $J$, where $ζ(2) =\\sum_{n=1}^\\infty n^{-2}$ comes from the sum over the KK modes. On the string side, the torus two-point function at large $J$ is expected to be dominated by the \"collision\" region, where the two vertex operators approach each other. This region reproduces precisely the same expression, with $ζ(2)=\\frac{π^2}{6}$ arising from the volume of the fundamental domain of the modular group. This is supported by the numerical evaluation of the modular integral up to $J\\sim 10^2$. The same agreement is found for the string with winding and for the string with two unequal spins, with the collision contribution having the same universal form as the M2 brane functional. This form may be interpreted as a local term induced by a handle operator inserted on the tree-level world sheet of a string of large size.",
+      "published": "2026-12-06T10:49:42.000Z",
+      "url": "https://arxiv.org/abs/2612.09610",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.09538",
+      "title": "Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations",
+      "authors": [
+        "Ping Wang",
+        "Pin Wang",
+        "Jielei Zhang"
+      ],
+      "abstract": "Cosmological constraints on the total neutrino mass depend on the dark-energy model and observational data. This study combines DESI DR2 baryon acoustic oscillation (BAO) and cosmic microwave background (CMB) data with three supernova samples (Pantheon+, Union3, and DES-Dovekie) to constrain seven cosmological models: $Λ$CDM, $w$CDM, and five dynamical dark energy models, namely the Chevallier-Polarski-Linder (CPL), Barboza-Alcaniz (BA), exponential (EXP), Jassal-Bagla-Padmanabhan (JBP), and logarithmic (LOG) models. The 95% upper limits on the total neutrino mass are $0.0683\\sim0.0706\\,\\mathrm{eV}$ for $Λ$CDM and $0.0631\\sim0.0661\\,\\mathrm{eV}$ for $w$CDM. Among the five dynamical dark-energy models, JBP gives the tightest limits, while LOG gives the weakest. Parameter degeneracies are further examined, and the analysis is extended by allowing $N_{\\rm eff}$ to vary and including cosmic-chronometer (CC) data. Adding CC data generally tightens the neutrino mass limits, while allowing $N_{\\rm eff}$ to vary generally weakens them. In an idealized Y5 BAO precision scenario, the upper limit in $Λ$CDM decreases from $0.0683$ to $0.0618\\,\\mathrm{eV}$. The results indicate that neutrino-mass constraints are sensitive to the dark-energy parameterization, the choice of supernova sample, and observational precision.",
+      "published": "2026-12-06T09:10:32.000Z",
+      "url": "https://arxiv.org/abs/2612.09538",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.09529",
+      "title": "Graviton Scattering from a D$p$-brane with Background and Internal Fields",
+      "authors": [
+        "Akbar Khadem-Rabbani",
+        "Davoud Kamani"
+      ],
+      "abstract": "In the framework of the bosonic string theory, we investigate the scattering of the graviton state from a static $Dp$-brane. The brane has been dressed with a $U(1)$ internal gauge potential and the Kalb-Ramond background field. We employ the operator formalism and the boundary state method to compute the tree-level scattering amplitude. The resultant amplitude depends on the brane dimension, external momenta, polarization tensors, internal and background fields. The zero-slope limit of the amplitude will also be discussed.",
+      "published": "2026-12-06T08:56:52.000Z",
+      "url": "https://arxiv.org/abs/2612.09529",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.09443",
       "title": "Representations of quantum cluster algebras via branes and mirror symmetry",
       "authors": [
@@ -1237,17 +1229,17 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.08798",
-      "title": "Barrier-Safe Poisson Integrators for Collision Avoidance via Symplectic Realizations",
+      "id": "2612.09433",
+      "title": "Supersymmetric Structure of the Stochastic Stuart-Landau Oscillator",
       "authors": [
-        "David Mart\\'in de Diego",
-        "Miguel Vaquero"
+        "Ojaswini Sharma",
+        "Aradhya Shukla"
       ],
-      "abstract": "Obstacle avoidance in Hamiltonian systems is often enforced by modifying the Hamiltonian, projecting the computed state, or altering the equations of motion. We instead encode a regular barrier function $b$, where $b>0$ is the safe zone, directly into the Poisson geometry. Using a Riemannian splitting into normal and tangential directions, we construct a smooth $b$-Poisson tensor on a cotangent bundle for which every Hamiltonian flow satisfies $\\dot b=b\\,a_H$ near the obstacle boundary, for $a_H$ described in the text. Consequently, each connected component of $\\{b\\neq0\\}$, and in particular the safe region $\\{b>0\\}$, is invariant independently of the Hamiltonian. At the discrete level, we build on the Karasev--Hamilton--Jacobi framework of Cabrera, Mart\\in de Diego, and Vaquero https://arxiv.org/abs/2409.04342 to construct a method that is exactly safe and preserves the Poisson geometry to any prescribed finite order $n$. The construction extends to disjoint neighborhoods of obstacle boundaries, and numerical experiments confirm the predicted orders and demonstrate the prevention of barrier crossings.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2612.08798",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
+      "abstract": "We investigate the stochastic Stuart-Landau oscillator using supersymmetric quantum mechanics within the Fokker-Planck framework. The drift separates into radial relaxation towards the limit cycle and divergence-free rotational motion. A similarity transformation maps the Fokker-Planck equation to an effective Hamiltonian with commuting radial and rotational parts. In the rotationally invariant sector, the radial Hamiltonian admits an exact supersymmetric factorization. Its normalizable zero mode reproduces the stationary probability density, while the partner radial Hamiltonians possess identical positive energy spectra, subject to compatible operator domains. The radial eigenvalues remain unaffected of rotational part of potential. Accordingly, the real parts determine the decay of the probability modes, while the imaginary parts describe their angular oscillations.",
+      "published": "2026-12-06T06:12:47.000Z",
+      "url": "https://arxiv.org/abs/2612.09433",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1513,6 +1505,21 @@
       "url": "https://arxiv.org/abs/2612.05119",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.08798",
+      "title": "Barrier-Safe Poisson Integrators for Collision Avoidance via Symplectic Realizations",
+      "authors": [
+        "David Martín de Diego",
+        "Miguel Vaquero"
+      ],
+      "abstract": "Obstacle avoidance in Hamiltonian systems is often enforced by modifying the Hamiltonian, projecting the computed state, or altering the equations of motion. We instead encode a regular barrier function $b$, where $b>0$ is the safe zone, directly into the Poisson geometry. Using a Riemannian splitting into normal and tangential directions, we construct a smooth $b$-Poisson tensor on a cotangent bundle for which every Hamiltonian flow satisfies $\\dot b=b\\,a_H$ near the obstacle boundary, for $a_H$ described in the text. Consequently, each connected component of $\\{b\\neq0\\}$, and in particular the safe region $\\{b>0\\}$, is invariant independently of the Hamiltonian. At the discrete level, we build on the Karasev--Hamilton--Jacobi framework of Cabrera, Mart\\in de Diego, and Vaquero https://arxiv.org/abs/2409.04342 to construct a method that is exactly safe and preserves the Poisson geometry to any prescribed finite order $n$. The construction extends to disjoint neighborhoods of obstacle boundaries, and numerical experiments confirm the predicted orders and demonstrate the prevention of barrier crossings.",
+      "published": "2026-12-05T11:26:40.000Z",
+      "url": "https://arxiv.org/abs/2612.08798",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
