@@ -1,10 +1,158 @@
 {
-  "updatedAt": "2026-12-09T04:18:09.131Z",
+  "updatedAt": "2026-12-09T12:45:25.604Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
   ],
   "papers": [
+    {
+      "id": "2612.13696",
+      "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+      "authors": [
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
+      ],
+      "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket their evolution between free streaming and instant thermalisation. We reconstruct the curvature power spectrum as a broken power law and compute the abundance of primordial black holes, comparing each nucleation history, at the scale where its compaction peaks, with a threshold set by the shape of its profile.",
+      "published": "2026-12-08T18:59:35.000Z",
+      "url": "https://arxiv.org/abs/2612.13696",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13695",
+      "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+      "authors": [
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
+      ],
+      "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ around the electroweak scale.",
+      "published": "2026-12-08T18:59:28.000Z",
+      "url": "https://arxiv.org/abs/2612.13695",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13691",
+      "title": "Static systems with many black holes and positive cosmological constant",
+      "authors": [
+        "Stephen McCormick"
+      ],
+      "abstract": "We construct static vacuum spacetimes with positive cosmological constant that contain any number of non-degenerate black holes inside a cosmological horizon. In particular, we show that static black hole uniqueness fails in the case of a positive cosmological constant. In de Sitter space, any number of small black holes with arbitrary mass ratios can be placed on a line through the centre of the static patch, with their mutual attraction balanced by the cosmological expansion. The black holes are of small mass since the argument is a gluing construction, and it relies on the infinitesimal rigidity of Schwarzschild--de Sitter among axially symmetric static deformations with fixed surface gravities. Using the same construction, we also obtain static solutions with one large black hole and many small ones, by gluing small black holes into a sub-extremal Schwarzschild--de Sitter solution.",
+      "published": "2026-12-08T18:58:46.000Z",
+      "url": "https://arxiv.org/abs/2612.13691",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13688",
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "authors": [
+        "Sylvain Marsat"
+      ],
+      "abstract": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the simple case of spin-aligned, quasi-circular systems, including a limited set of higher harmonics in the waveforms. We inject numerical relativity (NR) surrogate waveforms taken as a reference and recover with various state-of-the art Fourier-domain waveform templates.. We use both Bayesian parameter esimation and approximate estimations of the biases. Significant biases are found to be common with the waveform templates tested, with a strong dependency on total mass, heavier systems being more merger-dominated on top of having a higher signal-to-noise ratio. For a smaller set of high-mass systems with short merger-dominated signals, we also inject NR simulations and recover with an NR surrogate in the time domain; we obtain biases that are significantly reduced, but still non-negligible at the high-mass end of our test. We find that a mismatch-based approximate measure of the importance of biases to be typically pessimistic, but sometimes saturated. We highlight the interplay between systematics and multimodalities in the sky posteriors: systematic errors can reverse the hierarchy between modes in the sky, leading to biased posteriors favoring the wrong sky mode.",
+      "published": "2026-12-08T18:58:03.000Z",
+      "url": "https://arxiv.org/abs/2612.13688",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13677",
+      "title": "One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil",
+      "authors": [
+        "Ayan Chattaraj",
+        "Anirban Majumdar",
+        "Dimitrios K. Papoulias",
+        "Rahul Srivastava"
+      ],
+      "abstract": "The LUX-ZEPLIN (LZ) Collaboration has recently reported a single high-energy nuclear recoil event, LZ230616, at $T_\\mathcal{N}= 248 \\pm 23 \\rm{(stat)} \\pm 23 \\rm{(sys)}$ keV, with no accompanying excess at lower recoil energies. We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei. We perform a comprehensive analysis considering the possibility of: 1) elastic, 2) endothermic inelastic and 3) exothermic inelastic scattering. In each case we further consider the possibility of scattering happening through a heavy mediator such as: a) scalar, b) vector, c) pseudoscalar and d) axial-vector. Using a binned likelihood constructed from the public LZ data and the Feldman-Cousins approach, we determine the $90\\%$ CL confidence regions and the local significance of each scenario. For elastic scattering, the steeply falling recoil spectra of the coherent scalar and vector interactions disfavor a DM interpretation of the event at any DM mass. In contrast, the pseudoscalar and axial-vector interactions, whose momentum and spin dependence suppress low-energy recoils, provide a viable DM interpretation of the event, with local significances reaching up to $2.9σ$ and $2.6σ$, respectively. Inelastic scattering kinematically suppresses low-energy recoils and can accommodate the observed event for all four mediators, with local significances up to $3.6σ$. For the scalar and vector mediators, such an interpretation requires mass splittings of $|δ|\\gtrsim 80$-$100$ keV, whereas for the spin-dependent interactions the data favor a DM interpretation across the entire kinematically accessible range of mass splittings considered. Finally, we examine tree-level inelastic scattering as well as loop-induced elastic scattering mediated by the Standard Model Higgs and $Z$ bosons, finding viable DM interpretations of the event.",
+      "published": "2026-12-08T18:55:00.000Z",
+      "url": "https://arxiv.org/abs/2612.13677",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13665",
+      "title": "Probing a TeV-scale scalar decaying to a light quark and dark matter in association with a bottom quark at the LHC",
+      "authors": [
+        "Antimo Cagnotta",
+        "Ucheol Jeon",
+        "Amandeep Kaur Kalsi",
+        "Teruki Kamon",
+        "Seulgi Kim",
+        "Jason Sang Hun Lee",
+        "Denis Rathjens",
+        "Adrian Thompson",
+        "Ian James Watson"
+      ],
+      "abstract": "A minimal extension of the Standard Model that addresses both dark matter (DM) and the baryon asymmetry is investigated. The model introduces two TeV-scale color-triplet scalars. Each scalar couples to a pair of down-type quarks and to an up-type quark paired with a light Majorana fermion of $\\mathcal{O}$(GeV) mass, which serves as a viable non-thermal DM candidate. We study production of the scalar through $db$ fusion and $sb$ fusion, followed by its decay to an up quark and the DM candidate. Since the initial-state $b$ quark arises from gluon splitting, the resulting monojet signature is accompanied by a $b$-tagged jet. We estimate the LHC sensitivity for integrated luminosities of $300~\\mathrm{fb}^{-1}$ and $3000~\\mathrm{fb}^{-1}$. The resulting exclusion contours in the coupling parameter space complement previous collider searches, neutron-antineutron oscillation searches, and binary-pulsar constraints.",
+      "published": "2026-12-08T18:46:41.000Z",
+      "url": "https://arxiv.org/abs/2612.13665",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13648",
+      "title": "On the prospect of identifying primordial black hole mergers in cosmic voids",
+      "authors": [
+        "Titouan Lazeyras",
+        "Philippa S. Cole"
+      ],
+      "abstract": "Next-generation ground-based gravitational wave detectors will be able to localise merger events to volumes small enough that they can be associated to cosmic voids in low-redshift galaxy catalogues. Since voids are underdense regions where galaxies are scarce, astrophysical black hole binary and neutron star binary merger rates are expected to be suppressed. Primordial black holes, meanwhile, are expected to follow the dark matter distribution which is less suppressed within cosmic voids than galaxies. This provides an opportunity to distinguish between astrophysical and primordial merger channels. Focusing on mass ranges where it is difficult to unambiguously distinguish between populations at low redshift, we show that any detection of a gravitational wave event that can be associated to a cosmic void would be disfavoured by astrophysical channels. Meanwhile, up to a few primordial black hole mergers per 10 years can be consistent with current observational constraints on their abundance.",
+      "published": "2026-12-08T18:33:41.000Z",
+      "url": "https://arxiv.org/abs/2612.13648",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13646",
+      "title": "Dynamical BTZ black holes surrounded by an anisotropic null fluid",
+      "authors": [
+        "Gilberto Aguilar-Pérez",
+        "Cuauhtemoc Campuzano",
+        "Miguel Cruz",
+        "J. F. Saavedra"
+      ],
+      "abstract": "We revisit dynamical BTZ black holes surrounded by a Type II anisotropic null fluid with tangential equation of state $p_{\\perp}=wρ$. The solutions recover the three--dimensional Husain family and its static Kiselev--type counterpart. We complete the usual power--law parametrization by identifying a logarithmic branch at the resonant value $w=1$, corresponding to the charged--BTZ--type geometry, while $w=-1$ renormalizes the effective AdS curvature scale. We establish the energy conditions, curvature properties and trapping--horizon structure, and formulate dynamical horizon thermodynamics within the Kodama--Hayward framework, recovering the Bekenstein--Hawking entropy and distinguishing two quasilocal energy definitions. An exact first law is obtained in the static limit, where the matter parameter is interpreted as anisotropic hair. In the extended phase space, we derive the Joule--Thomson inversion law $T_i\\propto P_i^{w/(1+w)}$ and establish an exact criterion relating the sign of the tangential pressure to the existence of maxima or minima along isenthalpic curves, with $w=0$ representing the marginal case.",
+      "published": "2026-12-08T18:29:33.000Z",
+      "url": "https://arxiv.org/abs/2612.13646",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.13626",
+      "title": "Nonlinear Quasinormal Modes of Kerr Black Holes",
+      "authors": [
+        "Neev Khera",
+        "Huan Yang"
+      ],
+      "abstract": "Nonlinear effects of a black hole ringdown become important as ringdown models are extended towards the merger. We develop a perturbative framework for computing nonlinear quasinormal-mode amplitudes of Kerr black holes. The framework predicts each driven nonlinear quasinormal mode amplitude from first principles as a product of the parent linear mode amplitudes and coupling coefficients determined by the mass and spin of the remnant black hole. We apply this framework to third order to compute modes that include the backreaction of the changing mass and spin of the remnant black hole onto the gravitational radiation.",
+      "published": "2026-12-08T18:13:37.000Z",
+      "url": "https://arxiv.org/abs/2612.13626",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
     {
       "id": "2612.13562",
       "title": "Excluding not-quite-primordial black holes as seeds of Little Red Dots",
@@ -713,22 +861,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2605.26124",
-      "title": "Astrophysical environment around a black hole in the braneworld and its optical signatures",
-      "authors": [
-        "M. F. Fauzi",
-        "A. O. Latief",
-        "A. Sulaksono"
-      ],
-      "abstract": "We investigate the impact of braneworld theory on the astrophysical environment surrounding a black hole. The black hole is sourced by localized matter from the bulk, which could describe both regular and singular (Schwarzschild) black hole. In this work, we particularly focus on the singular case. Employing an Einstein cluster description for the environment, we find that the anisotropic nature of the cluster, coupled with finite brane tension, leads to a weakening of gravity due to the quadratic and nonlocal corrections to the effective four-dimensional field equations. Consequently, this effect can prevent horizon formation within the environment. Applying current constraints on the brane tension derived from neutron star observations, we demonstrate that this effect is particularly relevant for sub-stellar mass black holes embedded in compact environments. Furthermore, we investigate the optical signatures of finite brane tension in this scenario, specifically focusing on the black hole shadow and Einstein ring radii. We show that the Einstein ring radius decreases with a smaller brane tension, whereas the black hole shadow radius increases, which somewhat contradicts the weakening of gravity. Ultimately, these two observables may jointly serve to constrain the value of the brane tension in very specific astrophysical scenarios.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2605.26124",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2606.05305",
       "title": "Gauge field flow for chiral gauge theories on a disk boundary",
       "authors": [
@@ -762,21 +894,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2606.11380",
-      "title": "Quasinormal modes and tidal responses of black holes in generic anisotropic matter environments",
-      "authors": [
-        "Yu-Qian Zhao",
-        "Paolo Pani"
-      ],
-      "abstract": "We develop a perturbative framework for a black hole embedded in a generic, possibly anisotropic, matter environment under spherical symmetry. Our approach extends previous analyses restricted to vanishing radial pressure or to perturbative matter configurations. Within this framework, we derive an analytical generalization of the Einstein cluster that incorporates a polytropic radial pressure, and we investigate the properties of this solution. We show that both the geodesic structure and the axial quasinormal-mode spectrum remain predominantly governed by an overall gravitational redshift effect, while the radial pressure systematically enhances the environmental corrections. In contrast, the tidal Love numbers are substantially more sensitive, and can exhibit order-unity deviations, including vanishing and negative strictly static magnetic Love numbers for sufficiently large anisotropy. We present the full linearized equations, which can be applied to various extensions, including ringdown analysis and extreme-mass-ratio inspirals.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2606.11380",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2606.26357",
       "title": "Deformed BTZ Radiance and Single Trace $T\\bar{T}$ Holography",
       "authors": [
@@ -806,22 +923,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2607.08619",
-      "title": "Beyond black hole spectroscopy: Quasinormal mode contamination by massless scalars",
-      "authors": [
-        "Miguel Yulo Asuncion",
-        "Giovanni D'Addario",
-        "Thomas P. Sotiriou"
-      ],
-      "abstract": "Testing General Relativity (GR) with black hole ringdowns has conventionally focused on attempting to detect shifts away from the quasinormal mode (QNM) frequencies of the Kerr metric. It has recently been argued, however, that the ringdown signal will also be contaminated with the QNM frequencies of any new fields that are present in a beyond-GR scenario, provided that they couple nonminimally to gravity. We study black hole perturbations for the shift-symmetric Horndeski action, which includes all interactions between a massless scalar and gravity that lead to second order equations upon variation. We perturb linearly in the field and also employ a perturbative expansion in the scalar charge per unit black hole mass, $q$. Assuming that the scalar amplitude is suppressed by $q$, we demonstrate that, to order $q^2$, the coupling between the scalar and the Gauss-Bonnet invariant is the only term that contributes to both frequency shifts and contamination, and that the two effects appear at the same perturbative order. If the assumption about the suppression of the scalar amplitude is relaxed, contamination can appear at leading order in $q$, and hence dominate over frequency shifts. In this case, contamination also receives subleading corrections from an additional coupling",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2607.08619",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2607.10607",
       "title": "Conformal dark matter and MHz gravitational waves",
       "authors": [
@@ -836,39 +937,6 @@
       "url": "https://arxiv.org/abs/2607.10607",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2607.14173",
-      "title": "Novel topological subclass in Bardeen AdS black holes",
-      "authors": [
-        "Yu-Die Wan",
-        "Peng Zhao",
-        "Zheng-Wen Long"
-      ],
-      "abstract": "Based on the phi-mapping topological current theory, we investigate thermodynamic topology of genuine regular Bardeen AdS black holes, which reside on a constrained sub-parameter manifold of the generalized Bardeen-AdS-class solution family from nonlinear electrodynamics. Using numerical computations at representative AdS radii L=1 and L=15, we identify a novel secondary subclass W-tilde(0-) nested inside the fundamental W(0-) topological family, refining its internal-branch structure within the established five-class-four-subclass framework for black-hole thermodynamics. This new subclass yields zero global topological charge W=0 with inner-outer horizon winding-number signature [-,+]. A key difference from canonical W(0-) appears in the low-temperature limit beta -> infinity: W-tilde(0-) admits coexisting stable and unstable small-black-hole solutions, while standard W(0-) has no valid black-hole states here. Unlike canonical W(0-), which extends topology via embedded [+,-] conjugate winding-number pairs, W-tilde(0-) forms by appending one stable branch to the end of the base solution sequence. Two critical couplings m-hat_01 and m-hat_02 partition the parameter space: Type-I black holes (m_0 >= m-hat_01) and Type-II configurations (m-hat_02 < m_0 < m-hat_01) belong to W-tilde(0-), whereas 0 < m_0 <= m-hat_02 recovers conventional W(0-) topology. Our numerics confirm the self-consistency of thermodynamic-topological formalism for singularity-free regular black holes, improve tailored topological criteria for nonlinear-electrodynamics regular black holes, and provide theoretical references for future topological studies of higher-dimensional rotating regular black holes.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2607.14173",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2607.22787",
-      "title": "Probing Dark Matter Substructure with Wave-Optics Distortions of Strongly Lensed LISA Gravitational Waves",
-      "authors": [
-        "Tonghua Liu",
-        "Kai Liao",
-        "Marek Biesiada",
-        "Jieci Wang"
-      ],
-      "abstract": "A foreground galaxy can produce several delayed copies of the gravitational-wave chirp from a merging black-hole binary. A close passage by a dark matter subhalo can distort a copy through diffraction. If the density also fluctuates between subhalos, even a wave passing far from their centres can acquire a distortion. How often does a measurable imprint remain once the masses and spins are fitted from the same chirp? We simulate the same 132 lens systems for the Laser Interferometer Space Antenna (LISA), fit each noisy image, and combine the residual power across images of the same system. At a nominal 5\\% false-alarm probability, 9.2\\% of system trials exceed the threshold for cold dark matter and 8.2\\% when self-interactions redistribute mass inside the same subhalos. Adding correlated host fluctuations at an illustrative fuzzy-dark-matter particle mass of $10^{-21}\\,\\mathrm{eV}$ raises the fraction to 24.1\\%. This fraction remains highest under the least favourable assignment of uncertain fits. Thus the number of systems with excess residual power is sensitive to the spatial distribution of matter even when a single distortion has more than one possible origin.",
-      "published": "2026-12-08T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2607.22787",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "astro-ph.CO",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1298,40 +1366,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.11501",
-      "title": "$\\mathcal{N}=2$ supersymmetry on manifolds with boundary: Projectors and chiral density formulae",
-      "authors": [
-        "Alfredo González Lezcano",
-        "Imtak Jeon"
-      ],
-      "abstract": "We study rigid $\\mathcal{N}=2$ supersymmetric theories on four-dimensional manifolds with boundary. Starting from a family of algebraic boundary projectors, we construct the associated supersymmetric bulk-plus-boundary actions on a flat half-space and investigate the applicability of these projectors to curved backgrounds. We show that these algebraic projectors are generally not compatible with the Killing spinor equations on curved backgrounds, even though particular Killing spinors may satisfy the boundary projection. To overcome this limitation, we develop a construction of geometry-dependent, Killing-spinor-compatible projectors such that the projection of any bulk Killing spinor remains a solution of the Killing spinor equations. Using these projectors, we construct supersymmetric bulk-plus-boundary completions of the $\\mathcal{N}=2$ chiral density formula on a class of Euclidean Weyl multiplet backgrounds. Our examples include an $S^4$ cap, Euclidean $\\mathrm{AdS}_4$, and Euclidean $\\mathrm{AdS}_2 \\times S^2$, with boundaries at general latitudes or finite radial cutoffs. The resulting actions preserve off-shell supersymmetry without imposing boundary conditions on the fields.",
-      "published": "2026-12-07T17:06:04.000Z",
-      "url": "https://arxiv.org/abs/2612.11501",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.11475",
-      "title": "Dark matter as an isopartner of normal matter",
-      "authors": [
-        "Chems eddine Merabet",
-        "Nabil Baouche",
-        "Amine Ahriche",
-        "Phung Van Dong",
-        "Nguyen Huy Thao",
-        "Van Que Tran"
-      ],
-      "abstract": "According to weak isospin symmetry, each fermion belongs to a left-handed doublet, whereas the corresponding right-handed fermions are singlets. We propose a new isospin symmetry, denoted by $SU(2)_{H}$, under which each right-handed fermion is paired with a new isopartner that may belong to the dark sector. We demonstrate that $SU(2)_H$ unifies dark matter and ordinary matter within common multiplets, thereby extending the ordinary matter sector to include a dark sector. We assume that each new dark-sector particle carries a dark charge $D=\\pm 1$, while ordinary standard model fields carry $D=0$. Since $D$ neither commutes nor closes algebraically with the $SU(2)_{H}$ generators, the gauge structure requires an additional Abelian charge, which we call the superdark charge. After gauge symmetry breaking, a residual dark parity, $P_{D}=(-1)^{D}$, remains conserved and stabilizes a dark matter candidate. Furthermore, the framework accommodates small neutrino masses via an inverse seesaw mechanism once sterile fermions are included. We analyze the gauge-boson sector, taking kinetic mixing into account, and diagonalize the scalar sector. Finally, we constrain the model using precision electroweak measurements, dark matter searches, and collider data. The observed relic abundance is obtained through resonant annihilation via the new Higgs boson $H_1$ or the new neutral gauge bosons $Z_{2,3}$; together with the LHC dilepton bound, this confines the $SU(2)_H$ breaking scale to $12.6~\\mathrm{TeV}\\lesssimω\\lesssim 20.5$~TeV in a benchmark scenario, a range that will be largely probed at the high-luminosity LHC.",
-      "published": "2026-12-07T16:56:26.000Z",
-      "url": "https://arxiv.org/abs/2612.11475",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.11432",
       "title": "Witnessing particle entanglement through continuous variable mode correlations",
       "authors": [
@@ -1346,40 +1380,6 @@
       "url": "https://arxiv.org/abs/2612.11432",
       "category": "Quantum Information",
       "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.11403",
-      "title": "The Threshold for Primordial Black Hole Formation: Acoustic Response and Shape Parameters",
-      "authors": [
-        "Ilia Musco",
-        "Antonio Riotto"
-      ],
-      "abstract": "In a radiation dominated universe the linear gravitational potential is the uniform volume average of its primordial value within a sphere whose radius is the sound horizon. This simple real-space picture retains the full wavelength dependence and allows us to follow the linear acoustic response of the overdensities that give rise to primordial black holes, relating this response to the geometry of their initial compaction profiles. Using numerical threshold sequences, we show that, although the critical peak compaction depends mainly on the peak-curvature parameter $α$, the critical interior mean can depart substantially from the commonly adopted value $\\simeq0.4$, the so-called \"universal threshold\" in the literature. We characterize these geometrical differences through two further shape parameters, the interior contrast $η$ and the curvature $α_{\\mathrm{av}}$ at the maximum of the averaged compaction, studying their role in the linear acoustic response. We then provide a simple one-parameter threshold fit, improving the accuracy of previous analytic estimates and updating the prescription for representative profiles built from the cosmological power spectrum by incorporating the additional shape parameters. A three-parameter calibration reproduces the thresholds of the families studied to within about one per cent. Together, these results relate the dominant and residual profile dependence of the primordial black hole threshold to the geometry and linear acoustic response of the initial perturbation.",
-      "published": "2026-12-07T16:20:21.000Z",
-      "url": "https://arxiv.org/abs/2612.11403",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.06295",
-      "title": "A Landscape from a Polytope: One Million Candidate de Sitter Vacua",
-      "authors": [
-        "Federico Compagnin",
-        "Nate MacFadden",
-        "Liam McAllister",
-        "Jakob Moritz",
-        "Richard Nally",
-        "Andreas Schachner"
-      ],
-      "abstract": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. First, we confront the issue of Dirac quantization of three-form flux, following an observation of Frey and Polchinski: in many cases, type IIB compactifications with odd-integer flux quanta are inconsistent, unless exotic orientifold planes cancel the anomaly. This mod 2 obstruction presents a significant restriction on the flux landscape. We overcome the obstruction in a novel way, by devising compensator bundles on seven-branes, whose twists cancel the anomaly induced by odd flux quanta. We then construct Calabi-Yau orientifolds and choose quantized fluxes whose anomalies we cancel with specific $\\mathrm{PSO}(8)$ compensator bundles on a divisor hosting four D7-branes and an O7-plane. Next, we present a new and more general ansatz for perturbatively flat vacua, which yields landscapes of nearly degenerate flux vacua whose observables exhibit microscopic relative spacing. Combining these tools, we construct configurations that each include a Klebanov-Strassler throat containing an anti-D3-brane. The supersymmetry-breaking energy of the anti-D3-brane, computed at leading order in $α'$, causes an uplift to a metastable de Sitter vacuum. The 't Hooft coupling $g_s M$, which measures control of the $α'$ expansion, is as large as $g_s M\\approx 3.45$ in our examples. This work provides a new foundation for part of the type IIB landscape.",
-      "published": "2026-12-03T18:56:55.000Z",
-      "url": "https://arxiv.org/abs/2612.06295",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
       "source": "arXiv",
       "status": "Preprint"
     },
