@@ -1,14 +1,14 @@
 {
-  "totalCitations": 1089,
+  "totalCitations": 1088,
   "uniquePublications": 54,
-  "updatedAt": "2026-12-09T15:07:24.011Z",
+  "updatedAt": "2026-12-10T17:00:04.599Z",
   "authors": [
     {
       "name": "Mahbubul Alam Majumdar",
       "controlNumber": "1023635",
       "bai": "M.Majumdar.1",
       "records": 26,
-      "citations": 890
+      "citations": 889
     },
     {
       "name": "Syed Hasibul Hassan Chowdhury",
