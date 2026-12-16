@@ -1,7 +1,7 @@
 {
-  "totalCitations": 1089,
-  "uniquePublications": 54,
-  "updatedAt": "2026-12-15T21:53:22.339Z",
+  "totalCitations": 1093,
+  "uniquePublications": 55,
+  "updatedAt": "2026-12-16T13:36:39.137Z",
   "authors": [
     {
       "name": "Mahbubul Alam Majumdar",
@@ -21,8 +21,8 @@
       "name": "Ahmed Rakin Kamal",
       "controlNumber": "2763317",
       "bai": "Ahmed.Rakin.Kamal.1",
-      "records": 10,
-      "citations": 128
+      "records": 11,
+      "citations": 132
     },
     {
       "name": "Sayeda Tashnuba Jahan",
@@ -50,21 +50,21 @@
       "controlNumber": "3217981",
       "bai": "Kazi.Fahim.Reza.Arko.1",
       "records": 1,
-      "citations": 1
+      "citations": 2
     },
     {
       "name": "Walid Hasan",
       "controlNumber": "3217983",
       "bai": "Walid.Hasan.1",
       "records": 1,
-      "citations": 1
+      "citations": 2
     },
     {
       "name": "M. Fahim Hoque",
       "controlNumber": "3217985",
       "bai": "M.F.Hoque.2",
       "records": 1,
-      "citations": 1
+      "citations": 2
     }
   ]
 }

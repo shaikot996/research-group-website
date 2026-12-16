@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-15T21:53:22.332Z",
+  "updatedAt": "2026-12-16T13:36:39.129Z",
   "records": [
+    {
+      "id": "3242934",
+      "title": "We Keep, We Lose, We Gain: Scale Separation along Holographic RG Flows",
+      "authors": "Hsia, Steven Weilong, Kamal, Ahmed Rakin",
+      "year": 2026,
+      "date": "2026-12-14",
+      "journal": null,
+      "arxiv": "2612.22860",
+      "doi": null,
+      "citations": 0,
+      "url": "https://inspirehep.net/literature/3242934"
+    },
     {
       "id": "3226684",
       "title": "Quality time in extra dimensions: axion quality and radion cosmology",
@@ -10,7 +22,7 @@
       "journal": null,
       "arxiv": "2611.12765",
       "doi": null,
-      "citations": 1,
+      "citations": 2,
       "url": "https://inspirehep.net/literature/3226684"
     },
     {
@@ -34,7 +46,7 @@
       "journal": null,
       "arxiv": "2610.30248",
       "doi": null,
-      "citations": 1,
+      "citations": 2,
       "url": "https://inspirehep.net/literature/3217980"
     },
     {
@@ -82,7 +94,7 @@
       "journal": "JHEP 06 188",
       "arxiv": "2512.19793",
       "doi": "10.1007/JHEP06(2026)188",
-      "citations": 5,
+      "citations": 6,
       "url": "https://inspirehep.net/literature/3095325"
     },
     {
@@ -190,7 +202,7 @@
       "journal": "Eur.Phys.J.C 85 315",
       "arxiv": "2410.00097",
       "doi": "10.1140/epjc/s10052-025-13982-9",
-      "citations": 29,
+      "citations": 30,
       "url": "https://inspirehep.net/literature/2836034"
     },
     {
