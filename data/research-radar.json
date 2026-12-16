@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:19:18.008Z",
+  "updatedAt": "2026-12-16T03:01:11.164Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -17,6 +17,416 @@
       "url": "https://arxiv.org/abs/2612.22860",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23667",
+      "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size",
+      "authors": [
+        "Di Fang"
+      ],
+      "abstract": "Nonrelativistic quantum chemistry is governed by many-body systems with Coulomb interactions. In first quantization, the Coulomb singularity causes the gate counts of prior state-of-the-art circuits for both dynamics and ground-state energy estimation to scale at least polynomially with the number $M$ of one-particle basis functions, as does the operator norm of the Coulomb interaction. Despite the difficulties, can we nevertheless achieve a polylogarithmic dependence on $M$ in the gate count? In this work, we construct a first-quantized interaction-picture circuit for Hamiltonian simulation whose gate count scales only as $\\operatorname{polylog}(M)$, an exponential improvement over the $\\widetilde{O}(M^{1/3})$ scaling of prior state-of-the-art algorithms. This improvement in basis-size dependence carries over directly to ground-state energy estimation. The key idea is to directly block-encode the time integral of the interaction-picture Hamiltonian instead of the instantaneous Hamiltonian itself. Our circuit exploits destructive interference inspired by continuum structure. Including spatial discretization errors, we obtain gate complexities that scale polylogarithmically with inverse precision for dynamics and nearly linearly for ground-state energy estimation, improving upon all prior end-to-end complexity bounds for both tasks.",
+      "published": "2026-12-15T03:43:28.000Z",
+      "url": "https://arxiv.org/abs/2612.23667",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23657",
+      "title": "New insights into relaxation and soliton formation in self-interacting wave dark matter",
+      "authors": [
+        "Jiajun Chen",
+        "Hong-Yi Zhang"
+      ],
+      "abstract": "Ultralight dark matter could form dense, self-gravitating cores called solitons. These cores could serve as probes of dark matter, and predicting their abundance requires an estimate of their formation time. We calculate the time for scattering to redistribute momentum in a halo with local and density-gradient self-interactions and test its coupling dependence in simulations. We argue that, with Newtonian gravity alone, solitons can form on this relaxation time scale if a coherent seed binds promptly. Strong repulsive interactions can make fluctuations harder to bind and delay core formation. We give a simple criterion for when repulsion significantly raises the mass required for binding. In this regime, using the relaxation time as the formation time could overestimate the fraction of galactic halos or axion miniclusters that host a soliton.",
+      "published": "2026-12-15T03:34:42.000Z",
+      "url": "https://arxiv.org/abs/2612.23657",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23621",
+      "title": "Scalar and tensor Cherenkov radiation in Horndeski cosmology",
+      "authors": [
+        "Yu-Qi Dong",
+        "Mohammad Ali Gorji",
+        "Shinji Mukohyama",
+        "Pavel Petrov",
+        "Georg Trenkler"
+      ],
+      "abstract": "We develop a unified classical and quantum framework for scalar and tensor gravitational Cherenkov radiation in Horndeski cosmology. For matter minimally coupled to the metric, we derive the interactions with the propagating gravitational modes and calculate the corresponding energy-loss rates. We show that the classical and quantum results agree in the appropriate point-particle limit, within the regime of validity of the theory. We find that derivative interactions involving $G_3$ can enable scalar Cherenkov radiation even when $G_4$ is constant and $G_5=0$, while $G_{4,X}$ and $G_5$ interactions can modify tensor propagation and allow tensor Cherenkov radiation. We also identify an additional scalar coupling, which allows even photons with a traceless energy-momentum tensor to emit scalar gravitational waves under suitable conditions. Finally, we examine how an additional cosmological matter component modifies scalar propagation and radiation.",
+      "published": "2026-12-15T02:53:32.000Z",
+      "url": "https://arxiv.org/abs/2612.23621",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23556",
+      "title": "Hybrid Quantum Machine Learning for Passive OS Fingerprinting",
+      "authors": [
+        "Jae Sung Kim",
+        "La Alsulaim",
+        "Daniel Justice"
+      ],
+      "abstract": "We apply a hybrid quantum-classical classifier to passive operating system fingerprinting, a task well solved by classical machine learning but not previously attempted with variational quantum circuits. Packets from the CIC-IDS 2017 capture are converted to nPrint bit vectors, stripped of label-leaking columns, and reduced to 20 features by XGBoost gain ranking. The circuit assigns one feature per qubit under a ternary angle encoding, then applies four variational layers, each re-uploading the input and combining trainable $R_Y$ and $R_Z$ rotations with a CNOT ring augmented by fixed long-range shortcuts at offsets 5 and 10. Over 12 OS versions on a stratified held-out split, the model reaches parity with a feature-matched XGBoost baseline (0.365 against 0.348 macro F1; 48.8 against 49.8 percent accuracy). We claim no quantum advantage: the margin is single-seed, and a residual path to the classifier head means the circuit's own contribution is not isolated. Under a random packet split, 20 inputs recover only 52 percent of the macro F1 this data supports, so the binding constraint is register width rather than ansatz design. Beyond the scores, the paper is a worked path from packet captures to qubits, a use of quantum computing in security other than cryptography and an evaluation protocol for testing whether such a layer earns its cost.",
+      "published": "2026-12-15T01:45:15.000Z",
+      "url": "https://arxiv.org/abs/2612.23556",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23544",
+      "title": "Cosmological Collider Search for Heavy Fermions with Chemical Potential",
+      "authors": [
+        "Haoyuan Liu",
+        "Lian-Tao Wang",
+        "Zhong-Zhi Xianyu",
+        "Jiaju Zang",
+        "Yi-Ming Zhong"
+      ],
+      "abstract": "Fermion production with chemical potential enhancement is one of the few known mechanisms that can naturally generate large cosmological collider signals in single-field slow-roll inflation. We consider a minimal model realization where Dirac fermions acquire a chemical potential through their axial-current couplings to the rolling inflaton. We compute for the first time the full shape of the bispectrum mediated by the fermion triangle loop for a wide range of parameters, and use the results to perform the first search for the signal with the latest Planck data.",
+      "published": "2026-12-15T01:33:59.000Z",
+      "url": "https://arxiv.org/abs/2612.23544",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23426",
+      "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
+      "authors": [
+        "Sören Kotlewski",
+        "Michael Stepniczka"
+      ],
+      "abstract": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\\mathcal{N}=2$ effective supergravity theory. We study this ideal for families with any number $h^{2,1}$ of complex structure moduli. Assuming mirror symmetry, we prove that it is the annihilator of any nonzero period and has holonomic rank $2(h^{2,1}+1)$. For $h^{2,1} \\geq 2$, we further prove that it has a filtered generating set of $N_2$ operators of order two and a family-dependent number $N_3$ of operators of order three. Our main result is an algorithm, implemented in the Python package toricpf, that computes such sets for $\\mathcal{A}$-hypergeometric Calabi-Yau families and certifies that they are correct and complete. Its input is the fundamental period at large complex structure, given in closed form by the GLSM charges of the mirror. Since toric hypersurfaces fall into this class, we apply the algorithm to all families in the Kreuzer-Skarke list with $h^{2,1} \\leq 6$ and favorable mirror, to a random sample at $h^{2,1}=7$, and one family at $h^{2,1}=8$, certifying all of them for $h^{2,1} \\leq 5$, and 16136 of 16608 at $h^{2,1}=6$. From these, more than 22000 certified ideals, we conjecture that $N_3$ is always $0$ or $h^{2,1}-1$ for such families. We also apply the algorithm to a complete intersection, the five-parameter family of Hulek-Verrill threefolds, whose periods are the maximal cuts of four-loop banana integrals in two dimensions. We prove mirror symmetry for this family, determine a filtered generating set of ten operators of order two, and propose generators for the Picard-Fuchs ideal of Hulek-Verrill manifolds in every dimension.",
+      "published": "2026-12-14T23:07:51.000Z",
+      "url": "https://arxiv.org/abs/2612.23426",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23385",
+      "title": "An autoformalization of Haar measure tools in quantum information using Lean",
+      "authors": [
+        "Melody Lee",
+        "Yanting Teng"
+      ],
+      "abstract": "We present a Lean 4 library that formalizes the framework for performing integrals over Haar random unitaries. We formalize the core mathematical foundation of Schur-Weyl duality and its application to Weingarten calculus. In particular, Haar averages under conjugation by tensor powers of random unitaries admit an expansion in terms of permutation operators. These calculations involve $k!$ permutation operators acting on a tensor product space of dimension $d^k$, making higher-order calculations increasingly cumbersome to verify manually. We verify the associated trace equations for arbitrary tensor order and dimension, the standard inverse-Gram formula for $k\\leq d$, and explicit expressions for the first, second, and fourth Haar moments. We demonstrate their use in quantum machine learning, classical shadows, and random quantum circuits. More broadly, lean-haar is a step toward a community Lean codebase for quantum information theory involving Haar averaging.",
+      "published": "2026-12-14T22:20:25.000Z",
+      "url": "https://arxiv.org/abs/2612.23385",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23320",
+      "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
+      "authors": [
+        "Chang He",
+        "Shancong Mou"
+      ],
+      "abstract": "Neural operators learn the solution maps of parametric partial differential equations (PDEs), and their training relies on solver data for supervision. Purely physics-informed, i.e., label-free, training minimizes the residual of the discretized PDE instead, and one of its major bottlenecks is the ill-conditioning of this loss, under which a small residual is not a small error. Manually designed preconditioners remove this bottleneck for certain PDEs, but they face two challenges: (1) each design is specific to one PDE, and (2) even for a known PDE, a fixed preconditioner cannot follow conditioning that changes with the state. In this paper, we propose an online automatic preconditioning method in which a two-level preconditioner is learned jointly with the neural operator. Unlike offline training approaches, it does not rely on the generalization of a trained neural network to new PDE instances. It is therefore agnostic to the PDE, and it adjusts to state-dependent conditioning without an iterative solver inside the training loop. We demonstrate the method on five PDEs: the Helmholtz, nonlinear diffusion, Burgers, Allen--Cahn and steady Navier--Stokes equations. The learned preconditioner substantially improves label-free training. (1) Where a manually designed preconditioner is available, the learned one performs comparably. (2) Where no cheap one exists, it brings label-free training to the accuracy of supervised training. (3) It also lets label-free training truly exploit its unlimited training data, so that on some PDEs it even outperforms supervised training. Overall, this work provides an initial exploration of general-purpose, problem-agnostic and automatic preconditioners for the physics-informed training of neural operators.",
+      "published": "2026-12-14T21:01:40.000Z",
+      "url": "https://arxiv.org/abs/2612.23320",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23298",
+      "title": "Worldsheet perspective on non-supersymmetric AdS$_{3}$ vacua",
+      "authors": [
+        "Camille Eloy",
+        "Michele Galli"
+      ],
+      "abstract": "We construct the worldsheet theory describing strings on a pure NSNS background which corresponds to a particular deformation of AdS$_3\\times S^3 \\times {\\rm T}^4$. The deformation in question was first constructed in the supergravity limit using exceptional field theory techniques. The solution breaks all supersymmetry and is perturbatively stable within type II supergravities. Geometrically, it squashes the $S^3$ and mixes one of the torus direction with the $S^3$ angles. We build the worldsheet theory by coupling two free fields to the ${\\rm SU} (2) \\times {\\rm U} (1)$ Wess-Zumino-Witten model and then gauge a specific null subgroup of the isometries. We show that gauge invariance of the quantum theory on a torus worldsheet discretises the continuous deformation parameter in a way which is otherwise invisible in supergravity, even upon including $α'$-corrections. We then show that the Kaluza-Klein spectrum computed in the literature can be recovered directly on the worldsheet by appropriately imposing the BRST constraints arising from the gauging on the worldsheet. Finally, we use a spectral sequence and the Wakimoto free field realisation of the ${\\rm SU} (2)$ Wess-Zumino-Witten model to compute the holomorphic BRST cohomology exactly and provide a closed form expression for all the gauge invariant states in the theory.",
+      "published": "2026-12-14T20:41:52.000Z",
+      "url": "https://arxiv.org/abs/2612.23298",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23290",
+      "title": "Circular orbits of charged particles around a Kiselev black hole sourced by a magnetic monopole in power-Maxwell electrodynamics",
+      "authors": [
+        "Cristian Stelea",
+        "Vitalie Lungu",
+        "Marina-Aura Dariescu"
+      ],
+      "abstract": "We consider the dynamics of charged particles around a black hole whose metric has been obtained within a reinterpretation of the Kiselev geometry in the context of nonlinear electrodynamics. For the geometry sourced by a magnetic monopole, the particle's trajectory is located on the surface of a Poincare cone. In the presence of the magnetic charge, which is related to the Kiselev parameter, the polar and the radial motions show a rich structure. A special attention is given to stable circular orbits. We discuss in detail the epicyclic frequencies and the possible resonances. In order to impose constrains on the model's parameters and find the preferred orbital radius, we confront the theoretical predictions with observational twin-peak quasi-periodic oscillation (QPO) data from a set of black hole sources.",
+      "published": "2026-12-14T20:31:26.000Z",
+      "url": "https://arxiv.org/abs/2612.23290",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23245",
+      "title": "Spacetime mutual information for generalized free fields",
+      "authors": [
+        "Raúl Arias",
+        "Marina Huerta",
+        "Pedro Martinez"
+      ],
+      "abstract": "Generalized free fields (GFFs) with a continuous spectral density have no local stress tensor, and while the timelike tube theorem holds for them, the time-slice property fails. We quantify this failure using Sorkin's prescription for spacetime entanglement entropy to compute mutual information directly from spacetime correlators of conformal scalar and Dirac GFFs in $1+1$ dimensions. A timelike lens recovers the mutual information of its parent diamond as the cutoff is raised, as required by the timelike tube theorem. A spacelike lens with half the parent diamond's spacetime volume contains a full Cauchy interval of the diamond but retains only part of its long-distance mutual information. For the conformal scalar GFF this fraction is about $60\\%$ at $Δ=1/2$, and we obtain the mutual information as a function of the cross-ratio, reproducing the known long-distance coefficient and, near contact, the divergence predicted holographically. For the Dirac GFF of dimension $1/2+ν$ the fraction is about $56\\%$ at $ν=1/4$; the long-distance mutual information of thin lenses is consistent with a $ρ^{2ν}$ suppression, where $ρ$ is the relative temporal thickness, and the deficit vanishes at the unitarity bound $ν=0$, where the field is free.",
+      "published": "2026-12-14T19:40:41.000Z",
+      "url": "https://arxiv.org/abs/2612.23245",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23243",
+      "title": "Circuit-Aware Calibration-Driven Adaptive Entanglement Purification for Optical Quantum Data Centers",
+      "authors": [
+        "Seyed Navid Elyasi",
+        "Sima Bahrani",
+        "Shahrooz Pouryousef",
+        "Rui Wang",
+        "Dimitra Simeonidou",
+        "Paolo Monti",
+        "Rui Lin"
+      ],
+      "abstract": "We demonstrate Purify Smart, a circuit-aware calibration-driven contextual bandit framework for entanglement purification for optical quantum data centers using superconducting hardware emulation. It selects per-gate protocols using calibration, achieving higher distributed-circuit fidelity over fixed strategies.",
+      "published": "2026-12-14T19:40:22.000Z",
+      "url": "https://arxiv.org/abs/2612.23243",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23230",
+      "title": "Entanglement formation under local operations and restricted communication in infinite dimension",
+      "authors": [
+        "Kohdai Kuroiwa"
+      ],
+      "abstract": "We prove that the entanglement formation cost under local operations and negligible communication equals the regularized entanglement of purification for any infinite-dimensional bipartite state with finite entropy on at least one subsystem. In entanglement formation, two parties use Bell pairs to prepare many copies of a target bipartite state. The standard framework of local operations and classical communication (LOCC) assumes free and unrestricted classical communication, which can be unrealistic in practice. In finite dimensions, Terhal, Horodecki, Leung, and DiVincenzo (2002) studied this task when communication per copy vanishes in the many-copy limit. They characterized the optimal cost in terms of the entanglement of purification, which quantifies the minimum pure-state entanglement needed to account for a state's classical and quantum correlations. Many physical systems used to store and transmit quantum information have infinitely many energy levels, and even a bound on mean energy need not confine their states to a finite-dimensional subspace. However, the counting arguments and continuity bounds in the finite-dimensional proof do not extend directly to this setting. Here, we first extend Lo and Popescu's entanglement dilution protocol to infinite dimensions by introducing a refined notion of weak typicality. The resulting protocol achieves the stated cost using only local operations and one-way classical communication at a vanishing rate. We then prove optimality even when two-way quantum communication is allowed at a vanishing rate. To this end, we establish one-sided asymptotic continuity of the entanglement of purification under the same entropy condition. Our results thus establish the fundamental limits of entanglement formation in infinite-dimensional physical systems under stringent communication constraints.",
+      "published": "2026-12-14T19:33:12.000Z",
+      "url": "https://arxiv.org/abs/2612.23230",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23221",
+      "title": "Adding edges to type-0A superstrings I: The matrix integral",
+      "authors": [
+        "Saptaswa Ghosh",
+        "Sounak Pal"
+      ],
+      "abstract": "We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\\mathrm{m}}=\\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\\cos^{2}z$ and $y(z)=\\sqrt{2}\\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.",
+      "published": "2026-12-14T19:23:11.000Z",
+      "url": "https://arxiv.org/abs/2612.23221",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23187",
+      "title": "Electroweak phase transition in the presence of a two-component Dark Matter",
+      "authors": [
+        "Francesco Costa",
+        "Venus Keus",
+        "Jasmine Thomson-Cooke"
+      ],
+      "abstract": "We investigate the electroweak phase transition (EWPT) in the $\\Z_2\\times\\Z_2$-symmetric I(2+1)HDM, which accommodates two stable dark matter (DM) candidates. Using dimensional reduction and the two-loop effective potential, we explore one- and two-step thermal histories in the neutral field space of the three doublets, accounting for theoretical and experimental constraints. A small mass splitting between the two inert families favours strongly first-order phase transitions through their simultaneous contributions to the thermal potential. However, the abundance-rescaled LZ direct-detection constraints exclude all such transitions in our initial scans, while resonantly enhanced DM annihilation increases the maximum transition strength only to approximately $0.7$. Enhanced conversion between the two DM components through sizeable dark-sector quartic couplings can reconcile strong transitions with direct-detection constraints. However, the rapid renormalisation group evolution of these couplings compromises perturbative reliability at scales relevant to the finite-temperature calculation. Our results highlight the tension between the sizeable scalar interactions required to trigger a strong first-order electroweak phase transition and the stringent DM direct detection constraints.",
+      "published": "2026-12-14T19:06:07.000Z",
+      "url": "https://arxiv.org/abs/2612.23187",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23173",
+      "title": "Simplicity of correlators in inflationary models",
+      "authors": [
+        "Yang Li",
+        "Yingxuan Xu"
+      ],
+      "abstract": "Equal-time cosmological correlators can be analytically simpler than the wavefunction coefficients from which they are constructed. We investigate how this simplicity changes once inflationary time dependence is included. In the conformally coupled cubic triangle, sixteen of the twenty-eight wavefunction symbol letters are absent from the correlator. Nine require propagator combinations that cannot occur in the in--in contour, while the other seven cancel between time-reflected branches. Time-dependent interaction profiles break the reflection cancellation and restore the seven cancelled letters at first order, leaving the other nine absent. When the internal mode function also evolves, the contour restriction is lifted and all sixteen letters return at first order. The same contour assembly also delays letters created only by mode corrections. In a parity-odd Goldstone five-point exchange, selected folded letters enter the wavefunction at second and third order in the deformation parameters, appear one order later in the correlator, and vanish to all finite orders for a compensated profile. At finite deformation parameters, the correlator can exclude selected relative periods of fixed Fermat elliptic curves, K3 surfaces, and Calabi--Yau threefolds, as well as inhomogeneous elliptic contribution, while retaining other periods of the same geometry.",
+      "published": "2026-12-14T19:01:24.000Z",
+      "url": "https://arxiv.org/abs/2612.23173",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23169",
+      "title": "Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation",
+      "authors": [
+        "Martin G. Haehnelt"
+      ],
+      "abstract": "JWST has revealed a population of compact, red sources at $z \\sim 4$-$10$, the Little Red Dots (LRDs), many hosting broad-line active galactic nuclei with black holes overmassive relative to their stellar hosts. Other JWST broad-line AGN, including Little Blue Dots and GN-z11, host similarly overmassive black holes, while compact stellar systems of comparable baryonic mass show little evidence of an overmassive central black hole. We propose that this dichotomy arises from two-stage structure formation seeded by primordial black holes (PBHs). In Stage I, PBHs of $10^3$-$10^4\\,M_\\odot$ accrete dark matter linearly during matter domination, forming minihaloes in which gas can collapse onto the PBH at $z \\gtrsim 20$, hundreds of Myr before typical $Λ$CDM haloes of the same final baryon mass assemble. This head start, combined with the high seed mass, allows Eddington-limited growth, if sustained, to produce overmassive black holes by $z \\sim 6$-$10$. The disappearance of LRDs below $z \\sim 4$ would reflect the growth of their hosts in Stage II, which disrupts the compact accretion environment that sustains the LRD phase, while inhomogeneous reionization impedes the entry of late-joining seeds. The model offers a common origin for overmassive black holes, compact stellar systems and the most massive black holes of the first billion years.",
+      "published": "2026-12-14T19:00:54.000Z",
+      "url": "https://arxiv.org/abs/2612.23169",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23149",
+      "title": "Evolution of galactic halos with collisionless and self-interacting dark matter",
+      "authors": [
+        "Rotem Barnea",
+        "Oren Slone",
+        "Kris Sigurdson",
+        "Marc Kamionkowski",
+        "Robert R. Caldwell"
+      ],
+      "abstract": "Dark matter self-interactions can produce both the shallow cores and the steep cusps inferred in galactic halos, but how much of the dark matter must participate? Gravothermal collapse of a subdominant component has been proposed both to explain the high central densities inferred from gravitational lensing by cluster galaxies and to seed supermassive black holes in the early Universe. We use spherical $N$-body simulations to follow the coupled evolution of self-interacting dark matter (SIDM) and collisionless cold dark matter (CDM) in isolated halos. We find that even when SIDM accounts for only 10\\% of the halo mass, it can dominate the central density and draw in CDM, producing a steep cusp in the total density profile. The SIDM mass fraction $f$ has a much stronger effect on when the cusp forms than on its shape. At fixed scattering cross section, the gravothermal collapse time scales approximately as $f^{-2}$ for $f\\gtrsim0.3$. At $f=0.1$, the SIDM core cools in the CDM-dominated potential, a signature of positive effective heat capacity. This prolonged cooling phase ends when the core's SIDM component becomes self-gravitating and begins to heat up, triggering runaway collapse. Reaching the same SIDM core density contrast takes about 250 times as long as in a pure SIDM halo at the same cross section. Mixed halos can thus develop steep central cusps while retaining CDM-dominated outskirts, although the long collapse times at small $f$ may limit their ability to explain the high central densities inferred from gravitational lensing.",
+      "published": "2026-12-14T19:00:06.000Z",
+      "url": "https://arxiv.org/abs/2612.23149",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23147",
+      "title": "Laurent Phenomenon Algebras for Cosmology",
+      "authors": [
+        "Mattia Capuano",
+        "Livia Ferro",
+        "Tomasz Lukowski",
+        "Alessandro Palazio",
+        "Yao-Qi Zhang"
+      ],
+      "abstract": "We study symbol alphabets of cosmological wavefunction coefficients of conformally coupled scalars in power-law Friedmann--Robertson--Walker cosmologies and establish their relation to graph Laurent phenomenon (LP) algebras, a generalisation of cluster algebras. For wavefunctions associated with general graphs, the symbol letters are energy variables associated with tubes on the extended graph, and their compatibility structure constrains the allowed words in the symbol. We show that maximal compatible collections of tubes can be mapped to clusters of a graph LP algebra constructed on the double extended graph. Moreover, the clusters lie on the vertices of the graph associahedron of the line graph of the extended graph. We then construct a kinematic specialisation that maps LP cluster variables to physical symbol letters and LP exchange relations to quadratic identities among them. This provides an algebraic interpretation of total compatibility for general cosmological wavefunctions. The construction yields a rank-$(2n+2L-3)$ LP algebra for any $n$-site $L$-loop graph, recovering the $A_{2n-3}$ cluster algebra structure for an $n$-site chain and the $B_{2n-1}$ cluster algebra structure for an $n$-gon diagram.",
+      "published": "2026-12-14T19:00:05.000Z",
+      "url": "https://arxiv.org/abs/2612.23147",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23142",
+      "title": "Fluxonium qubits as tunable quantum sensors for dark photon dark matter",
+      "authors": [
+        "So Chigusa",
+        "Marianne Moore",
+        "Neill C. Warrington"
+      ],
+      "abstract": "We propose fluxonium qubits as tunable quantum sensors for dark photon dark matter, which would behave as a weak electric field oscillating at a frequency set by its unknown mass. While resonant searches reach small couplings for a narrow band and broadband searches cover wide ranges with less sensitivity, a tunable qubit can be both: it detects the field resonantly and its transition frequency can be tuned in situ over a wide frequency band. Fluxonium qubits are particularly interesting; their transition frequency can cover about 2 MHz to 10 GHz across designs, and their coherence times can exceed a millisecond at the half-flux sweet spot. Using a realistic noise model including Markovian relaxation and dephasing, thermal excitation, and gate and readout errors, we derive the signal and background probabilities to second order in a weak transverse drive, and the optimal interrogation time, for any two-level sensor. Then, we evaluate the reach of over 200 fluxonium qubits with measured circuit parameters and rank the devices by the area of parameter space they newly probe, a metric that also compares them with published searches. We show that 100 qubits of the best fluxonium design, operated for one year, can probe kinetic mixing down to $ε\\simeq(2-4)\\times10^{-12}$ over 1.5-11 GHz, below existing limits over more than half of this band, in the gaps between the narrow bands already probed by resonant searches, and that a GHZ state with the same number of qubits does not always improve the sensitivity. With transition frequencies in the megahertz range, heavy fluxonium designs extend the frequency coverage below that of most resonant searches and other quantum sensors and, in an enclosure that does not screen the field, could probe 20-30 MHz below the robust laboratory and astrophysical limits.",
+      "published": "2026-12-14T19:00:04.000Z",
+      "url": "https://arxiv.org/abs/2612.23142",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23137",
+      "title": "Cosmological perturbations with integral equations: an efficient method for photons, massless neutrinos and massive neutrinos",
+      "authors": [
+        "Nanoom Lee",
+        "Marc Kamionkowski"
+      ],
+      "abstract": "We present an efficient and numerically robust method to evolve linear cosmological perturbations where the Boltzmann hierarchies for photons and neutrinos (massless and massive) are replaced with integral equations that are advanced in time together with the differential equations for the rest of the system (cold dark matter, baryons, and metric perturbations). In these integral equations, each quantity is an integral of its sources over the past, weighted by a kernel that depends on both the present and the earlier time. The central insight is that if this kernel is separable, advancing the system through $N$ timesteps scales as $N$, rather than $N^2$. Although the kernels are not separable, they can be very well approximated as sums of separable functions, allowing the evolution of the entire system to be advanced through $N$ timesteps with $\\mathcal{O}(N)$ computational effort. A small-scale approximation for photons and neutrinos further reduces the cost at late times, and we also present a quasi-steady-state approximation for photons that allows the calculations to be pushed to much higher $k$ with only incremental additional computational cost. The method is consistent with the highest-precision results from the traditional Boltzmann hierarchy and free from truncation errors. It offers an alternative route to high-precision predictions at lower cost, for $Λ$CDM and beyond. We implement the method in CLASSIER v2, designed to be compatible with CLASS-based analysis workflows.",
+      "published": "2026-12-14T19:00:03.000Z",
+      "url": "https://arxiv.org/abs/2612.23137",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23138",
+      "title": "Scaling Brane Intersections: CFT's from Multi-dimensional Spikes",
+      "authors": [
+        "Iosif Bena",
+        "Raphaël Dulac",
+        "Dimitrios Toulikas",
+        "Nicholas P. Warner"
+      ],
+      "abstract": "We reveal the brane origin of an extensive range of $AdS_n\\times S^p\\times S^q\\times Σ$ solutions, where $Σ$ is a Riemann surface, or a line. This includes all the $AdS_n\\times S^2\\times S^{6-n}\\times Σ$ and $AdS_2\\times S^n\\times S^{6-n}\\times Σ$ solutions in ten dimensions as well as the eleven-dimensional $AdS_3\\times S^3\\times S^3\\times Σ$ solutions and the Massive-Type-IIA $AdS_7\\times S^2\\times \\{\\rm Line\\}$ and $AdS_2\\times S^7\\times \\{\\rm Line\\}$ solutions. We show that all these solutions are obtained by zooming on certain scale-invariant regions of spikes formed by two or three types of intersecting branes, and show how every one of these solutions is governed by taking scaling limits of the same \"Monge-Ampère-like\" equation that governs the M2-M5-M5' system. These solutions preserve the same eight Poincaré supercharges as the original intersecting branes, and the relation between the brane coordinates and the $AdS$ coordinates is universal: the $AdS$ radial coordinate runs along the brane spikes, and the Riemann-surface coordinates parameterize the directions orthogonal to the spikes. We also show that the F1-D4-D4' system does not admit an $AdS_2 \\times S^3 \\times S^3 \\times Σ$ scaling limit, while the D2-D4-NS5 system does not admit an $AdS_3 \\times S^2 \\times S^3 \\times Σ$ scaling limit in which both spheres realize R-symmetries.",
+      "published": "2026-12-14T19:00:03.000Z",
+      "url": "https://arxiv.org/abs/2612.23138",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23134",
+      "title": "Molecular dynamics and holography: quasinormal spectra and transport",
+      "authors": [
+        "Gianluca Gregori",
+        "Pavel K. Kovtun",
+        "Andrei O. Starinets",
+        "Petar Tadić"
+      ],
+      "abstract": "We study the complex-frequency structure of thermal correlation functions and its relation to transport using molecular dynamics (MD), kinetic theory and holography. We simulate the dynamics of 5000 particles in a classical Lennard-Jones (LJ) fluid and resolve the shear-stress autocorrelation function into a finite sum of modes over the measured time intervals. The inferred spectrum contains both purely decaying and damped oscillatory modes and is qualitatively similar to holographic quasinormal spectra at finite density. Following the motion of these modes in the complex frequency plane along isotherms in the LJ phase diagram reveals a rearrangement consistent with a pole collision near the minimum of the kinematic viscosity. The dominant contribution to the shear viscosity shifts between modes as the density increases. Both the mode dynamics and their individual contributions to transport are compared with kinetic theory and holography. We also derive analytic expressions for the time-domain symmetrised current autocorrelation functions of ${\\cal N}=4$ supersymmetric Yang-Mills theory at zero and infinite coupling and of the M2-brane theory at infinite coupling, and discuss a possible frequency-domain interpolation between the two coupling limits of the ${\\cal N}=4$ theory. These results support the use of MD as a laboratory for investigating quasinormal spectra and their contributions to transport beyond systems admitting a classical gravitational description.",
+      "published": "2026-12-14T19:00:02.000Z",
+      "url": "https://arxiv.org/abs/2612.23134",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23136",
+      "title": "Neutrino self-refraction erases flavor imbalances before big bang nucleosynthesis",
+      "authors": [
+        "Maksym Ovchynnikov"
+      ],
+      "abstract": "Nonstandard cosmological scenarios at MeV temperatures generically leave the three neutrino flavors unequally populated. This flavor imbalance is crucial for the evolution of cosmic neutrinos and for big-bang nucleosynthesis. Studies of dense neutrino gases showed that neutrino self-refraction makes a flavor imbalance unstable to tiny perturbations that are anisotropic in momentum space. These grow until pair conversion erases the imbalance. We show that in nonstandard cosmological scenarios, pair conversion erases most of the imbalance down to photon temperatures between 0.2 and 1 MeV, depending on the size of the imbalance. In this regime, pair conversion largely removes the flavor imbalance as a degree of freedom through which these scenarios affect the early Universe. This leads to much tighter constraints, as we illustrate considering scenarios of late reheating and dark sectors coupled exclusively to the third neutrino mass eigenstate.",
+      "published": "2026-12-14T19:00:02.000Z",
+      "url": "https://arxiv.org/abs/2612.23136",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23119",
+      "title": "Separation of gravito-electromagnetic perturbations of rotating black holes in five-dimensional supergravity",
+      "authors": [
+        "Jorge E. Santos"
+      ],
+      "abstract": "We separate the coupled metric and Maxwell perturbations of the general charged rotating black hole of five-dimensional minimal gauged supergravity for generic parameters and separation constants. Two first-order symmetry operators act on the perturbations modulo gauge. Their joint eigenvalue equations give four sectors. In each sector we obtain one second-order angular equation and one second-order radial equation. We explain how to calculate both equations and reconstruct the physical fields. We give the boundary conditions for the separated quasinormal-mode problem in asymptotically AdS and asymptotically flat spacetimes. For unequal spins in AdS we follow quasinormal modes to small positive temperature. Their frequencies approach the supersymmetric corotating threshold, with damping rates proportional to the temperature on the branches studied. We also give a Whiting-style proof of mode stability at exact supersymmetry. A preserved Killing spinor excludes exponentially growing coupled modes with fixed AdS boundary sources for independent angular momenta.",
+      "published": "2026-12-14T19:00:01.000Z",
+      "url": "https://arxiv.org/abs/2612.23119",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23121",
+      "title": "Matching Inflationary Correlators across Nonlinear Metric Parametrizations",
+      "authors": [
+        "Giordano Cintia"
+      ],
+      "abstract": "We show that the invariance of a class of inflationary correlators under nonlinear reparametrizations of metric fluctuations becomes manifest only when gravitational backreaction is consistently included. To demonstrate this, we introduce a family of nonlinear metric parametrizations labeled by an arbitrary parameter $b$ and explicitly verify the $b$-independence of specific one-loop contributions to matter and graviton correlators. For a massless spectator scalar in de Sitter space, we compute the infrared logarithms generated by graviton loops in its momentum-space two-point function. The leading late-time logarithm cancels for arbitrary $b$, even when backreaction is neglected, extending the cancellation previously found for $b=1/2$. The $b$-dependence of the subleading logarithms cancels only after the corresponding background correction is included. In graviton correlators, we show that the scalar one-loop contribution to any quadratic correlator is likewise independent of $b$. Finally, when the expansion of metric fluctuations is organized around the classical scale factor, we show that different parametrizations can be matched through a $b$-dependent time reparametrization, provided backreaction is encoded in the background lapse.",
+      "published": "2026-12-14T19:00:01.000Z",
+      "url": "https://arxiv.org/abs/2612.23121",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -427,23 +837,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.22181",
-      "title": "Variational quantum algorithms for charge diffusion through multi-layered electrolyzer membranes",
-      "authors": [
-        "Timur Gubaev",
-        "Gabriele Eichfelder",
-        "Christian Dreßler",
-        "Jörg Schumacher"
-      ],
-      "abstract": "We present a hybrid quantum-classical variational algorithm that solves a one-dimensional ion diffusion problem with a diffusion constant that depends nonlinearly on the water concentration. This process is relevant for the exchange of hydroxide ions across a three-layer membrane in alkaline electrolyzers, where the ion concentration determines the chemical stability for longer time periods. We use $8$ to $32$ grid points across the membrane which are, respectively, resolved by $n = 3$ to $5$ data qubits for ideal state-vector and shot-based quantum simulations using the Qiskit software. We demonstrate the applicability of the variational algorithm to a problem with nontrivial boundary conditions and a practically realistic water concentration-dependence of the diffusion constant. This class of membrane transport problems allows an incremental increase of the physical complexity to explore the possibilities and limitations of variational quantum computing. We introduce cardinality-constrained optimization as a potential tool for the optimization of the architecture of the parameterized quantum circuits and demonstrate its applicability using a heuristic algorithm.",
-      "published": "2026-12-14T13:01:20.000Z",
-      "url": "https://arxiv.org/abs/2612.22181",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.22171",
       "title": "The Clock Remembers What the Horizon Forgets: Displacement Memory of Two Nearly-AdS$_2$ Black Holes",
       "authors": [
@@ -454,22 +847,6 @@
       "url": "https://arxiv.org/abs/2612.22171",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.22146",
-      "title": "Restoring propagation-resilient spatial entanglement in SPDC: detection and certification",
-      "authors": [
-        "Anit Ranjan Roy",
-        "Sourav Kesharee Sahoo",
-        "Harshawardhan Wanare"
-      ],
-      "abstract": "Quantum correlations of SPDC photons in the transverse spatial basis is a valuable high dimensional resource. However, accessing this resource has remained a challenge beyond the exit surface of the nonlinear crystal as free propagation results in a shear among the spatial coordinates due to fresnel diffraction. We demonstrate the retrieval of quantum correlation in an appropriate generalized coordinate, made accessible through fractional Fourier transform. This direct access further allows the construction of high dimensional mutually unbiased basis in the pixelated spatial domain. The high dimensional entanglement is crucial found to be propagation invariant across multiple metrics such as entanglement of formation and mutual predictability.",
-      "published": "2026-12-14T12:40:53.000Z",
-      "url": "https://arxiv.org/abs/2612.22146",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -564,52 +941,6 @@
       "url": "https://arxiv.org/abs/2612.22021",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.22014",
-      "title": "A Gravitational Ceiling in Quantum Computing",
-      "authors": [
-        "Le-Ran Liu",
-        "Tian Lan"
-      ],
-      "abstract": "Quantum mechanics describes microscopic systems at weak gravity, and general relativity describes macroscopic systems at strong gravity. We expect that a quantum-classical transition exists between quantum mechanics and general relativity, governed by the would-be theory of quantum gravity. As a quantum processor scales up, it may approach a gravitational ceiling, a scale at which gravity could appreciably affect global quantum. Dimensional analysis estimates the energy $E\\sim GM^2/R$ needed to keep long-range entanglement against gravity, where $M$ is the effective mass of entangles qubits and $R$ a length scale. Comparing $T=\\hbar/E$ with an algorithm's runtime $τ$, $Λ=τ/T$ estimates gravitational influence; $Λ\\sim1$ defines a gravitational ceiling. For an RSA-2048-scale superconducting quantum computer, $Λ\\sim10^{10}$, suggesting gravitational effects may emerge before large-scale quantum computing. This also indicates that large-scale quantum computers could serve as a platform for testing quantum gravity.",
-      "published": "2026-12-14T11:19:55.000Z",
-      "url": "https://arxiv.org/abs/2612.22014",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.21988",
-      "title": "Variable-Length Stop-Feedback Coding over Pure-State Binary Classical-Quantum Channels",
-      "authors": [
-        "Matteo Zecchin",
-        "Osvaldo Simeone"
-      ],
-      "abstract": "Stop feedback and variable-length coding are known to substantially improve finite-length achievable rates over classical memoryless channels compared with fixed-blocklength coding. In this work, we show that analogous gains hold for binary pure-state classical-quantum channels. Specifically, for a fixed average error probability and an average transmission-length constraint, we construct quantum variable-length stop-feedback (VLSF) codes that attain a higher asymptotic rate than fixed-blocklength coding. Their achievable rates approach this limit without the square-root rate penalty generally associated with fixed-blocklength codes, establishing zero dispersion.",
-      "published": "2026-12-14T11:07:06.000Z",
-      "url": "https://arxiv.org/abs/2612.21988",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.21910",
-      "title": "Unified Reconstruction of Bare- and Normal-Mode Hamiltonians in Superconducting Quantum Circuits",
-      "authors": [
-        "Kehui Yu",
-        "Quan Guan",
-        "Lijing Jin"
-      ],
-      "abstract": "Reconstructing quantum Hamiltonians from physical device layouts is essential to predictive superconducting quantum processor design, particularly when capacitive and inductive interactions coexist and compete. Conventional normal-mode quantization leaves these individual coupling contributions implicit in collective electromagnetic modes. Here, we introduce Y-parameter-based energy participation ratio (Y-EPR), a unified framework that establishes a symplectic mapping between bare- and normal-mode representations through generalized capacitive and inductive energy participation ratios, including both self and cross contributions, extracted from the frequency-dependent multiport admittance. Y-EPR reconstructs linear bare-mode Hamiltonians with separately resolved capacitive and inductive couplings, retaining both excitation-conserving and counter-rotating interactions, and nonlinear normal-mode Hamiltonians incorporating Josephson nonlinearities. Through an integrated layout-to-Hamiltonian workflow, we resolve competing interactions in a hybrid-coupled qubit--resonator system, identify distinct conditions for internal exchange cancellation and residual qubit--qubit ZZ suppression in double-transmon couplers, and demonstrate system-level Hamiltonian reconstruction of a two-dimensional qubit grid, encompassing both full-system and subsystem-selective descriptions from a single reference electromagnetic dataset. Y-EPR thus provides a computational foundation for predictive Hamiltonian engineering and quantum electronic design automation in scalable superconducting quantum processors.",
-      "published": "2026-12-14T10:23:44.000Z",
-      "url": "https://arxiv.org/abs/2612.21910",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -849,34 +1180,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.20989",
-      "title": "How a Small Dilaton Mass Shifts Black Hole Extremality",
-      "authors": [
-        "Karim Benakli"
-      ],
-      "abstract": "A massless dilaton allows charged black holes to carry more charge per unit mass than Reissner--Nordström black holes. Giving the dilaton a mass suppresses this excess for black holes larger than its Compton wavelength, while smaller black holes remain close to their massless dilatonic counterparts. We investigate how the extremality bound begins to depart from its massless value. We consider the Garfinkle--Horowitz--Strominger coupling and a quadratic potential for a dilaton of mass $m_s$, and denote by $Q$ the magnitude of the geometric charge, normalized so that the Reissner--Nordström extremal mass is $Q/\\sqrt{2}$. For static, spherically symmetric, asymptotically flat black holes with a single charge and a regular simple outer horizon, we find that the infimum of the geometric ADM mass at fixed $Q$ is $Q/2+Q^2m_s/8+o(Q^2m_s)$ in reduced Planck units as $m_sQ\\to0^+$. The leading correction is therefore linear in $m_s$, rather than quadratic as previously anticipated. Its origin lies far from the black hole, at distances of order $1/m_s$, where the scalar field is screened. We derive a lower bound valid on all branches in this class and construct a family of regular solutions that approaches it at leading order as the horizon area and the dilaton mass tend to zero. Our numerical results are in good agreement with the analytical prediction. We discuss the implications for the Weak Gravity Conjecture with stabilized moduli and for black hole fragmentation.",
-      "published": "2026-12-13T17:29:42.000Z",
-      "url": "https://arxiv.org/abs/2612.20989",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.20902",
-      "title": "Quantum-Spin Raychaudhuri Dynamics in DBI $k-$Essence Emergent Spacetime: Fermionic Backreaction and Focusing",
-      "authors": [
-        "Goutam Manna"
-      ],
-      "abstract": "We study quantum-spin corrections to gravitational focusing by deriving a generalized Raychaudhuri equation for fermionic flows in a Dirac-Born-Infeld (DBI) $k$-essence emergent spacetime. Our setup couples a noncanonical DBI scalar field, which induces an effective (emergent) metric, to a massive Dirac field that propagates minimally on this geometry. Starting from a single action for the gravitational, scalar, and fermionic sectors, we obtain the coupled field equations, the covariantly conserved fermionic current, and a semiclassical (WKB) expansion that governs spin-dependent propagation. Using the Dirac-current congruence as the relevant kinematical object, we derive an exact focusing equation in the emergent geometry and isolate the leading contributions from quantum gradients and spin, including spin-curvature coupling and the scalar-gradient forces characteristic of the DBI construction. We then incorporate fermionic backreaction in a self-consistent way and examine how these effects alter the usual convergence conditions. Finally, we discuss the implications for caustic formation and cosmological evolution, highlighting parameter regimes in which the combined effects of the emergent geometry and quantum spin corrections reduce focusing and may help prevent singular behavior.",
-      "published": "2026-12-13T15:52:57.000Z",
-      "url": "https://arxiv.org/abs/2612.20902",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.20899",
       "title": "Compact Hermitian manifolds of nonzero constant Chern holomorphic sectional curvature are Kähler",
       "authors": [
@@ -922,20 +1225,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.20663",
-      "title": "Rotating black holes in a five-dimensional magnetic Bertotti--Robinson background",
-      "authors": [
-        "Adolfo Cisterna"
-      ],
-      "abstract": "We construct two exact families of rotating black holes immersed in a magnetic Bertotti--Robinson universe in five dimensions. The construction relies on a singular Ricci-flat seed whose warped structure allows a magnetic Harrison transformation to generate the homogeneous $\\mathrm{AdS}_3\\times S^2$ background. Starting from the vacuum black-hole seed underlying the static solution, we introduce rotation by means of the inverse-scattering method prior to magnetisation. Within the class of dressing transformations considered here, the simultaneous introduction of two independent rotation parameters leads to a loss of Lorentzian signature outside the horizon. Nevertheless, the existence of two independent planes of rotation allows for two inequivalent constructions based on singly rotating seeds. Magnetisation along a hypersurface-orthogonal axial Killing field yields a solution of five-dimensional Einstein--Maxwell theory, whereas magnetisation along a twisted axial Killing field naturally leads to a solution of ungauged minimal supergravity, with a nonvanishing Chern--Simons contribution to the Maxwell equations. In the latter case, electromagnetic interactions induce a horizon Page charge and a second horizon angular momentum, despite the vanishing of the corresponding horizon angular velocity. Both families possess regular, nondegenerate horizons of spherical topology and are asymptotically locally $\\mathrm{AdS}_3\\times S^2$. They reduce to the same static black hole in the absence of rotation and recover the singly rotating Myers--Perry geometry in the limit of vanishing magnetic field. A particularly striking feature of both constructions is that the introduction of rotation preserves the regularity of the domain of outer communication, thereby avoiding the naked ring singularity encountered in the analytic extension of the four-dimensional Kerr--Bertotti--Robinson spacetime.",
-      "published": "2026-12-13T11:17:37.000Z",
-      "url": "https://arxiv.org/abs/2612.20663",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.20619",
       "title": "Revisiting Inert Doublet in the Light of Dark Matter, Collider and Gravitational Waves",
       "authors": [
@@ -961,20 +1250,6 @@
       "url": "https://arxiv.org/abs/2612.20516",
       "category": "Mathematics",
       "primaryCategory": "math.QA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.20461",
-      "title": "Separating Coupled Perturbations of a Charged Rotating Black Hole in Five Dimensions",
-      "authors": [
-        "Ye Zhou"
-      ],
-      "abstract": "We separate the coupled gravitational and electromagnetic perturbations of a charged rotating black hole in five-dimensional minimal supergravity. For a regular, asymptotically flat, nonextremal exterior with unequal spin magnitudes, the separated modes span all eight radiative polarizations at every positive real frequency. One mode suffices to maximize the reflected energy. Conversion between the fields depends on interference. We exhibit two electromagnetic waves with the same intensity in every direction whose reflected gravitational energies differ by a factor of about 560.",
-      "published": "2026-12-13T06:13:06.000Z",
-      "url": "https://arxiv.org/abs/2612.20461",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1010,20 +1285,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.20246",
-      "title": "Stringy corrections to the bouncing singularity and its resolution in a hyperbolic black hole near the Rindler temperature",
-      "authors": [
-        "Sašo Grozdanov"
-      ],
-      "abstract": "I investigate how the singularity of a black hole is seen in a dual thermal two-point function and how its imprint is resolved. I study a scalar operator in four-dimensional $\\mathcal N = 4$ supersymmetric Yang-Mills theory with $N$ colours and 't Hooft coupling $λ$ on hyperbolic space $H^3$. At the Rindler temperature, $β= 1/T = 2π$, the bulk geometry has no curvature singularity and the analytically continued retarded correlator is regular at $τ= π$ for all $N$ and $λ$. In the classical dual, heating the state gives a black hole with a spacelike curvature singularity. The two bouncing geodesics predict singularities in the correlator at times that approach $τ= π$ as $β\\to 2π$. I then ask whether the leading change in the correlator, which is quadratic in $β- 2π$, is singular at this separation. In the planar limit ($N \\to \\infty$) and at small $λ$, the first singularity appears as a logarithm at two loops. At $λ= \\infty$, Einstein gravity gives a fifth-order pole, while the $α'^3$ correction to supergravity gives an eleventh-order pole. Most importantly, however, after resumming the leading tree-level string contributions to all orders in $α' = λ^{-1/2}$, I find that the leading change in the correlator is finite and smooth at $τ= π$. The bouncing singularity is thus resolved, and expanding in $α'$ reproduces both poles, including their coefficients. Finally, assuming convergence of the thermal OPE on $H^3$, I find that at finite $N$ and any fixed temperature above the Rindler temperature, the continued retarded correlator is regular at both bouncing times. The leading semiclassical instanton contribution to the coefficient of $(β- 2π)^2$ nevertheless has a pole at $τ= π$, although the expansion about the instanton breaks down before this time is reached.",
-      "published": "2026-12-12T21:08:44.000Z",
-      "url": "https://arxiv.org/abs/2612.20246",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.20228",
       "title": "Killing for Symmetry: Constructing Functional Measures in Quantum Field Theory",
       "authors": [
@@ -1035,36 +1296,6 @@
       "url": "https://arxiv.org/abs/2612.20228",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.20202",
-      "title": "Squeezing all the Information out of the Bispectrum: Optimal Redshift Weighting for Primordial Non-Gaussianity",
-      "authors": [
-        "Fynn Janssen",
-        "Henry Grasshorn Gebhardt",
-        "Olivier Doré"
-      ],
-      "abstract": "Measuring local primordial non-Gaussianity (PNG) through the distribution of galaxies is an invaluable tool to constrain classes of inflationary models. As the signal is very weak, one must be careful when constructing estimators for summary statistics. Suboptimal data compression potentially loses parts of the signal. In this paper, we derive, for the first time, optimal redshift weights for the galaxy bispectrum multipoles to constrain local PNG. The same framework structurally recovers the well-known optimal weights for the galaxy power spectrum multipoles. We assume Gaussian covariances and employ the plane-parallel and distant-observer approximations to obtain analytically tractable results. We perform Fisher forecasts for a DESI-like survey, varying $f_\\mathrm{NL}$ and a redshift-independent offset in the linear bias $Δb_1$ for the power spectrum, and additionally the second-order bias offsets $Δb_2$ and $Δb_{G_2}$ for the bispectrum. We find a 17% and 29-30% reduction in the marginalized standard deviation $σ_{f_\\mathrm{NL}}$ compared to standard FKP weights for the power spectrum and bispectrum, respectively. We further examine how the gain in $σ_{f_\\mathrm{NL}}$ varies for samples with different bias parameters and number densities. Optimal redshift weighting for the bispectrum substantially narrows the gap between the power spectrum and bispectrum, bringing the bispectrum closer to being a standalone probe of local PNG.",
-      "published": "2026-12-12T19:33:39.000Z",
-      "url": "https://arxiv.org/abs/2612.20202",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "astro-ph.CO",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.20125",
-      "title": "Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors",
-      "authors": [
-        "Burhan Gülbahar"
-      ],
-      "abstract": "Store-and-query problems arise when a receiver must keep data until a later input selects the computation. A trapped-ion experiment recently certified quantum information advantage: classical protocols reaching a quantum memory's score provably need more bits than its qubits. We present, to our knowledge, the first quantum information advantage on superconducting IBM processors, certified under trusted isolation and stated loopholes in a proof-of-concept store-and-query task. Its 10 qubits amplitude-encode $2^{10}$ unstructured Gaussian records. A query names a random stabilizer basis; the score rates the records' energy at the reported graph frequency. We prove that a herald set before the query, with acceptance probability $α$, costs the certificate at most $\\log_2(1/α)$ bits. Two runs without storage certify 24.69 and 22.68 bits at 5 standard errors. Two heralded runs certify 11.84 and 18.16 bits after 16.64 and 8.32 $μ$s, only the second above its 12 stored qubits. A calibration-based noise model deviates from the mean scores by about 17%. A simulated heralded 20-qubit register would certify 9435 and 96 bits at assumed loading fidelities 1 and 0.1. The design points to exponentially larger memory advantages for receivers in massive communication networks if challenges of fault-tolerant hardware, loading, and storage times are solved.",
-      "published": "2026-12-12T17:05:02.000Z",
-      "url": "https://arxiv.org/abs/2612.20125",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1095,22 +1326,6 @@
       "abstract": "We propose to discuss a realization of the Georgi-Machacek (GM) type extension of the left-right (LR) symmetric model, in which the aligned vacuum expectation values of a real $SU(2)_L \\times SU(2)_R$ bitriplet can reach tens of GeV without spoiling $ρ\\approx 1$ at tree level. In the presence of the bitriplet and a light self-dual bidoublet, a tree-level custodial-preserving part of the left-right symmetric scalar potential can be constructed, which can give an aligned local minimum for both of them. We calculate the one-loop threshold correction from heavy gauge bosons to the difference between the triplet mass-squared parameters. The bitriplet current allows $W_R^\\pm$ to decay into $H_5^{\\pm\\pm}H_5^\\mp$. In the $W^\\pm W^\\pm W^\\mp Z$ final state, the same-sign $WW$ and $WZ$ invariant masses peak near the quintuplet mass. For the benchmark inputs, the cross section for this cascade summed over both $W_R$ charges is 31.9 fb at a 100 TeV proton collider. Mu3e Phase I and nEXO can test the lepton benchmark through $μ\\to 3e$ and ${}^{136}\\mathrm{Xe}$ neutrinoless double beta decay, respectively.",
       "published": "2026-12-14T15:58:30.000Z",
       "url": "https://arxiv.org/abs/2612.22567",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19775",
-      "title": "A unified framework for exotic injections on the cosmic microwave background III. Forecasting the sensitivity of CMB anisotropies and spectral distortions to exotic energy injection",
-      "authors": [
-        "Vivian Poulin",
-        "Wenzer Qin",
-        "Tracy R. Slatyer"
-      ],
-      "abstract": "This article is the third in a series developing a unified framework for predicting the effects of exotic energy injection on cosmic microwave background (CMB) anisotropies and spectral distortions. We use our newly-developed code \\textsc{ExoCLASS-DH} to combine Planck 2018 constraints with forecasts for the proposed FOSSIL mission, taking dark matter decaying to $e^+e^-$ or two photons as representative examples. Our forecasts include marginalization over a model for foregrounds (neglecting spatial dependence) and the astrophysical Compton-$y$ monopole. For decays to $e^+e^-$, we project that FOSSIL could strengthen lifetime bounds by more than an order of magnitude at MeV masses. Interestingly, this gain comes from the cascade-induced residual distortion, differing from the standard $μ$ and Compton-$y$ templates, that our new treatment includes for the first time: for decaying DM, energy injection into heating alone adds essentially no information once the astrophysical $y$ contribution is marginalized over. Including the distortion from $1+z<4$ strengthens the lifetime reach by nearly half a decade. With foregrounds and the astrophysical Compton-$y$ monopole known, futuristic configurations could reach lifetimes of $τ_χ\\sim10^{28}$~s for decays to $e^+e^-$ at masses up to $1$~GeV. However, foreground degeneracies limit the improvement at higher masses and for photon decays for long lived particles. On the other hand, spectral distortions represent the best probe of electromagnetic decays before recombination regardless of decay products. Improvement in foreground modeling, e.g.~using spatial information, could allow for greater sensitivity across a broad range of parameter space. These results establish the importance of predicting the full cascade spectrum through the present epoch when assessing future sensitivity to exotic energy injection.",
-      "published": "2026-12-12T08:59:45.000Z",
-      "url": "https://arxiv.org/abs/2612.19775",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-ph",
       "source": "arXiv",
@@ -1177,50 +1392,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.19515",
-      "title": "Scalar in de Sitter and quadratic $\\mathcal{R} ^2 $ gravity: Dyson-Schwinger Approach",
-      "authors": [
-        "Marco Frasca",
-        "Anish Ghoshal"
-      ],
-      "abstract": "Heavy fields during inflation imprint oscillatory, Boltzmann-suppressed signals on primordial non-Gaussianity, with frequency and amplitude fixed by their mass. For an interacting field this mass is the propagator pole, not the curvature of the effective potential. We compute the one-loop resonance of a tilted quartic scalar on four-dimensional de Sitter spacetime from a strict $\\hbar$ expansion of the Dyson-Schwinger hierarchy. The nonzero expectation value $\\langleφ\\rangle$ induces a cubic coupling $g_3=6λ\\langleφ\\rangle$, with $λ$ the quartic self-coupling, whose nonlocal self-energy splits the resonance pole from the curvature of the effective potential. Fixing the field normalization by a Euclidean response condition, we obtain a spectral representation in which three universal functions of the principal-series mass determine the pole-curvature splitting, the residue, and the width. We evaluate them with full curvature dependence and derive their flat-space limits and leading analytic curvature corrections. At large mass the width is suppressed as $e^{-πm/H}$, with $H$ the Hubble scale, whereas the splitting between the pole mass $m_{\\rm pole}$ and the static-response mass $M_C$, defined by the inverse response to a uniform source, tends to the finite flat-space value $m_{\\rm pole}^2-M_C^2=-\\hbar g_3^2(11/6-π/\\sqrt3)/(32π^2)$. Hence even a narrow resonance does not have its pole at $M_C$. The results hold for any canonical scalar with a local cubic self-coupling under the same state and mass assumptions. As an illustrative example we consider quadratic $\\mathcal{R}+\\mathcal{R}^2$ gravity; identifying this field with the scalaron requires a separate matching calculation. Finally, we compare the Dyson-Schwinger and functional renormalization group approaches perturbatively, establish an identity between them, and set up the two-loop extension.",
-      "published": "2026-12-12T00:39:37.000Z",
-      "url": "https://arxiv.org/abs/2612.19515",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19510",
-      "title": "Dynamical Dyonic Black Holes in Gauged Supergravity",
-      "authors": [
-        "Justin F. Vázquez-Poritz"
-      ],
-      "abstract": "We construct an exact time-dependent dyonic black hole solution in the $U(1)\\times U(1)$ truncation of four-dimensional $SO(4)$-gauged $N=4$ supergravity, whose time evolution is driven by a running dilaton-axion phase. When the total squared electric and magnetic charge is below a certain threshold, this describes a hyperbolic black hole evolving into a hotter black hole with more entropy, with an event horizon present throughout the evolution. When lifted to eleven dimensions, it describes non-extremal rotating M2-branes undergoing time evolution, corresponding to an exact quench of the M2-brane theory on ${\\mathbb R}\\times H^2$ between two thermal states at fixed R-charges.",
-      "published": "2026-12-12T00:27:31.000Z",
-      "url": "https://arxiv.org/abs/2612.19510",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19331",
-      "title": "Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$α$ Emission",
-      "authors": [
-        "Rebecca K. Leane",
-        "Gowri Sundaresan"
-      ],
-      "abstract": "Evaporating primordial black holes (PBHs) and many sub-GeV particle dark matter (DM) candidates produce photons and electrons with energies below the X-ray band or in the MeV gap between X-ray and gamma-ray telescopes. We probe these gaps using interstellar gas as the detector, in which the deposited energy makes hydrogen glow in H$α$, its red 656 nm line. Using MUSE/VLT H$α$ observations of the quiescent dwarf galaxy Leo T, we exclude evaporating PBHs as all of the DM below $\\sim1.1\\times10^{17}$g, and set the strongest limits on their abundance from $\\sim 10^{15}$ to $10^{17}$g. We also set updated and leading model-independent limits on sub-GeV DM annihilation and decay, and apply them to obtain leading sensitivity to sterile neutrinos, Higgs portal scalars, and dark photons in parts of the MeV range. Deeper observations and additional target dwarfs can improve all of these sensitivities substantially.",
-      "published": "2026-12-11T19:59:57.000Z",
-      "url": "https://arxiv.org/abs/2612.19331",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.19292",
       "title": "Moduli Space of Super Harish--Chandra Pairs, Superlinear Geometric Sructures and Lorentz Supertransformations",
       "authors": [
@@ -1231,25 +1402,6 @@
       "url": "https://arxiv.org/abs/2612.19292",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19249",
-      "title": "Direct Detection of Atomic Dark Matter",
-      "authors": [
-        "Zackaria Chacko",
-        "David Curtin",
-        "Ina Flood",
-        "Michael Geller",
-        "Keegan Humphrey",
-        "Yuhsin Tsai"
-      ],
-      "abstract": "We conduct the first systematic study of direct detection of atomic dark matter (aDM). We consider a framework in which aDM makes up a subcomponent of the total dark matter density, and where the Standard Model (SM) interacts with the dark sector through kinetic mixing between the photon and the dark photon. To account for the large astrophysical variation in possible aDM distributions in the Milky Way, we adopt benchmarks for limiting cases where the aDM forms an atomic halo, an ionized halo, or an ionized disk. In most of parameter space, we expect the aDM in our Milky Way to be ionized. Cooling rates that are similar to or faster than the SM then favor the ionized disk distribution. For this case, we find that dark electrostatic plasma effects arising from gravitational focusing and collisional capture of aDM by the Earth and Sun play an important role. These celestial bodies can support a macroscopic dark electrostatic potential that repels dark protons while attracting dark electrons. As a result, the sensitivity of direct detection experiments is altered by orders of magnitude compared to the naive estimates, greatly enhancing the signal for dark electrons while suppressing that of dark protons. Slow cooling rates favor an ionized halo distribution, which predicts very fast dark electrons and hence excellent reach for direct detection. For a dark gauge coupling larger than its electromagnetic counterpart in the SM, there is a window where an atomic halo is the most likely distribution. For this case, we present direct detection constraints that incorporate the effects of dark atomic form factors and the mean free path in the galaxy.",
-      "published": "2026-12-11T19:00:01.000Z",
-      "url": "https://arxiv.org/abs/2612.19249",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1272,21 +1424,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.19003",
-      "title": "Summing up superstring scattering",
-      "authors": [
-        "Lorenz Eberhardt",
-        "Sebastian Mizera"
-      ],
-      "abstract": "String theory's perturbative S-matrix is defined as a sum over worldsheet geometries, yet explicit scattering amplitudes beyond tree level at finite energies had remained out of reach until recently. We build on recent methods that convert moduli-space integrals into convergent sums, making the resonance structure of string amplitudes manifest and avoiding the exponential cancellations that plague direct numerical evaluation. This allows us to compute resummed partial waves and quantify inelasticity of the resonances. As a benchmark of our understanding of string perturbation theory, we present the four-graviton amplitude in type II superstring theory with its resonance poles resummed, connecting the low-energy effective field theory regime to high energies. In the high-energy fixed-angle regime, we classify all the dominant complex saddle points which produce increasingly erratic oscillations.",
-      "published": "2026-12-11T18:51:43.000Z",
-      "url": "https://arxiv.org/abs/2612.19003",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.18906",
       "title": "Unreduced L2 Lefschetz Properties and the Euler Characteristic of Symplectically Hyperbolic Manifolds",
       "authors": [
@@ -1298,22 +1435,6 @@
       "url": "https://arxiv.org/abs/2612.18906",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18856",
-      "title": "Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions",
-      "authors": [
-        "Haotian Li",
-        "Zuowei Liu",
-        "Ningqiang Song"
-      ],
-      "abstract": "Nuclear reactors provide intense, controlled sources of MeV-scale axions that freely escape the core even at large couplings. We present a comprehensive study of reactor axions produced and detected solely through hadronic axion-nucleon interactions, overcoming the trapping barrier that limits astrophysical probes. Using nuclear shell-model calculations, we evaluate previously unexplored $^{11}\\mathrm{B}^*$ deexcitation axion lines. Employing Bugey-5 heavy-water data via axion dissociation with these lines closes the entire remaining Turner window above SNO for pure proton coupling. Mapped onto the axion-photon plane, this bound yields a cosmology-independent exclusion of the cosmological triangle for KSVZ and nearly all DFSZ benchmarks. We also derive the first consistent nonrelativistic cross section for inverse Compton-like scattering $a+A\\to A+γ$. Applied to NEON and TEXONO data with full simulations, it sets the leading laboratory limits for $m_a\\gtrsim 30$~keV, excluding $|C_{aN}|\\gtrsim 0.07$--$0.1$~GeV$^{-1}$ up to $m_a\\lesssim 4.45$~MeV for isoscalar coupling, while resonant absorption on $^7\\mathrm{Li}$ and $^{11}\\mathrm{B}$ in SoLid can push sensitivity down to $\\mathcal{O} (10^{-4})$~GeV$^{-1}$.",
-      "published": "2026-12-11T17:13:29.000Z",
-      "url": "https://arxiv.org/abs/2612.18856",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1346,85 +1467,6 @@
       "url": "https://arxiv.org/abs/2612.18853",
       "category": "AI for Science",
       "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18703",
-      "title": "Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures",
-      "authors": [
-        "Waqas Ahmed",
-        "George K. Leontaris"
-      ],
-      "abstract": "Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the standard radiation-era mapping between the primordial curvature spectrum and scalar-induced gravitational waves (SIGWs), clarifying where the four-dimensional treatment remains a useful benchmark and where a higher-dimensional analysis is required. We compare illustrative PBH and gravitational-wave benchmarks with spectral-distortion limits, abundance arguments, pulsar-timing data, and future detector reach. Finally, we identify the main ingredients needed for a quantitative test of dark-dimension PBHs: a consistent formation history, an emission model incorporating brane and bulk channels, and a treatment of massive KK tensor modes.",
-      "published": "2026-12-11T15:38:24.000Z",
-      "url": "https://arxiv.org/abs/2612.18703",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18442",
-      "title": "Symmetry of Defect-Seeded Bounce",
-      "authors": [
-        "Ryusuke Jinno",
-        "Shogo Matake"
-      ],
-      "abstract": "We prove symmetry properties of bounce solutions describing soliton-seeded vacuum decay. We show that every bounce possesses $O(3)$ symmetry in the presence of a domain wall and $O(2)$ symmetry in the presence of a global cosmic string. Our analysis is based on reduced variational problems adapted to the space-dependent boundary conditions associated with the soliton configurations, together with rescaling arguments relating their minimizers to least-action bounce solutions. These results provide a justification for the symmetry assumptions commonly used in studies of soliton-seeded tunneling.",
-      "published": "2026-12-11T12:46:49.000Z",
-      "url": "https://arxiv.org/abs/2612.18442",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18245",
-      "title": "Boosted Dark Matter Across The Cosmic Ray Energy Spectrum",
-      "authors": [
-        "David Alonso-González",
-        "David Cerdeño",
-        "Alejandro Ibarra",
-        "Alessia Musumeci"
-      ],
-      "abstract": "Cosmic rays can transfer part of their energy to dark matter (DM) particles, producing a boosted component that can be detected in experiments otherwise insensitive to light DM. In this work, we investigate the production of boosted DM across the cosmic ray energy spectrum, from Galactic cosmic rays at lower energies to ultra-high-energy cosmic rays (UHECRs) of extragalactic origin. In our calculation, we account for the loss of coherence in DM-nucleus scattering, both in the production of boosted DM and in its propagation through the Earth. We derive constraints on the spin-independent DM-proton scattering cross section from XENONnT and MiniBooNE, as well as projected sensitivities for XLZD and DUNE. We find that the sensitivity of the experiments considered is largely determined by the Galactic contribution, although the extragalactic contribution can be non-negligible in some instances.",
-      "published": "2026-12-11T09:48:41.000Z",
-      "url": "https://arxiv.org/abs/2612.18245",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18235",
-      "title": "Towards Viable QCD Axions in Free Fermionic Heterotic String Models",
-      "authors": [
-        "Eman Basaad",
-        "Luke A. Detraux",
-        "Alon E. Faraggi"
-      ],
-      "abstract": "We investigate three classes of axions arising in Standard--like heterotic string models constructed within the free fermionic formulation and assess their viability as Peccei--Quinn axion candidates. The model--independent axion has a decay constant set by the string scale, typically several orders of magnitude above the phenomenologically preferred range. Our analysis of the FNY model shows that axions associated with anomalous gauge symmetries have decay constants determined by the high Fayet--Iliopoulos symmetry-breaking scale, while those arising from global symmetries may acquire substantial non-perturbative masses through hidden-sector gauge dynamics. Motivated by these limitations, we classify the allowed non-enhanced hidden-sector gauge groups and present a model with hidden gauge symmetry $SU(2)_H^4 \\times U(1)^4$. In this model, we identify a candidate Peccei--Quinn symmetry with vanishing mixed anomalies involving the hidden non-Abelian gauge factors, potentially mitigating harmful, non-perturbative contributions to the axion potential from hidden-sector gauge dynamics. We further identify a gauge-neutral scalar charged under a residual global $U(1)$ symmetry, providing a candidate for spontaneous Peccei--Quinn symmetry breaking at an intermediate scale. However, the mechanism responsible for stabilising the required vacuum expectation value remains an open question. Our results provide a promising route towards identifying phenomenologically viable string models capable of accommodating QCD axions.",
-      "published": "2026-12-11T09:41:11.000Z",
-      "url": "https://arxiv.org/abs/2612.18235",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18113",
-      "title": "Beyond the Abrikosov-Nielsen-Olesen String in an SU(2) Gauge Theory",
-      "authors": [
-        "Akifumi Chitose",
-        "Masahiro Ibe",
-        "Satoshi Shirai"
-      ],
-      "abstract": "We investigate string solutions in an SU(2) gauge theory with adjoint and fundamental Higgs fields. Using two-dimensional lattice relaxation, we identify a new class of solutions, which we call core-condensed strings in the parameter region where the embedded Abrikosov-Nielsen-Olesen (ANO) strings are classically unstable. These solutions develop a nonvanishing gauge-invariant Higgs condensate localized around the string core, while retaining the same magnetic flux with the ANO strings. Motivated by their rotationally symmetric structure, we construct a radial ansatz that reproduces the lattice solutions and allows us to explore their properties and classical stability.",
-      "published": "2026-12-11T07:53:18.000Z",
-      "url": "https://arxiv.org/abs/2612.18113",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1626,20 +1668,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.13494",
-      "title": "Complete asymptotics of the Kähler-Ricci flow on K-semistable Fano manifolds",
-      "authors": [
-        "Shing Tak Lam"
-      ],
-      "abstract": "We prove that the asymptotics of the Kähler-Ricci flow on a K-semistable Fano manifold with smooth K-polystable degeneration are determined by a sequence of test configurations, induced from the iterated balancing filtration of Haiden-Katzarkov-Kontsevich-Pandit and Ibáñez Núñez. This proves an algebro-geometric refinement of a conjecture of La Nave-Tian in this setting. We prove the analogous result for the inverse Monge-Ampère flow, introduced by Collins-Hisamoto-Takahashi, using the moment map interpretation of the Ding functional due to Donaldson. The result for the Kähler-Ricci flow follows from a comparison between the two flows on K-semistable Fano manifolds, using Perelman's estimates for the Kähler-Ricci flow and an inequality due to Donaldson relating the Ding functional and the $H$-functional. As an application, we describe the asymptotics of the Kähler-Ricci flow on certain deformations of the Mukai-Umemura threefold studied by Tian.",
-      "published": "2026-12-08T16:55:52.000Z",
-      "url": "https://arxiv.org/abs/2612.13494",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.13271",
       "title": "Quantum number based machine learning of observables",
       "authors": [
@@ -1682,7 +1710,7 @@
       "published": "2026-12-14T17:57:26.000Z",
       "url": "https://arxiv.org/abs/2612.22806",
       "category": "AI for Science",
-      "primaryCategory": "cs.AI",
+      "primaryCategory": "cs.LG",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1717,22 +1745,6 @@
       "abstract": "Purpose: To systematically assess probabilistic deep learning approaches for uncertainty-aware diffusion MRI (dMRI) parameter estimation across biophysical models with different levels of complexity and parameter identifiability. Methods: Mixture Density Networks (MDNs) and Normalizing Flows (NFs) were systematically compared within a common experimental framework across five biophysical models: Ball-Ball-T2, Ball-Zeppelin- T2, Zeppelin-Zeppelin-T2, Ball-Stick, and SANDI. Models were trained on simulated data using systematic hyperparameter optimization with Optuna and evaluated on synthetic data and in vivo acquisitions of human muscle and brain. Performance was assessed using complementary metrics of parameter estimation accuracy, posterior calibration, sharpness, and overall probabilistic quality. Results: Probabilistic DNNs achieved parameter estimation accuracy comparable to deterministic networks while additionally providing uncertainty estimates. Across the investigated biophysical models, MDNs and NFs yielded similar performance in terms of marginal calibration, sharpness, and overall probabilistic quality, with differences depending on model complexity and parameter identifiability. Conclusion: This study provides a systematic cross-model assessment of probabilistic DNNs for uncertainty-aware dMRI parameter estimation. MDNs achieved comparable marginal uncertainty quantification to NFs at substantially lower computational cost, supporting their use as an efficient and practical choice for voxel-wise, parameter-wise uncertainty estimation.",
       "published": "2026-12-14T14:47:15.000Z",
       "url": "https://arxiv.org/abs/2612.22380",
-      "category": "AI for Science",
-      "primaryCategory": "cs.AI",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.22353",
-      "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
-      "authors": [
-        "Dan Mitrea",
-        "Tudor Cioara",
-        "Liana Toderean"
-      ],
-      "abstract": "The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions. In this paper, we address this problem by introducing a decentralized coordination mechanism that combines AI agents, blockchain-based smart contracts, and physics-informed validation. Each AI agent, representing a specific grid-forming inverter, declares the inverter's expected power contribution for each coordination epoch, while smart contracts enforce the coordination rules and maintain an immutable record of declared and observed behaviour. A physics-based detection mechanism, combining cumulative-sum change detection with feeder-level physical constraints, identifies deviations between the agent's declarations and the associated inverter's physical behaviour without interfering with real-time stability dynamics. The AI agents are linked to their corresponding physical inverters through an ERC-8004-based identity and reputation layer offering a verifiable on-chain identity and enabling accountability and adaptive reduction of the inverter's contribution when misbehaviour is detected. Evaluation results using the PTProsumer dataset show that coordination reduces the mean absolute frequency deviation from 133 to 47 mHz under honest operation. When two of four malicious agents collaborate, detection reduces the deviation from 223 to 80 mHz, while incorporating declared uncertainty reduces false penalties from 18 to 6 per day. Experiments with up to 100 inverters demonstrate manageable computational and blockchain overhead.",
-      "published": "2026-12-14T14:34:05.000Z",
-      "url": "https://arxiv.org/abs/2612.22353",
       "category": "AI for Science",
       "primaryCategory": "cs.AI",
       "source": "arXiv",
