@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:45:59.512Z",
+  "updatedAt": "2026-12-16T09:00:17.481Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -1065,6 +1065,22 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.23245",
+      "title": "Spacetime mutual information for generalized free fields",
+      "authors": [
+        "Raúl Arias",
+        "Marina Huerta",
+        "Pedro Martinez"
+      ],
+      "abstract": "Generalized free fields (GFFs) with a continuous spectral density have no local stress tensor, and while the timelike tube theorem holds for them, the time-slice property fails. We quantify this failure using Sorkin's prescription for spacetime entanglement entropy to compute mutual information directly from spacetime correlators of conformal scalar and Dirac GFFs in $1+1$ dimensions. A timelike lens recovers the mutual information of its parent diamond as the cutoff is raised, as required by the timelike tube theorem. A spacelike lens with half the parent diamond's spacetime volume contains a full Cauchy interval of the diamond but retains only part of its long-distance mutual information. For the conformal scalar GFF this fraction is about $60\\%$ at $Δ=1/2$, and we obtain the mutual information as a function of the cross-ratio, reproducing the known long-distance coefficient and, near contact, the divergence predicted holographically. For the Dirac GFF of dimension $1/2+ν$ the fraction is about $56\\%$ at $ν=1/4$; the long-distance mutual information of thin lenses is consistent with a $ρ^{2ν}$ suppression, where $ρ$ is the relative temporal thickness, and the deficit vanishes at the unitarity bound $ν=0$, where the field is free.",
+      "published": "2026-12-14T19:40:41.000Z",
+      "url": "https://arxiv.org/abs/2612.23245",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.23221",
       "title": "Adding edges to type-0A superstrings I: The matrix integral",
       "authors": [
@@ -1408,20 +1424,6 @@
       "url": "https://arxiv.org/abs/2612.22067",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.22038",
-      "title": "Supersymmetry from 1980 to 2000",
-      "authors": [
-        "Riccardo Barbieri"
-      ],
-      "abstract": "A synthetic description of the development of supersymmetry in the context of particle physics from 1980 to the year 2000, with a suspended conclusion.",
-      "published": "2026-12-14T11:39:08.000Z",
-      "url": "https://arxiv.org/abs/2612.22038",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
