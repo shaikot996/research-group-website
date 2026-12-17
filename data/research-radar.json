@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:54:49.782Z",
+  "updatedAt": "2026-12-17T01:06:16.714Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -17,6 +17,79 @@
       "url": "https://arxiv.org/abs/2612.22860",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.23426",
+      "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
+      "authors": [
+        "S\\\"oren Kotlewski",
+        "Michael Stepniczka"
+      ],
+      "abstract": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\\mathcal{N}=2$ effective supergravity theory. We study this ideal for families with any number $h^{2,1}$ of complex structure moduli. Assuming mirror symmetry, we prove that it is the annihilator of any nonzero period and has holonomic rank $2(h^{2,1}+1)$. For $h^{2,1} \\geq 2$, we further prove that it has a filtered generating set of $N_2$ operators of order two and a family-dependent number $N_3$ of operators of order three. Our main result is an algorithm, implemented in the Python package toricpf, that computes such sets for $\\mathcal{A}$-hypergeometric Calabi-Yau families and certifies that they are correct and complete. Its input is the fundamental period at large complex structure, given in closed form by the GLSM charges of the mirror. Since toric hypersurfaces fall into this class, we apply the algorithm to all families in the Kreuzer-Skarke list with $h^{2,1} \\leq 6$ and favorable mirror, to a random sample at $h^{2,1}=7$, and one family at $h^{2,1}=8$, certifying all of them for $h^{2,1} \\leq 5$, and 16136 of 16608 at $h^{2,1}=6$. From these, more than 22000 certified ideals, we conjecture that $N_3$ is always $0$ or $h^{2,1}-1$ for such families. We also apply the algorithm to a complete intersection, the five-parameter family of Hulek-Verrill threefolds, whose periods are the maximal cuts of four-loop banana integrals in two dimensions. We prove mirror symmetry for this family, determine a filtered generating set of ten operators of order two, and propose generators for the Picard-Fuchs ideal of Hulek-Verrill manifolds in every dimension.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23426",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.24312",
+      "title": "Universal Ergodicity, Spectral Gaps, and Schatten Asymptotics on the Noncommutative Two-Torus",
+      "authors": [
+        "Mahouton Norbert Hounkonnou"
+      ],
+      "abstract": "We establish ergodicity of the quantum Markov dynamics associated with a two-parameter family of inner-perturbed Fourier derivations on rotation algebras at every real deformation. An exact Bessel representation of the overlap of their kernels yields uniform Poincar\\'e inequalities on bounded parameter sets and global spectral gaps at fixed rational deformation. Rational limiting singular values depend on the denominator parity, whereas irrational anisotropic limits yield an elliptic spectral density, moment asymptotics and a counting law. In balanced commutative scaling $S\\theta_S\\to c$ as $S\\to\\infty$, the limiting overlap is Hilbert--Schmidt exactly when $4\\pi|c|<1$. Nevertheless, convergence holds in every fixed Schatten class of order $p>2$, and the limiting overlap is strictly contractive. The regularized determinant has a positive limit and the asymptotic spectral gap is bounded below by $(1+16\\pi^2c^2)^{-1}$. These estimates imply exponential relaxation of the associated quantum Markov semigroup.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.24312",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.24518",
+      "title": "The Dirac Operator on the Hyperbolic Clifford Algebra - Part II",
+      "authors": [
+        "E. Notte-Cuello",
+        "J. M. Hoff da Silva"
+      ],
+      "abstract": "In this work we define and study Dirac operators on the hyperbolic Clifford algebra $\\mathbb R^H=\\mathcal{C}\\ell(H_V)$, the ``mother algebra'' of the hyperbolic space $H_V=V\\oplus V^*$, in three stages of increasing generality. First, the it standard hyperbolic Dirac operator $\\partial\\!\\!/_H=\\partial\\!\\!/_H^{+}+\\partial\\!\\!/_H^{-}$ on the hyperbolic Clifford bundle $\\mathcal{C}\\ell(H(M))$, whose two halves are Dirac-type operators for $\\mathring g$ and $-\\mathring g$ obtained from the isotropic extension of the Levi-Civita connection. Second, its generalization $\\boldsymbol{\\partial}_H$ to an arbitrary linear connection with torsion and non-metricity. Third, the spinorial Dirac operator $\\partial^s_H$ on the hyperbolic spin-Clifford bundle, defined through the anchor of $TM\\oplus T^*M$, for which we compute the square, the decomposition into two Dirac-type operators, the Hodge--de Rham realization on the canonical ideal spinor bundle and the Dirac--Hestenes form. Finally we analyse the corresponding Dirac equation: we prove its covariance, a no-go result for massive solutions with the anchor operator, and its reduction to the Dirac--K\\\"ahler equation when the positive half of the operator is used.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.24518",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.24577",
+      "title": "Tracy-Widom calculus, noncommutative algebra, and Edgeworth expansions for unitary ensembles",
+      "authors": [
+        "Frederik Alexander",
+        "Folkmar Bornemann"
+      ],
+      "abstract": "In the Tracy-Widom calculus, Fredholm determinants of integrable kernels are naturally studied in two steps. The first expresses their logarithmic derivatives at the endpoints in terms of auxiliary quantities and derives a closed system of differential equations for these quantities. The second integrates this system, using Painlev\\'e theory or other differential-algebraic methods, to obtain explicit representations. Both steps are algebraic in nature, and in this paper we make their algorithmic content explicit. Rather than hard-coding the resulting formulas, we formalize the underlying objects and reduce the derivation of auxiliary equations to two rewriting moves on operator words. We implement the resulting algorithm in SageMath using noncommutative operator algebra; the implementation is provided as supplementary material. As an application, we compute the first three finite-$N$ correction terms to the bulk scaling limit of the circular unitary ensemble (CUE) and to the hard-edge scaling limit of the Laguerre unitary ensemble (LUE). This extends previous work of the second author on the soft-edge scaling limits of the Gaussian unitary ensemble (GUE) and the LUE.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.24577",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.24617",
+      "title": "Spin Dirac operators and Sullivan's conjecture on the smoothability of Lipschitz manifolds",
+      "authors": [
+        "Yuan Gao"
+      ],
+      "abstract": "We prove the smoothability conclusion in Sullivan's Dirac-operator conjecture: a closed oriented Lipschitz manifold admits a compatible smoothing if and only if it carries a cotangent structure whose local spin Dirac operators are essentially self-adjoint relative to the boundary near every point. We show that this condition holds near a point precisely when the cotangent structure has local degree one there. When the local degree is one everywhere, the given cotangent structure admits arbitrarily close approximations by cotangent structures induced by compatible smoothings. If the given bundle also carries a global spin structure, then for each sufficiently close approximation of the cotangent structure, the self-adjoint closure of the Dirac operator of the original cotangent structure represents the spin fundamental class of the corresponding smoothing with the transported spin structure. In even dimensions we obtain the twisted index formula.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.24617",
+      "category": "Mathematics",
+      "primaryCategory": "math.DG",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -484,35 +557,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.24617",
-      "title": "Spin Dirac operators and Sullivan's conjecture on the smoothability of Lipschitz manifolds",
-      "authors": [
-        "Yuan Gao"
-      ],
-      "abstract": "We prove the smoothability conclusion in Sullivan's Dirac-operator conjecture: a closed oriented Lipschitz manifold admits a compatible smoothing if and only if it carries a cotangent structure whose local spin Dirac operators are essentially self-adjoint relative to the boundary near every point. We show that this condition holds near a point precisely when the cotangent structure has local degree one there. When the local degree is one everywhere, the given cotangent structure admits arbitrarily close approximations by cotangent structures induced by compatible smoothings. If the given bundle also carries a global spin structure, then for each sufficiently close approximation of the cotangent structure, the self-adjoint closure of the Dirac operator of the original cotangent structure represents the spin fundamental class of the corresponding smoothing with the transported spin structure. In even dimensions we obtain the twisted index formula.",
-      "published": "2026-12-15T14:59:53.000Z",
-      "url": "https://arxiv.org/abs/2612.24617",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24577",
-      "title": "Tracy-Widom calculus, noncommutative algebra, and Edgeworth expansions for unitary ensembles",
-      "authors": [
-        "Frederik Alexander",
-        "Folkmar Bornemann"
-      ],
-      "abstract": "In the Tracy-Widom calculus, Fredholm determinants of integrable kernels are naturally studied in two steps. The first expresses their logarithmic derivatives at the endpoints in terms of auxiliary quantities and derives a closed system of differential equations for these quantities. The second integrates this system, using Painlevé theory or other differential-algebraic methods, to obtain explicit representations. Both steps are algebraic in nature, and in this paper we make their algorithmic content explicit. Rather than hard-coding the resulting formulas, we formalize the underlying objects and reduce the derivation of auxiliary equations to two rewriting moves on operator words. We implement the resulting algorithm in SageMath using noncommutative operator algebra; the implementation is provided as supplementary material. As an application, we compute the first three finite-$N$ correction terms to the bulk scaling limit of the circular unitary ensemble (CUE) and to the hard-edge scaling limit of the Laguerre unitary ensemble (LUE). This extends previous work of the second author on the soft-edge scaling limits of the Gaussian unitary ensemble (GUE) and the LUE.",
-      "published": "2026-12-15T14:40:15.000Z",
-      "url": "https://arxiv.org/abs/2612.24577",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.24567",
       "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
       "authors": [
@@ -551,21 +595,6 @@
       "url": "https://arxiv.org/abs/2612.24536",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24518",
-      "title": "The Dirac Operator on the Hyperbolic Clifford Algebra - Part II",
-      "authors": [
-        "E. Notte-Cuello",
-        "J. M. Hoff da Silva"
-      ],
-      "abstract": "In this work we define and study Dirac operators on the hyperbolic Clifford algebra $\\mathbb R^H=\\mathcal{C}\\ell(H_V)$, the ``mother algebra'' of the hyperbolic space $H_V=V\\oplus V^*$, in three stages of increasing generality. First, the it standard hyperbolic Dirac operator $\\partial\\!\\!/_H=\\partial\\!\\!/_H^{+}+\\partial\\!\\!/_H^{-}$ on the hyperbolic Clifford bundle $\\mathcal{C}\\ell(H(M))$, whose two halves are Dirac-type operators for $\\mathring g$ and $-\\mathring g$ obtained from the isotropic extension of the Levi-Civita connection. Second, its generalization $\\boldsymbol{\\partial}_H$ to an arbitrary linear connection with torsion and non-metricity. Third, the spinorial Dirac operator $\\partial^s_H$ on the hyperbolic spin-Clifford bundle, defined through the anchor of $TM\\oplus T^*M$, for which we compute the square, the decomposition into two Dirac-type operators, the Hodge--de Rham realization on the canonical ideal spinor bundle and the Dirac--Hestenes form. Finally we analyse the corresponding Dirac equation: we prove its covariance, a no-go result for massive solutions with the anchor operator, and its reduction to the Dirac--Kähler equation when the positive half of the operator is used.",
-      "published": "2026-12-15T14:07:11.000Z",
-      "url": "https://arxiv.org/abs/2612.24518",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1004,21 +1033,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.23426",
-      "title": "Picard-Fuchs Ideals from Mirror Symmetry: An Algorithm for Multiparameter Calabi-Yau Threefolds",
-      "authors": [
-        "Sören Kotlewski",
-        "Michael Stepniczka"
-      ],
-      "abstract": "The Picard-Fuchs ideal is central to the study of Calabi-Yau manifolds, as its solutions are the periods, which govern the geometry of the complex structure moduli space. In type IIB string compactifications on Calabi-Yau threefolds, the periods determine the dynamics of the vector multiplets of the four-dimensional $\\mathcal{N}=2$ effective supergravity theory. We study this ideal for families with any number $h^{2,1}$ of complex structure moduli. Assuming mirror symmetry, we prove that it is the annihilator of any nonzero period and has holonomic rank $2(h^{2,1}+1)$. For $h^{2,1} \\geq 2$, we further prove that it has a filtered generating set of $N_2$ operators of order two and a family-dependent number $N_3$ of operators of order three. Our main result is an algorithm, implemented in the Python package toricpf, that computes such sets for $\\mathcal{A}$-hypergeometric Calabi-Yau families and certifies that they are correct and complete. Its input is the fundamental period at large complex structure, given in closed form by the GLSM charges of the mirror. Since toric hypersurfaces fall into this class, we apply the algorithm to all families in the Kreuzer-Skarke list with $h^{2,1} \\leq 6$ and favorable mirror, to a random sample at $h^{2,1}=7$, and one family at $h^{2,1}=8$, certifying all of them for $h^{2,1} \\leq 5$, and 16136 of 16608 at $h^{2,1}=6$. From these, more than 22000 certified ideals, we conjecture that $N_3$ is always $0$ or $h^{2,1}-1$ for such families. We also apply the algorithm to a complete intersection, the five-parameter family of Hulek-Verrill threefolds, whose periods are the maximal cuts of four-loop banana integrals in two dimensions. We prove mirror symmetry for this family, determine a filtered generating set of ten operators of order two, and propose generators for the Picard-Fuchs ideal of Hulek-Verrill manifolds in every dimension.",
-      "published": "2026-12-14T23:07:51.000Z",
-      "url": "https://arxiv.org/abs/2612.23426",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.23320",
       "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
       "authors": [
@@ -1428,6 +1442,21 @@
       "status": "Preprint"
     },
     {
+      "id": "2608.04387",
+      "title": "Tensor Network Formulation of $\\mathcal{PT}$-Symmetric Quantum Field Theory",
+      "authors": [
+        "Yasuyuki Hatsuda",
+        "Kengo Kikuchi"
+      ],
+      "abstract": "We develop a non-perturbative analytic tensor network formulation of $\\mathcal{PT}$-symmetric scalar field theories defined on complex integration contours. Applying this formulation to the two-dimensional $\\mathcal{PT}$-symmetric $\\phi^4$ theory at negative quartic coupling, we derive an explicit analytic expression for the initial tensor and show that its components separate into even and odd sectors according to the parity of the sum of the tensor indices. We further formulate the theory on an alternative complex contour and analytically establish, in arbitrary dimensions, an exact finite-volume relation between the lattice partition function defined on this contour and the real part of the analytic continuation of the Hermitian lattice $\\phi^4$ partition function to negative quartic coupling.",
+      "published": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2608.04387",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.21171",
       "title": "Twisted equivariant HKR theorem and the small quantum group",
       "authors": [
@@ -1641,36 +1670,6 @@
       "url": "https://arxiv.org/abs/2612.17127",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.17031",
-      "title": "Hölder estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds",
-      "authors": [
-        "Yuxuan Hu",
-        "Bin Zhou"
-      ],
-      "abstract": "We show that $\\frac{2}{np^*}$ is the supremum of the exponents for which a uniform global Hölder estimate holds for solutions of the complex Monge--Ampère equation with $L^p$ density on compact Kähler manifolds of complex dimension $n\\geq 2$, where $p>1$ and $p^*=\\frac{p}{p-1}$. To prove the estimate, we approximate the potential by the twisted Kähler--Ricci flow and combine a short-time trace estimate with spatial interpolation.",
-      "published": "2026-12-10T16:19:15.000Z",
-      "url": "https://arxiv.org/abs/2612.17031",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.16197",
-      "title": "Regularity of vertex operator algebras and their fixed-point subalgebras",
-      "authors": [
-        "Jiancai Sun",
-        "Ruochen Yang"
-      ],
-      "abstract": "Let $(V,Y,\\mathbf{1},ω)$ be a simple vertex operator algebra of CFT type, and let $G$ be a finite subgroup of $\\mathrm{Aut}(V,ω)$. We prove, without assuming that $V$ is self-contragredient, that $V$ is regular if and only if the fixed-point subalgebra $V^G$ is regular. In particular, the fixed-point subalgebra of a regular vertex operator algebra of CFT type under any finite group of automorphisms is regular.",
-      "published": "2026-12-10T06:16:18.000Z",
-      "url": "https://arxiv.org/abs/2612.16197",
-      "category": "Mathematics",
-      "primaryCategory": "math.QA",
       "source": "arXiv",
       "status": "Preprint"
     },
