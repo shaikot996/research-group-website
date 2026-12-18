@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:33:33.558Z",
+  "updatedAt": "2026-12-18T14:11:22.326Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -21,6 +21,23 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.27370",
+      "title": "Positivity theorems for 5d supergravities and their role in Quantum Gravity",
+      "authors": [
+        "Vicente Cortes",
+        "Lukas Kaufmann",
+        "David Lindemann",
+        "Timo Weigand"
+      ],
+      "abstract": "We establish new positivity theorems for general five-dimensional N=1 supergravity theories. In particular, we define the notion of a tension functional on a projective special real manifold M and show that it is non-negative, vanishing only at infinite distance boundaries. If M is the vector multiplet moduli space of a five-dimensional N=1 supergravity theory, the tension functional has a natural interpretation in terms of the gravitationally coupled solitonic BPS string solutions of the supergravity. Our results imply the existence of a K\\\"ahler basis for the vector multiplet moduli in which the cubic Chern--Simons couplings are non-negative. Combined with previous work, this severely constrains the universal behaviour of the gauge couplings in infinite distance limits in the vector multiplet moduli space of any five-dimensional supergravity, in precise agreement with the Emergent String Conjecture. It also implies polynomial volume growth for any projective special real manifold whenever its index cone is finitely generated. The mathematical details of our geometric proofs are presented in a companion paper.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27370",
+      "category": "Mathematics",
+      "primaryCategory": "math.DG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.29379",
       "title": "Extremality Horizons and the Boundaries of Complex Moduli Space",
       "authors": [
@@ -38,23 +55,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.27370",
-      "title": "Positivity theorems for 5d supergravities and their role in Quantum Gravity",
-      "authors": [
-        "Vicente Cortes",
-        "Lukas Kaufmann",
-        "David Lindemann",
-        "Timo Weigand"
-      ],
-      "abstract": "We establish new positivity theorems for general five-dimensional N=1 supergravity theories. In particular, we define the notion of a tension functional on a projective special real manifold M and show that it is non-negative, vanishing only at infinite distance boundaries. If M is the vector multiplet moduli space of a five-dimensional N=1 supergravity theory, the tension functional has a natural interpretation in terms of the gravitationally coupled solitonic BPS string solutions of the supergravity. Our results imply the existence of a Kähler basis for the vector multiplet moduli in which the cubic Chern--Simons couplings are non-negative. Combined with previous work, this severely constrains the universal behaviour of the gauge couplings in infinite distance limits in the vector multiplet moduli space of any five-dimensional supergravity, in precise agreement with the Emergent String Conjecture. It also implies polynomial volume growth for any projective special real manifold whenever its index cone is finitely generated. The mathematical details of our geometric proofs are presented in a companion paper.",
-      "published": "2026-12-16T19:00:04.000Z",
-      "url": "https://arxiv.org/abs/2612.27370",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.25350",
       "title": "(No) Swampland Distance Conjecture in Asymptotic Safety",
       "authors": [
@@ -68,6 +68,664 @@
       "url": "https://arxiv.org/abs/2612.25350",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2507.08379",
+      "title": "The Boundary of Quantum Advantage in Machine Learning: A Learning-Theoretic Review",
+      "authors": [
+        "Rohit K. Ramakrishnan",
+        "Samarth Kashyap",
+        "Kumari Jyoti",
+        "Apoorva D. Patel"
+      ],
+      "abstract": "Quantum machine learning (QML) now spans quantum analogues of neural networks and kernel methods, quantum linear-algebra subroutines, and learning protocols for quantum data. Over the same period, a series of results has removed or qualified many proposed advantages: dequantisation of recommendation systems and singular value transformations, a Lie-algebraic theory of barren plateaus, the effective classical simulability of quantum convolutional neural networks on standard benchmarks, and evidence that circuits provably free of barren plateaus are often classically simulable. Existing reviews either survey the field broadly or analyse one of these constraints in depth. This review applies them jointly. We state three necessary conditions for an end-to-end advantage, the Three Pillars of Viable QML: finite sample complexity, an encoding cost that does not cancel the algorithmic speedup, and use of a quantum resource that cannot be reproduced classically. Quantum learning theory grounds the first: in the standard probably approximately correct (PAC) model, quantum and classical sample complexities agree up to constant factors, so larger advantages must come from running time, memory, or non-standard data access. A gate-level analysis of six encoding strategies grounds the second, and the dequantisation and simulability literature the third. We record a verdict on each pillar for the main QML approaches and extend the analysis to reinforcement learning and generative models. The rigorous advantages that survive share structured or quantum-mechanical access to the data, and quantum-native data is where all three pillars are most often met. We close with resource estimates and open problems. The review is written for quantum information and machine learning researchers who need to judge whether a QML method can deliver a genuine advantage.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2507.08379",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2510.23149",
+      "title": "Complexity Dependent Error Rates for Physics-informed Statistical Learning via the Small-ball Method",
+      "authors": [
+        "Diego Marcondes"
+      ],
+      "abstract": "Physics-informed statistical learning (PISL) integrates empirical data with physical knowledge to enhance the statistical performance of estimators. While PISL methods are widely used in practice, a comprehensive theoretical understanding of how informed regularization affects statistical properties is still missing. Two fundamental questions remain open: (A) what is the trade-off between soft penalties and hard constraints, and (B) what is the statistical gain of incorporating physical knowledge compared to empirical error minimisation. In this paper, we develop complexity dependent error rates based on the small-ball method for PISL in classes of functions whose convex hull satisfies a small-ball condition, under physical knowledge expressed as linear equations. We specialise them to linear classes of finite dimension $q$ in which the space of solutions of the equation has dimension $1 \\leq k < q$, for which we address these questions explicitly, and show that, when the sample size is large relative to $q$ and the projection of the target function onto the class satisfies the equation, (A) the physics-informed estimator attains the error bound of the hard-constrained empirical error minimiser whenever the penalty parameter is above an explicit threshold, and that (B) the penalty improves the error rate from $\\sqrt{q/n}$ to $\\sqrt{k/n}$ under a second moment condition on the noise only, akin to a dimensionality reduction. We also quantify how these conclusions degrade when the projection of the target function does not satisfy the equation, due to misspecified physics or to the approximation error of the class, in terms of its excess residual, in which case the penalty parameter must be chosen in a range that depends on this unknown quantity. This work establishes a theoretical framework for evaluating the statistical properties of physics-informed estimators in such classes.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2510.23149",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2601.06462",
+      "title": "Physics-Informed Gaussian Process Regression for Solving Eigenvalue Problems of Linear Differential Operators",
+      "authors": [
+        "Tianming Bai",
+        "Jiannan Yang"
+      ],
+      "abstract": "Applying physics-informed Gaussian process regression to an eigenvalue problem poses a fundamental challenge because homogeneous observations produce a trivial predictive mean and an uninformative data-fit term in the marginal likelihood. Drawing inspiration from system identification,{ we construct a covariance-based indicator that imposes both the governing differential equation and the boundary conditions via an augmented constraint operator. For a finite-dimensional analogue, we prove that the posterior covariance is non-trivial exactly when the augmented constraint matrix has a non-trivial null space, and that the resulting posterior samples inherently satisfy the boundary conditions. This algebraic property motivates a computable spectral indicator for the kernel-collocation setting. We illustrate this approach across five examples: a rational eigenvalue problem for a loaded string, and four linear problems (one- and two-dimensional Dirichlet Laplacians, a two-dimensional Darcy-type operator with a spatially varying coefficient, and a one-dimensional cantilever beam). Notably, in the two-dimensional Laplace example featuring a repeated eigenvalue, our posterior samples successfully explore distinct directions within the associated eigenspace.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2601.06462",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2601.06795",
+      "title": "GDEPO: Correctness-Guided Policy Optimization for Formal Automated Theorem Proving",
+      "authors": [
+        "Zhengqing Yan",
+        "Fan Guo",
+        "Xinyang Liu",
+        "Yi Zhang",
+        "Kang Song"
+      ],
+      "abstract": "Further training of high-performing models for formal automated theorem proving (ATP) may yield diminishing returns under existing reinforcement learning (RL) mechanisms. We show that standard Group Relative Policy Optimization (GRPO) may assign negative advantages to correct trajectories despite correctness-prioritized reward ranking, inducing local optimization signals inconsistent with correctness feedback. To further exploit the latent learning potential of a given training problem set, we propose Group Dual-Dynamic and Equal-Right Advantage Policy Optimization (GDEPO). Equal-Right Advantage (ERA) decouples correctness-based advantage sign constraints from auxiliary reward-based magnitude modulation, ensuring advantage sign consistency when the group empirical correctness rate does not exceed a predefined threshold. Dynamic Additional Sampling (DAS) and Dynamic Additional Iterations (DAI) adaptively extend trajectory exploration and utilization according to correctness feedback, respectively. With pass@32 adopted in our evaluations, GDEPO-Prover-8B improves upon the reference performance of Goedel-Prover-V2-8B, increasing the pass rate on miniF2F-test from 84.6% to 86.2% and the numbers of solved problems on MathOlympiadBench and PutnamBench from 56 to 65 and from 25 to 46, respectively. With matched training problem sets and epoch counts, GDEPO outperforms GRPO-Binary on the latter two benchmarks across five training data configurations. Comparisons under identical composite rewards further support the effectiveness of ERA, while ablation experiments support the functional complementarity of the three components. These findings suggest that improved advantage estimation and adaptive computational allocation can provide further learning opportunities within a given training problem set.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2601.06795",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2601.19552",
+      "title": "Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory",
+      "authors": [
+        "Gert Aarts",
+        "Diaa E. Habibi",
+        "Andreas Ipp",
+        "David I. M\\\"uller",
+        "Thomas R. Ranner",
+        "Lingxiao Wang",
+        "Wei Wang",
+        "Qianteng Zhu"
+      ],
+      "abstract": "We demonstrate that gauge equivariant diffusion models can accurately model the physics of non-Abelian lattice gauge theory using the Metropolis-adjusted annealed Langevin algorithm (MAALA), as exemplified by computations in two-dimensional U(2) and SU(2) gauge theories. Our network architecture is based on lattice gauge equivariant convolutional neural networks (L-CNNs), which respect local and global symmetries on the lattice. Models are trained on a single ensemble generated using a traditional Monte Carlo method. By studying Wilson loops of various size as well as the topological susceptibility, we find that the diffusion approach generalizes remarkably well to larger inverse couplings and lattice sizes with negligible loss of accuracy while retaining moderately high acceptance rates.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2601.19552",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2606.20277",
+      "title": "Symplectic duality for the constant term of the geometric Eisenstein series",
+      "authors": [
+        "Igor Chaban"
+      ],
+      "abstract": "We study the cohomology of a quasimap space that categorifies the constant term of the geometric Eisenstein series for the mirabolic parabolic subgroup of $GL$ over the function field $\\mathbb{F}_q(C)$ of a smooth projective curve $C$. This cohomology carries a natural action of an algebra of correspondences whose commutative subalgebra is the ring of regular functions on the Coulomb branch, which here is the $A_{n}$-surface singularity. A choice of rank-one local system on $C$ induces an action of the \\'etale fundamental group on the Coulomb branch; the scheme-theoretic fixed locus carries a natural vector bundle. Our main result identifies the cohomology of the quasimap space with the local cohomology of this vector bundle, for a generic range of parameters.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2606.20277",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2606.22814",
+      "title": "Ferromagnetic conversion and sensing of axionlike dark matter",
+      "authors": [
+        "Chenhao Peng (PHOENIX Collaboration)",
+        "Dmitry Budker (PHOENIX Collaboration)",
+        "Yuanning Gao (PHOENIX Collaboration)",
+        "Xinran Li (PHOENIX Collaboration)",
+        "Jia Liu (PHOENIX Collaboration)",
+        "Wei Ji (PHOENIX Collaboration)",
+        "Jing Shu (PHOENIX Collaboration)",
+        "Zhenxing Tang (PHOENIX Collaboration)",
+        "Liheng Wang (PHOENIX Collaboration)"
+      ],
+      "abstract": "Broadband searches for low frequency axion dark matter via the oscillating magnetic field induced by the axion--photon coupling require magnetometers that maintain high field resolution across the search band. Levitated-magnet magnetometers (LeMaMa) have previously demonstrated high sensitivity and have been proposed as promising tools for dark-matter searches, but their use has been limited by their narrow mechanical resonances. We demonstrate a room-temperature LeMaMa that combines an engineered pair of nearby librational resonances with a hybrid ferromagnetic architecture providing the static conversion field, magnetic shielding, and levitated readout. The overlapping two-mode response provides an effective sensitivity bandwidth of approximately $12\\,\\mathrm{Hz}$, about three orders of magnitude broader than that of the previous room-temperature LeMaMa implementation. From approximately $15\\,\\mathrm{h}$ of data, the sensor reaches an integrated magnetic-field resolution of approximately $0.7\\,\\mathrm{fT}$ near $276\\,\\mathrm{Hz}$. We use this platform to search for axion dark matter through the axion--photon coupling over $40$--$3000\\,\\mathrm{Hz}$ and obtain our strongest pointwise $95\\%$ C.L. limit of $g_{a\\gamma}<3.5\\times10^{-8}\\,\\mathrm{GeV}^{-1}$, improving on previous direct axion-dark-matter limits by more than four orders of magnitude in the overlapping resonant frequency range. These results establish broadband levitated-ferromagnet magnetometry as a room-temperature platform for direct dark-matter searches and precision magnetic sensing.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2606.22814",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2606.29626",
+      "title": "Neutrino oscillation in a minimal length spacetime",
+      "authors": [
+        "Lu\\'isa Nadal Camargo",
+        "Thiago Oliveira Ferreira",
+        "Dimiter Hadjimichef",
+        "C\\'esar A. Z. Vasconcellos"
+      ],
+      "abstract": "We investigate how neutrino oscillations are modified in a non-commutative spacetime characterized by a minimal length scale, described by the Quesne-Tkachuk algebra. By incorporating the algebra's deformation parameter $\\beta$ into the effective neutrino mass, we derive the two-flavor oscillation probability in this non-commutative setting. The resulting probability depends not only on the usual mass-squared difference but also on a fourth-order mass difference scaled by $\\beta$. A comparison between the standard and non-commutative oscillation probabilities reveals a beat pattern arising from the additional non-commutative phase, which induces a small shift in the oscillation profiles. Finally, we extend our analysis to include the effects of a magnetic field on neutrino propagation in an extreme astrophysical environment.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2606.29626",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2609.06115",
+      "title": "Quantum Theory Angular Momentum; Electronic version 2026",
+      "authors": [
+        "Niels R. Walet"
+      ],
+      "abstract": "This is an electronic version of the open source book \"Quantum Theory of Angular Momentum\" by D. A. Varshalovich, A. N. Moskalev, V. K. Khersonskii, original copyright \\c{opyright} 1988 by World Scientific Publishing Co. Pte. Ltd, with the CC-BY 4.0 open source ebook funded by SCOAP. We have made appropriate modifications for the modern age--such as python-based symbolic manipulators to replace algebraic and numeric the tables. The new version contains a number of small modification, even though it is close to the original, with additional indices, hyperlinking, redrawing of figures. There has been a substantial check of the results presented, supported by the use of AI, even though all mistakes are the author's responsibility. All material is available from the book's github site (https://github.com/nwalet/Varshalovich/), where new updated versions will also be presented.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2609.06115",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2609.30370",
+      "title": "Tracing out massive fields in cosmology",
+      "authors": [
+        "Guanhao Sun",
+        "Sam S. C. Wong"
+      ],
+      "abstract": "Cosmological correlators are calculated through the in-in formalism in (quasi-)de Sitter background. Its effective description is best represented by a reduced density matrix. In this work, we study how integrating out a massive field in de Sitter space determines the reduced density matrix of a light field at a finite observation time. Starting from a quasi-single-field model with non-linear couplings, we first evaluate the massive field wavefunctional at fixed final value and then trace over this value. The trace generates branch-mixing terms which are generally present in the Schwinger--Keldysh description. For a conformally coupled massive field, we show explicitly that the light field bispectrum from the effective description agrees with a full theory calculation. This example also shows that decay of a field at the future boundary does not by itself justify discarding its contribution to the trace. We discuss the differences between an exact nonlocal effective description and the local effective field theory obtained through a large mass expansion. We then identify which local cubic terms affect the late-time probability and which contribute only a wavefunctional phase. Finally, we organize the resulting kernels by response, noise, and Schwinger--Keldysh consistency conditions, and discuss the symmetry constraints on the reduced density matrix.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2609.30370",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2610.21344",
+      "title": "Quantum Versus Classical Machine Learning for Neuropsychiatric Disorders: A Feature-Matched Multi-Cohort Evaluation",
+      "authors": [
+        "Utsav Poudel",
+        "Anuj Nepal",
+        "Vyas Viswanath",
+        "Subramaniyaswamy Vairavasundaram"
+      ],
+      "abstract": "Resting-state functional connectivity is widely used in machine learning-based classification of neuropsychiatric disorders. Quantum machine learning models have been proposed for these data, but reported gains can arise from site leakage or mismatched classical baselines. This study shows what happens when both factors are controlled, given identical correlation-derived features, folds and training budgets. Six quantum model families were compared with classical counterparts in four public cohorts (4,308 subjects): the Autism Brain Imaging Data Exchange (ABIDE I), ADHD-200 (attention-deficit/hyperactivity disorder) and REST-meta-MDD (major depressive disorder) under leave-site-out validation, and the UCLA Consortium for Neuropsychiatric Phenomics (UCLA-CNP) under stratified 10-fold cross-validation. Confidence intervals were corrected for training data shared across folds, and cohorts were pooled by random effects. The quantum kernel and a matched classical kernel differed by 0.002 in accuracy (95% confidence interval -0.024 to 0.029), equivalent within 5 percentage points by two one-sided tests. On ABIDE I, a hybrid quantum convolutional network matched its classical counterpart (accuracy 0.645 vs. 0.641). Quantum convolutional networks led their classical counterparts in area under the curve (AUC), with smaller train-test gaps, and a trainable quantum kernel led its counterpart by 0.064 AUC; neither lead survived correction. Across 284 matched comparisons, no quantum model consistently outperformed its counterpart after false-discovery-rate correction. To our knowledge, this is among the first leave-site-out quantum evaluations of ABIDE I. We analyze fidelity-based graph construction and explain the parity through effective-dimension and eigenspectrum analyses. Code and per-fold results are available at https://github.com/r11up/qml-fmri-baseline.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2610.21344",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2610.23794",
+      "title": "Symplectic Lie groups and nilmanifolds associated with acyclic quivers",
+      "authors": [
+        "Yihao Zheng"
+      ],
+      "abstract": "We give combinatorial criteria for the existence of left-invariant symplectic forms on the positive and full path Lie groups of finite acyclic quivers. For the nilpotent positive path Lie groups, the criterion also determines whether their compact quotients admit symplectic forms and forces the nilpotency step to be at most three. For the completely solvable full path Lie groups, we give a direct combinatorial criterion and an equivalent recursive criterion. In the symplectic case, the recursive procedure is realized by successive Hamiltonian reductions ending at an abelian symplectic Lie group. We characterize the existence of Lagrangian normal subgroups for a given form in both families, with applications to Lagrangian torus fibrations of compact nilmanifolds. We also describe the cohomology rings of the compact symplectic nilmanifolds and determine all Lefschetz ranks.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2610.23794",
+      "category": "Mathematics",
+      "primaryCategory": "math.DG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2610.37751",
+      "title": "A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation",
+      "authors": [
+        "Julian B. Mu\\~noz",
+        "John Chisholm",
+        "Seiji Fujimoto",
+        "Tiger Yu-Yang Hsiao",
+        "Kristen B. W. McQuinn",
+        "Priyamvada Natarajan",
+        "A. Saldana-Lopez",
+        "Hakim Atek",
+        "Arghyadeep Basu",
+        "Danielle Berg",
+        "Ryan Endsley",
+        "Lukas J. Furtak"
+      ],
+      "abstract": "While we have a solid understanding of how dark matter (DM) behaves during recombination ($z\\sim 10^3$) and in the late universe ($z\\lesssim$ a few), much less is known about intermediate times, when the first galaxies formed. These galaxies provide a powerful handle on DM through structure formation, as halos have to exist to host luminous sources. Here we use recent determinations of the UV luminosity function from the James Webb Space Telescope (JWST) GLIMPSE lensing program, along with legacy Hubble and Subaru data, to test the small-scale behavior of DM during the epoch of reionization ($z\\sim 7$). Marginalizing over astrophysical uncertainties, we find the matter power spectrum to be consistent with the cold-DM prediction down to sub-Mpc scales, with 1$\\sigma$ uncertainties of 0.2 dex at $k=3-9 \\, \\rm Mpc^{-1}$ and 0.5 dex at $k=9-27 \\, \\rm Mpc^{-1}$, the smallest scales probed at these early times. For thermal-relic warm DM we constrain $m_{\\rm WDM} > 3.2\\, \\rm keV$ (95% CL), independent of lower-$z$ probes. Our results test small-scale structure formation in a new redshift window and demonstrate the promise of JWST to constrain the nature of DM.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2610.37751",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.05979",
+      "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting",
+      "authors": [
+        "Dong Zhang"
+      ],
+      "abstract": "Primordial correlations can reveal heavy-particle masses during inflation, but reconstructing their interactions also requires separating coupling changes from mass shifts. We identify a structural limitation of this reconstruction in a model with two heavy scalar fields. When the light-heavy mixing vector is an eigenvector of the heavy coupling matrix, mass refitting hides a particular coupling displacement through second order in the frequency separation. With both masses and two local contact backgrounds free, the weakest bispectrum response is cubic, compared with quadratic at generic couplings. Eliminating the heavy fields shows that the same compensation persists in every fixed pure-light tree correlator of the model. A closed heavy triangle directly probes the heavy combination unsourced by the light field. At a specified aligned baseline, it restores a quadratic minimum after the common fit. This power persists when the other terms of the weak coupling expansion are included at sufficiently small coupling. Three numerical tests support the hierarchy and its misalignment transition; the loop result remains stable to the first correction to the leading nonanalytic signal in the squeezed limit. The result explains why extending tree-level measurements can leave an interaction ambiguity that a quantum loop resolves at a lower order.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.05979",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.06246",
+      "title": "Probing Regular Black Holes Through Their Explosions",
+      "authors": [
+        "Michael J. Baker",
+        "Joaquim Iguaz Juan",
+        "Aidan Symons",
+        "Andrea Thamm"
+      ],
+      "abstract": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen, Hayward, Simpson-Visser and D'Ambrosio-Rovelli spacetime metrics, assuming self-similar or remnant evolution. We simulate the expected photon spectra of these regular black holes and compute the constraints that could be placed on these metrics if an exploding Schwarzschild black hole were observed by the gamma-ray observatories HAWC or CTA South. We find that an explosion at a distance of $0.01-1\\,$pc could probe regularising parameters $\\mathfrak{l} \\gtrsim 0.1$ and $M_\\text{ext} \\gtrsim 10^6\\,$g in the self-similar and remnant scenarios, respectively.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.06246",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27337",
+      "title": "Dark matter self-interactions from quantum forces",
+      "authors": [
+        "Steven Ferrante",
+        "Maxim Perelstein",
+        "Chinhsan Sieng",
+        "Bingrong Yu"
+      ],
+      "abstract": "Self-interacting dark matter is a well-motivated solution to the small-scale puzzles of cold dark matter. The cross sections it requires are so large that, for weak-scale dark matter, self-scattering through a light mediator is inherently non-perturbative, even at small couplings. If the mediator couples to much lighter particles, their pair exchange generates a quantum force that falls off as a power law at distances where the tree-level Yukawa is exponentially suppressed. We show that, despite its loop suppression, this quantum force can dominate low-energy scattering. This is because strong low-energy scattering is controlled primarily by the \\emph{size} of the interaction region rather than the \\emph{strength} of the force. The power-law tail extends this region far beyond the logarithmically growing Yukawa core, enhancing the cross section by much more than the naive loop factor. We illustrate this mechanism with the $1/r^5$ potential from light fermion pair exchange, although it applies more generally to particles of other spins and Lorentz structures. Using a piecewise potential that captures the short- and long-distance behavior of the full one, we derive closed-form scattering lengths at low energy and identify when the quantum force becomes dominant. For repulsive scattering, the enhancement grows with the dark-matter-to-mediator mass ratio until limited by unitarity. For attractive scattering, the quantum force introduces additional resonances, while the resonance-averaged cross section follows the repulsive enhancement. These effects can significantly shift the parameter space preferred by small-scale structure, showing that quantum forces should be taken into account in self-interacting dark matter phenomenology.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27337",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27342",
+      "title": "Dark Matter from a Second-Order Phase Transition",
+      "authors": [
+        "Edward W. Kolb",
+        "Gio Leone",
+        "Sarunas Verner"
+      ],
+      "abstract": "A stable dark matter scalar $\\chi$ can obtain a mass from its coupling to a scalar field $\\phi$ that undergoes a second-order thermal phase transition. If $\\phi$ tracks its equilibrium minimum through the transition, the condensate contribution to the squared mass of $\\chi$ switches on linearly at the critical temperature $T_c$, creating $\\chi$ particles through non-adiabatic mass generation. The $\\chi$ modes obey the Airy equation, and the yield is set by the momentum scale $k_*^3 = 2m_\\chi^2H_c$, with $H_c$ the Hubble rate at $T_c$. For example, if $T_c\\sim10^{12}\\,\\mathrm{GeV}$, this would account for dark matter with $m_\\chi \\sim 10^{8}\\,\\mathrm{GeV}$. Evolving $\\phi$ numerically from a small displacement that survives reheating, we reproduce the observed dark matter abundance, with nearly $90\\%$ produced in the first roll of $\\phi$.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27342",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27345",
+      "title": "Missing Five-Point Conditions in Higgs-Portal Dark Matter from Tree-Level Unitarity",
+      "authors": [
+        "Jaehoon Jeong",
+        "Pyungwon Ko",
+        "Yu-Hui Zheng"
+      ],
+      "abstract": "We present a compact test of tree unitarity and determine the associated cutoff scales. Using Higgs-portal (HP) scalar and vector dark matter (SDM and VDM) models as benchmarks, we start from general mass-basis interactions of dimension $\\leq 4$ without assuming their usual portal operators. In SDM, the missing relation between independent portal couplings first emerges at five points from tree unitarity. Its violation gives a finite cutoff, whereas the infinite-cutoff limit uniquely recovers the usual HP SDM model. In VDM, four-point tree unitarity requires additional degrees of freedom. With one additional scalar as the minimal possibility, four-point conditions establish two orthogonal radial structures but do not constrain their mixed potential couplings. At five points, we determine the missing conditions and finite cutoff scales for their violations. In the infinite-cutoff limit, the additional scalar sector reproduces the dark-Higgs realization, whose low-energy description can avoid the small-vector-mass singularities of the usual HP VDM model.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27345",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27352",
+      "title": "MQTools: A Python module for 3d $\\mathcal{N}=4$ Superconformal Field Theories",
+      "authors": [
+        "Alessandro Mininno"
+      ],
+      "abstract": "MQTools is a Python package for the study of three-dimensional $\\mathcal{N}=4$ quiver gauge theories. It contains tools to define framed and unframed quivers admitting classical and exceptional gauge groups. In the current version of MQTools, the user is able to define quivers, classify them, and compute their Higgs and Coulomb branch Hilbert series. Moreover, it includes a self-contained module for Lie algebras and compact Lie groups that, together with character-decomposition routines, makes it possible to identify the flavor symmetries of a gauge theory. Further functions are described in the main text, as well as in the online documentation at https://www.amininno.com/mqtools/. The package is open-source and in continuous development, available on GitHub at https://github.com/alexmininno/mqtools.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27352",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27355",
+      "title": "Coleman-Weinberg Dark Energy",
+      "authors": [
+        "Aleksandr Chatrchyan",
+        "Florian Niedermann",
+        "Martin S. Sloth"
+      ],
+      "abstract": "We consider the modulus of a complex scalar field charged under a local $\\mathrm{U}(1)$ as a quintessence candidate. In this simple model, evolving dark energy arises naturally at late times through radiative symmetry breaking. In addition, if the field is very weakly coupled to dark matter, it can also give rise to a sizeable yet transient energy contribution around matter-radiation equality, thereby providing a unified description of early and late dark energy with potential applications to both the Hubble tension and the DESI anomaly. An initial test against late-time cosmological datasets yields a fit improvement comparable to that obtained by varying the Taylor coefficients of the equation-of-state parameter.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27355",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27357",
+      "title": "Origin of cosmological neutrino mass bounds II: the power of matter",
+      "authors": [
+        "T. Bert\\'olez-Mart\\'inez",
+        "I. Esteban. R. Hajjar",
+        "O. Mena",
+        "J. Salvado"
+      ],
+      "abstract": "Cosmological bounds on neutrino masses are approaching, or even contradicting, the lower limit from oscillations. Upcoming galaxy surveys should detect neutrino mass via the matter power spectrum, where neutrino free-streaming suppresses structure growth. In previous work, we separated neutrino-mass effects on the CMB into background ``energy-density'' effects, which modify the expansion rate; and perturbations ``neutrino-speed'' effects, which set the scale where neutrinos cluster. Here, we apply this separation to BAO and the matter power spectrum, determining which physical effects drive sensitivity and what a detection would measure. We find that CMB+BAO limits on perturbations effects are an order of magnitude weaker than on background effects. Importantly, we forecast that surveys such as Euclid can detect background effects at $\\sim 3\\sigma$, but may lack sensitivity to perturbations effects: the anticipated measurement would mainly probe the expansion history. Further work is needed to measure the neutrino free-streaming scale; we outline the requirements.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27357",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27368",
+      "title": "Just a Phase? Dark Energy Transitions in Light of DESI",
+      "authors": [
+        "Seth Koren",
+        "Sai Chaitanya Tadepalli",
+        "Yuhsin Tsai"
+      ],
+      "abstract": "Does the observational preference for evolving dark energy imply a period of phantom-like behavior? We investigate whether a rapid phase transition converting a fraction of dark-sector vacuum energy into a redshifting fluid can accommodate this preference while maintaining $w_{\\rm eff}\\geq-1$ throughout cosmic history. Using CMB, DESI BAO, and three Type Ia supernova compilations, we find that the data primarily constrain the net dilution of dark-sector energy, with remarkably little sensitivity to the equation of state of the transition products. The preference for a recent transition is weakly localized and depends on the supernova compilation, with DES-Dovekie and Union3 favoring $z_{\\rm PT}\\sim 0.15$ and $0.2$, respectively. Despite their qualitatively different dynamics, transitions to matter and phantom-crossing $w_0w_a$ favor nearly identical epochs of matter--dark-sector equality and subsequent energy dilution across supernova compilations. Phase transitions better accommodate supernova distances, while $w_0w_a$ better accommodates DESI BAO and provides a modestly better overall fit. Much of the observational signature of phantom-crossing $w_0w_a$ can thus be reproduced by a dark sector with entirely non-phantom dynamics.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27368",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27388",
+      "title": "Neutrino masses from inelastic dark matter in light of LZ",
+      "authors": [
+        "David McKeen",
+        "John N. Ng",
+        "Douglas Tuckler",
+        "Martha Ulloa"
+      ],
+      "abstract": "We build an inelastic dark matter model that can explain the recent high-energy event seen at the LZ experiment where the dark matter mass splitting is connected at the loop level to the light neutrino mass scale. This involves a spontaneously broken gauged U(1)$_D$ and softly broken global lepton number. Inelastic dark matter scattering is realized through kinetic mixing of the U(1)$_D$ gauge boson with the photon. Explaining the observed scale of neutrino masses and the LZ scattering rate favours dark matter masses below about $500~{\\rm GeV}$ and dark photon masses above about $10~{\\rm GeV}$ with a kinetic mixing angle above $10^{-3}$. A two-Higgs U(1)$_D$ model allows this to be compatible with terrestrial dark photon searches and strong constraints on neutrinos from dark matter annihilation in the sun.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27388",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27479",
+      "title": "SAT spaces and a Noncommutative Nevo-Zimmer Factor Theorem",
+      "authors": [
+        "Uri Bader",
+        "Guy Salomon"
+      ],
+      "abstract": "We introduce and study $B$-states, namely normal $G$-equivariant unital completely positive maps on $G$-von Neumann algebras into $L^\\infty(B)$, and we focus on the case where $B$ is a strongly approximately transitive (SAT) $G$-space. Our first main result is that, for every $G$-von Neumann algebra $M$ and every probability measure $\\nu$ representing the measure class of $B$, composition with $\\nu$ induces an order isomorphism from the cone of normal maps ${\\mathrm CP}_G^{\\mathrm n}(M,L^\\infty(B))$ onto its image in $M_*^+$. As a consequence, an ergodic $G$-von Neumann algebra admits at most one normal $G$-equivariant UCP map into $L^\\infty(B)$. We apply this framework to prove a noncommutative Nevo-Zimmer factor theorem. Let $G$ be a connected semisimple Lie group of real rank at least two, with finite center and no compact factors, and let $P<G$ be a minimal parabolic subgroup. Given a normal faithful invariant irreducibly ergodic UCP map $\\varphi : M \\to B(H)$ and a $G$-invariant von Neumann subalgebra $N\\subseteq L^\\infty(G/P)\\bar\\otimes M$ containing $1\\otimes M^G$, we show that its boundary algebra is of the form $L^\\infty(G/Q)$ for a parabolic subgroup $P\\leq Q\\leq G$. Moreover, for every vector state of $\\varphi$ there is a normal $G$-equivariant conditional expectation $N\\to L^\\infty(G/Q)$ preserving the corresponding scalar state. In particular, $Q=G$ precisely when the restricted operator-valued state is $G$-invariant.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27479",
+      "category": "Mathematics",
+      "primaryCategory": "math.OA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27674",
+      "title": "PhysOne 1.0: Geometry-Aware Attention and Mixture-of-Experts for Physics Foundation Model",
+      "authors": [
+        "Jiashan Gao",
+        "Kaifeng Jiang",
+        "Ruijie Wang",
+        "Haixu Zhao",
+        "Hao Chen"
+      ],
+      "abstract": "Training a single neural simulator across engineering domains is difficult because both the geometry and the governing equations vary across tasks. We introduce PhysOne, a sparse neural operator that shares geometric representations across domains and uses specialized experts for physics-dependent transformations. A continuous encoder represents each computational point using its coordinates and the available geometric, material, boundary, and operating-condition data. Multiscale attention captures interactions between points using relative position, orientation, and neighborhood structure. A top-$k$ router combines local features with a global summary of the geometry to select experts at each point. A shared expert and cross-physics memory connect the tasks, while task-specific decoders recover fields with different physical meanings and dimensions. We evaluated the model in aircraft aerodynamics, vehicle crash dynamics, metamaterial acoustics, and automotive electromagnetics. The best relative $L_2$ errors of PhysOne were 0.0645 for AirCraft, 0.0042 for Car-Crash, 0.0160 for Helmholtz, 0.0157 for the electromagnetic near field, and 0.0047 for the far field. Project page: https://github.com/hangzhou-suochen/PhysOne-1.0",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27674",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27697",
+      "title": "Secant-Guided Counterfactual Evolution of Dynamical Systems via Physics-Informed Inverse Learning",
+      "authors": [
+        "Jianxin Xie"
+      ],
+      "abstract": "Physics-informed inverse learning reconstructs un- observed system dynamics and estimates physical parameters from limited, indirect observations. However, accurate recon- struction of factual dynamics does not necessarily ensure reliable prediction under unseen interventions, particularly when the identified physical models are imperfect. Existing counterfactual learning methods generally rely on multiple trajectories collected under diverse intervention conditions, which are often expensive or infeasible to acquire in complex physical systems. Conventional model correction methods improve factual model fidelity without explicitly characterizing responses to unseen interventions. Con- sequently, counterfactual prediction from indirect observations of a single factual trajectory remains a fundamental challenge. To address this challenge, we propose Secant-Guided Counterfactual Evolution (SGCE), a physics-informed learning framework that extracts dynamical response information from reconstructed factual dynamics. SGCE shifts the learning objective from individual state transitions to the evolution of state differences, identifying a shared, low-dimensional correction through non- linear secants and physical parameter sensitivities. The iden- tified correction is subsequently incorporated into a factual- anchored propagation mechanism that reevaluates its dynamical contribution at evolving counterfactual states under prescribed interventions.Numerical experiments on cardiac electrophysiolog- ical dynamics demonstrate the superior performance of SGCE under both individual and sequential unseen interventions across different observation noise levels, highlighting the effectiveness of response-oriented learning for counterfactual prediction under imperfect physics.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27697",
+      "category": "AI for Science",
+      "primaryCategory": "cs.LG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27814",
+      "title": "Uniqueness of the Moonshine Vertex Operator Algebra",
+      "authors": [
+        "Chongying Dong",
+        "Ziyang Jiang",
+        "Naihuan Jing",
+        "Li Ren"
+      ],
+      "abstract": "Let $V$ be a strongly rational holomorphic vertex operator algebra of central charge $24$ with $V_1=0$. We show that $V$ contains two mutually commuting simple Virasoro vertex operator algebras of central charge $1/2$. It follows by the orbifold construction that $V$ is isomorphic to the moonshine module $V^\\natural$. The proof of the existence of the two Virasoro vectors uses a restriction theorem for polynomials on $V_2$. The argument includes computer-assisted calculations with contractions of the product on $V_2$.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27814",
+      "category": "Mathematics",
+      "primaryCategory": "math.QA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27867",
+      "title": "Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks",
+      "authors": [
+        "Ben Duffus",
+        "Simon Denman",
+        "Ethan Goan",
+        "Matthew J. Aburn"
+      ],
+      "abstract": "Physics-informed neural networks (PINNs) enforce physical laws by minimising a composite loss function; however, the loss terms (the PDE residual, boundary and initial conditions, and observational data) may produce gradients that differ by orders of magnitude and point in conflicting directions. Motivated by these issues, we propose an adaptive loss balancing scheme named Gradient-Signal Progressive Weighting (GSPW), which treats PINN training as asymmetric multi-task optimisation. The PDE residual is the designated primary objective, while each auxiliary constraint is modulated by the product of two independent signals: (i) gradient-norm scale calibration, and (ii) a gradient self-consistency gate. We evaluate GSPW against state-of-the-art adaptive loss balancing and resampling schemes on the 22-problem PINNacle benchmark with fixed hyperparameters. GSPW achieves the lowest mean $\\ell_2$ relative error and the best average rank, while requiring roughly half the training time of the nearest accuracy-matched competitors. GSPW's gains are problem-dependent and reach an order of magnitude gain on a subset of benchmarks, while remaining comparable on the rest. However, no statistically significant global difference (i.e., when pooling results from all problems) emerges among the tested methods and no scheme surpasses the uniform-weighted baseline on every problem.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27867",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.27961",
+      "title": "Dual canonical bases for iquantum groups",
+      "authors": [
+        "Ming Lu",
+        "Weiqiang Wang",
+        "Zhuoyi Zhao"
+      ],
+      "abstract": "We develop a new construction of universal iquantum groups associated with arbitrary Satake diagrams and apply it to construct dual canonical bases in finite type. Using a relative Hopf 2-cocycle, we construct a deformation of a parabolic algebra with a black Levi subalgebra and equip it with a comodule algebra structure. We then construct a character whose evaluation on the coaction realizes the deformed algebra as the universal iquantum group. In finite type, we establish the required integrality properties and the triangularity of the ibar involution, yielding dual canonical bases for universal iquantum groups.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27961",
+      "category": "Mathematics",
+      "primaryCategory": "math.QA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28122",
+      "title": "The Yang-Mills Mass Gap and Violation of Non-Abelian Bianchi Identity",
+      "authors": [
+        "Tsuneo Suzuki"
+      ],
+      "abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_{\\mu}(x)$ is found to be equal to Abelian monopole currents $k_{\\mu}(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review how the YM mass gap is explained mainly on the basis of the works done by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $\\rho$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(\\beta)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $\\rho(a(\\beta),n,V)\\to \\rho(b=na(\\beta))$ and $f_i(a(\\beta),n,V)\\to f_i(b=na(\\beta))$. In $SU(2)$, $\\rho(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28122",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28263",
+      "title": "Global Structures in Spontaneously Broken Gauge Theories",
+      "authors": [
+        "Youngho Go",
+        "Sungwoo Hong",
+        "Sung Mook Lee",
+        "Lian-Tao Wang"
+      ],
+      "abstract": "The global structure of a gauge group contains information beyond its Lie algebra and can have important consequences for the spectrum of particles and topological defects. In a spontaneously broken gauge theory, this structure is determined by the precise embedding of the unbroken gauge group into the ultraviolet (UV) gauge group. This is particularly relevant in the context of UV completion of the Standard Model into Grand Unification Theories (GUTs). We develop a systematic framework for determining the global structure of the infrared (IR) gauge group from this UV information. We also show how nontrivial quotients can arise from overlaps among the centers of different IR group factors. Several complementary methods are presented for extracting the global structure, using branching rules, projection matrices, and Smith normal form, and are applied to a variety of symmetry-breaking patterns relevant for GUTs. We further generalize the analysis to UV gauge groups with nontrivial global structure and determine which part of the UV quotient descends to the IR. This leads to constraints on the allowed IR particle spectrum, including an all-or-none rule for the branches of a UV irreducible representation. Finally, we relate the UV and IR global structures to the topology of the vacuum manifold and show how they control the topological charge sectors of magnetic monopoles and cosmic strings for connected stabilizers. These results provide a systematic way to connect discrete global information in UV completions to potentially observable low-energy particle spectra and topological defects.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28263",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28281",
+      "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
+      "authors": [
+        "Jun'ya Kume"
+      ],
+      "abstract": "The gauge fields that source a chiral gravitational wave (GW) background in axion inflation also generate inflaton fluctuations. If these fluctuations appreciably modify gauge production, GW predictions based on a homogeneous inflaton become unreliable. We ask whether a non-canonical kinetic term can enhance the GW signal while keeping inflaton gradients small, even in the presence of significant gauge backreaction. To test the homogeneous approximation, we monitor the fractional change in the inflaton kinetic density due to spatial gradients. We first compare canonical and non-canonical models with nearly identical histories of the gauge production parameter $\\xi$ in the absence of backreaction. Including backreaction yields a GW peak about seventeen times higher in the non-canonical model, with small gradients in both cases. We then scan the gauge coupling and the potential slope for a canonical inflaton and three non-canonical benchmarks with power-law kinetic terms. All three non-canonical benchmarks admit nearly maximally chiral signals with present-day peak amplitudes $\\Omega_{\\mathrm{GW},0}h^2\\sim10^{-8}$ while the gradient correction stays below $5\\%$ throughout the evolution. At fixed gauge coupling, the largest GW peak consistent with this bound can be more than an order of magnitude higher in the non-canonical case. These results further motivate searches for circular polarization as a probe of parity violation during inflation.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28281",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28295",
+      "title": "A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model",
+      "authors": [
+        "Rameswar Sahu"
+      ],
+      "abstract": "The scoto-singlet model adds an inert scalar doublet, a real scalar singlet, and two singlet fermions to the Standard Model. A single $\\mathbb{Z}_2$ symmetry then generates neutrino masses at one loop and stabilizes the dark matter, while the new scalars can change the nature of the electroweak phase transition. We ask whether this transition can be strong enough to produce a gravitational-wave background observable by LISA, DECIGO, or BBO, while the model remains perturbative up to 10~TeV. Combining random scans with a targeted sampling based on active learning, we find that it can, but never in a single step. Every strong transition passes first through a phase in which the singlet field acquires an expectation value, and it occurs only when the singlet vacuum is neither too shallow nor too deep compared with the electroweak one. About one percent of the parameter points with a negative singlet mass parameter yield a signal detectable by DECIGO. This fraction is stable under a change of the renormalization scale, even though the predictions for individual points are not. The same parameter points can also explain the dark matter and the neutrino masses. No scalar can be the dark matter in this region, but the lightest singlet fermion reproduces the observed abundance through coannihilation with the odd scalars. The decay $\\mu\\to e\\gamma$ then emerges as the most promising complementary probe of the model.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28295",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28539",
+      "title": "CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions",
+      "authors": [
+        "Sara Evangelista",
+        "Jens Chluba",
+        "Sandeep Kumar Acharya",
+        "Boris Bolliet",
+        "Bryce Cyr",
+        "Jiten Dhandha",
+        "Luke Hart",
+        "Wayne Hu",
+        "Thomas Kite",
+        "Andrina Nicola",
+        "Andrea Ravenni",
+        "Abir Sarkar"
+      ],
+      "abstract": "CosmoTherm is a flexible C++ code for modelling the evolution and thermalization of the cosmic microwave background (CMB) photon spectrum throughout cosmic history, originally developed in 2011 and then heavily extended as part of the ERC-funded CMBSPEC group activities in Manchester, 2017-2023. It enables the study of CMB spectral distortions (SDs) produced by a wide range of physical processes, e.g., including acoustic heating, decaying, annihilating and interacting particles, cosmic strings and photon conversion processes involving axions or dark photons, forming a rich science case for upcoming CMB spectrometers. The code evolves the photon Boltzmann equation together with the baryonic plasma, accounting for their mutual interactions mediated by the standard thermalization processes: Compton scattering (CS), double Compton emission (DC) and bremsstrahlung (BR). Cosmological parameters can be varied to explore different cosmological scenarios, and several reionisation models are included using CosmoRec/Recfast++, together with the evolution of the global 21cm signal. Additional source terms can be readily incorporated, allowing the code to be adapted to new research questions. The code can also handle large distortion scenarios and relativistic Comptonization using the exact scattering kernel modelled with CSpack. In addition to the modelling of the average background distortions, CosmoTherm can also predict their anisotropies. These are treated using the so-called Frequency Hierarchy (FH) approach, which reduces the complexity of the problem by introducing frequency basis functions, thereby making it possible to compute SD transfer functions and power spectra. CosmoTherm also provides complementary tools for evaluating model predictions against COBE/FIRAS measurements through likelihood calculations and for forecasting their detectability with PIXIE-like experiments.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28539",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28640",
+      "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
+      "authors": [
+        "Jie Sheng",
+        "Salvador Urrea",
+        "Tsutomu T. Yanagida"
+      ],
+      "abstract": "Higgsinos with masses of order 100 TeV or above are well motivated by recent direct detection data and can evade solar capture constraints. Their thermal overproduction motivates nonthermal production with low-temperature reheating. We investigate a supersymmetric scenario in which a high-scale inflaton decays predominantly into right-handed neutrinos (RHNs) through a naturally feeble coupling. For prompt RHN decays, reproducing the observed dark matter abundance requires reheating temperatures too low for successful leptogenesis. Relativistic time dilation can delay RHN decays, allowing cosmological redshift to reduce their energies and thereby suppress higgsino production during the thermalization cascade. Remarkably, simultaneously explaining the observed dark matter abundance and baryon asymmetry selects TeV-scale RHNs with a relative mass splitting of $\\Delta M/M_N\\sim10^{-12}$-$10^{-8}$ to generate the required CP asymmetry. The small mass splitting is, however, shown to be technically natural. Our work thus provides a novel scenario for low-scale heavy dark matter production and leptogenesis following high-scale inflation.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28640",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28731",
+      "title": "Unifying flavor hierarchies, neutrino masses, and dark matter",
+      "authors": [
+        "N. T. Duy",
+        "A. E. C\\'arcamo Hern\\'andez",
+        "D. T. Binh",
+        "Do Thi Ha",
+        "Duong Van Loi"
+      ],
+      "abstract": "We propose a unified framework in which flavor hierarchies, neutrino masses, and dark matter are intrinsically connected through the hypercharge splitting $U(1)_Y\\to U(1)_\\mathcal{Y}\\times U(1)_R$ and an additional dark gauge symmetry $U(1)_D$. The anomaly-free family-dependent gauge charges give rise to a hierarchical pattern of vacuum expectation values, accounting for the observed mass hierarchies of Standard Model charged fermions without invoking strongly hierarchical Yukawa couplings. The same gauge structure naturally realizes a hybrid type-I seesaw and scotogenic mechanisms for neutrino mass generation, while yielding a residual symmetry that stabilizes a Majorana dark matter candidate and ensures the radiative origin of the scotogenic contribution to the active neutrino mass matrix. We investigate the phenomenological implications for electroweak precision observables, flavor-changing neutral currents, heavy neutral gauge boson production, and dark matter. Viable dark matter solutions consistent with the observed relic abundance and direct detection constraints are found in the multi-TeV mass regime. Remarkably, the underlying gauge structure ensures an exact cancellation of the tree-level gauge-mediated dark matter--nucleon scattering amplitude at zero momentum transfer, whereas the scalar-mediated spin-independent scattering cross section, although suppressed, can approach current experimental limits.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28731",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28732",
+      "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
+      "authors": [
+        "Shuntaro Aoki",
+        "Tomo Takahashi"
+      ],
+      "abstract": "We study cosmological-collider signals in Dark-Ages 21 cm observations using the full momentum dependence of scalar exchange bispectra. We consider single-, double-, and triple-exchange topologies and compare their full shapes with the conventional squeezed-limit clock template. We find that the full exchange bispectra can have only modest overlap with the clock template over the complete triangle domain, despite their close resemblance in sufficiently squeezed configurations. Assuming a cosmic-variance-limited survey, we perform a Fisher matrix analysis to forecast constraints on the exchange amplitude and mass parameter. As a result, the efficiency of particle-mass spectroscopy varies strongly and nonmonotonically with both the exchanged mass and the exchange topology. We further examine the impact of marginalizing over local, equilateral, and orthogonal templates, and extend the analysis to nonperturbative quadratic mixing, which can substantially alter the mass information carried by the full bispectrum. We also examine the robustness of our forecasts against uncertainties in the secondary bispectrum and changes in the maximum interferometer baseline. These results demonstrate that signal detectability and particle-mass spectroscopy are distinct aspects of cosmological-collider searches and motivate to use the full bispectrum shapes in 21 cm forecasts.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28732",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28887",
+      "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+      "authors": [
+        "Fabricio Jailson Barth",
+        "Diego Pavan Soler",
+        "Rafael Corsi Ferr\\~ao"
+      ],
+      "abstract": "Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic robotic navigation while avoiding the complexity of robotics middleware. Students implement an $A^{*}$ based path planner through a single Python interface integrated with an instructor-maintained ROS 2 infrastructure, allowing them to address authentic path-planning challenges, including partial observability, obstacle clearance, replanning, and trajectory smoothing, without interacting directly with ROS 2. We describe the design of the activity and report student perceptions of learning, workload, and the educational value of abstracting the robotics infrastructure, based on a questionnaire completed by 26 of 40 students (65\\%) in a single course offering at one institution. Respondents generally perceived the approach as allowing them to focus on AI concepts while still engaging with important constraints of physical robotic systems.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28887",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.29289",
+      "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
+      "authors": [
+        "Wei-Xiang Feng",
+        "Florian K\\\"uhnel"
+      ],
+      "abstract": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background $\\mu$-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole. Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29289",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.29314",
+      "title": "Symplectic groupoids and cotangent models of Poisson surfaces",
+      "authors": [
+        "Adji Madjou"
+      ],
+      "abstract": "We construct a holomorphic symplectic groupoid integrating an arbitrary nonzero holomorphic Poisson structure on a connected complex surface as an open subset of a single blow-up of the square of the surface along the diagonal of the degeneracy divisor, which may be singular or nonreduced. We show that this groupoid is isomorphic to the Hilbert groupoid of Matviichuk, Pym and Schedler in length one, and that it is algebraic whenever the surface and the Poisson structure are. In local coordinates, it is given by closed formulas which are holomorphic counterparts of those of Cattaneo and Felder, with a symplectic form that remains nondegenerate across the divisor, and its isotropy groups over the divisor are abelian exactly at the singular points of the divisor. On the projective plane, we realize the groupoid near its units by two cotangent models, a rational one obtained from a single displacement along the anchor in homogeneous coordinates and one defined by a holomorphic Poisson spray, and we relate them by an explicit isomorphism of local symplectic groupoids given by quadrature. Finally, we show that the targets of the two models agree near one point of the zero section if and only if the cubic defining the Poisson structure is a triple line, in which case the two models coincide near the whole zero section.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29314",
+      "category": "Mathematics",
+      "primaryCategory": "math.DG",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -162,20 +820,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.29314",
-      "title": "Symplectic groupoids and cotangent models of Poisson surfaces",
-      "authors": [
-        "Adji Madjou"
-      ],
-      "abstract": "We construct a holomorphic symplectic groupoid integrating an arbitrary nonzero holomorphic Poisson structure on a connected complex surface as an open subset of a single blow-up of the square of the surface along the diagonal of the degeneracy divisor, which may be singular or nonreduced. We show that this groupoid is isomorphic to the Hilbert groupoid of Matviichuk, Pym and Schedler in length one, and that it is algebraic whenever the surface and the Poisson structure are. In local coordinates, it is given by closed formulas which are holomorphic counterparts of those of Cattaneo and Felder, with a symplectic form that remains nondegenerate across the divisor, and its isotropy groups over the divisor are abelian exactly at the singular points of the divisor. On the projective plane, we realize the groupoid near its units by two cotangent models, a rational one obtained from a single displacement along the anchor in homogeneous coordinates and one defined by a holomorphic Poisson spray, and we relate them by an explicit isomorphism of local symplectic groupoids given by quadrature. Finally, we show that the targets of the two models agree near one point of the zero section if and only if the cubic defining the Poisson structure is a triple line, in which case the two models coincide near the whole zero section.",
-      "published": "2026-12-17T18:20:31.000Z",
-      "url": "https://arxiv.org/abs/2612.29314",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.29315",
       "title": "Structure constants in conformal field theories from entanglement bootstrap",
       "authors": [
@@ -201,21 +845,6 @@
       "url": "https://arxiv.org/abs/2612.29299",
       "category": "Quantum Information",
       "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.29289",
-      "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
-      "authors": [
-        "Wei-Xiang Feng",
-        "Florian Kühnel"
-      ],
-      "abstract": "We study an effective mechanism by which stellar-mass primordial black holes (PBHs) assemble into massive seeds for the first galaxies, which naturally avoids the cosmic microwave background $μ$-distortion constraints associated with forming massive PBHs directly. Energy loss to the surrounding dark matter draws the PBHs towards the halo centre, where they form a dense cluster and can merge into a larger black hole. Our model shows how gas cooling accelerates this process, allowing massive seeds to form within tens of millions of years under favourable conditions. Subsequent accretion can grow these seeds into the massive early black holes revealed by the James Webb Space Telescope, connecting a population of small primordial objects with the emergence of the first galactic nuclei.",
-      "published": "2026-12-17T18:07:19.000Z",
-      "url": "https://arxiv.org/abs/2612.29289",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -489,39 +1118,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.28732",
-      "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
-      "authors": [
-        "Shuntaro Aoki",
-        "Tomo Takahashi"
-      ],
-      "abstract": "We study cosmological-collider signals in Dark-Ages 21 cm observations using the full momentum dependence of scalar exchange bispectra. We consider single-, double-, and triple-exchange topologies and compare their full shapes with the conventional squeezed-limit clock template. We find that the full exchange bispectra can have only modest overlap with the clock template over the complete triangle domain, despite their close resemblance in sufficiently squeezed configurations. Assuming a cosmic-variance-limited survey, we perform a Fisher matrix analysis to forecast constraints on the exchange amplitude and mass parameter. As a result, the efficiency of particle-mass spectroscopy varies strongly and nonmonotonically with both the exchanged mass and the exchange topology. We further examine the impact of marginalizing over local, equilateral, and orthogonal templates, and extend the analysis to nonperturbative quadratic mixing, which can substantially alter the mass information carried by the full bispectrum. We also examine the robustness of our forecasts against uncertainties in the secondary bispectrum and changes in the maximum interferometer baseline. These results demonstrate that signal detectability and particle-mass spectroscopy are distinct aspects of cosmological-collider searches and motivate to use the full bispectrum shapes in 21 cm forecasts.",
-      "published": "2026-12-17T14:08:23.000Z",
-      "url": "https://arxiv.org/abs/2612.28732",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28731",
-      "title": "Unifying flavor hierarchies, neutrino masses, and dark matter",
-      "authors": [
-        "N. T. Duy",
-        "A. E. Cárcamo Hernández",
-        "D. T. Binh",
-        "Do Thi Ha",
-        "Duong Van Loi"
-      ],
-      "abstract": "We propose a unified framework in which flavor hierarchies, neutrino masses, and dark matter are intrinsically connected through the hypercharge splitting $U(1)_Y\\to U(1)_\\mathcal{Y}\\times U(1)_R$ and an additional dark gauge symmetry $U(1)_D$. The anomaly-free family-dependent gauge charges give rise to a hierarchical pattern of vacuum expectation values, accounting for the observed mass hierarchies of Standard Model charged fermions without invoking strongly hierarchical Yukawa couplings. The same gauge structure naturally realizes a hybrid type-I seesaw and scotogenic mechanisms for neutrino mass generation, while yielding a residual symmetry that stabilizes a Majorana dark matter candidate and ensures the radiative origin of the scotogenic contribution to the active neutrino mass matrix. We investigate the phenomenological implications for electroweak precision observables, flavor-changing neutral currents, heavy neutral gauge boson production, and dark matter. Viable dark matter solutions consistent with the observed relic abundance and direct detection constraints are found in the multi-TeV mass regime. Remarkably, the underlying gauge structure ensures an exact cancellation of the tree-level gauge-mediated dark matter--nucleon scattering amplitude at zero momentum transfer, whereas the scalar-mediated spin-independent scattering cross section, although suppressed, can approach current experimental limits.",
-      "published": "2026-12-17T14:08:02.000Z",
-      "url": "https://arxiv.org/abs/2612.28731",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.28728",
       "title": "Efficient Symbolic Execution of Dynamic and Static Quantum Circuits in the Phase Domain",
       "authors": [
@@ -613,22 +1209,6 @@
       "url": "https://arxiv.org/abs/2612.28664",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28640",
-      "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
-      "authors": [
-        "Jie Sheng",
-        "Salvador Urrea",
-        "Tsutomu T. Yanagida"
-      ],
-      "abstract": "Higgsinos with masses of order 100 TeV or above are well motivated by recent direct detection data and can evade solar capture constraints. Their thermal overproduction motivates nonthermal production with low-temperature reheating. We investigate a supersymmetric scenario in which a high-scale inflaton decays predominantly into right-handed neutrinos (RHNs) through a naturally feeble coupling. For prompt RHN decays, reproducing the observed dark matter abundance requires reheating temperatures too low for successful leptogenesis. Relativistic time dilation can delay RHN decays, allowing cosmological redshift to reduce their energies and thereby suppress higgsino production during the thermalization cascade. Remarkably, simultaneously explaining the observed dark matter abundance and baryon asymmetry selects TeV-scale RHNs with a relative mass splitting of $ΔM/M_N\\sim10^{-12}$-$10^{-8}$ to generate the required CP asymmetry. The small mass splitting is, however, shown to be technically natural. Our work thus provides a novel scenario for low-scale heavy dark matter production and leptogenesis following high-scale inflation.",
-      "published": "2026-12-17T13:20:02.000Z",
-      "url": "https://arxiv.org/abs/2612.28640",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -736,34 +1316,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.28539",
-      "title": "CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions",
-      "authors": [
-        "Sara Evangelista",
-        "Jens Chluba",
-        "Sandeep Kumar Acharya",
-        "Boris Bolliet",
-        "Bryce Cyr",
-        "Jiten Dhandha",
-        "Luke Hart",
-        "Wayne Hu",
-        "Thomas Kite",
-        "Andrina Nicola",
-        "Andrea Ravenni",
-        "Abir Sarkar",
-        "Rajat M. Thomas",
-        "Geoff Vasil",
-        "David Zegeye"
-      ],
-      "abstract": "CosmoTherm is a flexible C++ code for modelling the evolution and thermalization of the cosmic microwave background (CMB) photon spectrum throughout cosmic history, originally developed in 2011 and then heavily extended as part of the ERC-funded CMBSPEC group activities in Manchester, 2017-2023. It enables the study of CMB spectral distortions (SDs) produced by a wide range of physical processes, e.g., including acoustic heating, decaying, annihilating and interacting particles, cosmic strings and photon conversion processes involving axions or dark photons, forming a rich science case for upcoming CMB spectrometers. The code evolves the photon Boltzmann equation together with the baryonic plasma, accounting for their mutual interactions mediated by the standard thermalization processes: Compton scattering (CS), double Compton emission (DC) and bremsstrahlung (BR). Cosmological parameters can be varied to explore different cosmological scenarios, and several reionisation models are included using CosmoRec/Recfast++, together with the evolution of the global 21cm signal. Additional source terms can be readily incorporated, allowing the code to be adapted to new research questions. The code can also handle large distortion scenarios and relativistic Comptonization using the exact scattering kernel modelled with CSpack. In addition to the modelling of the average background distortions, CosmoTherm can also predict their anisotropies. These are treated using the so-called Frequency Hierarchy (FH) approach, which reduces the complexity of the problem by introducing frequency basis functions, thereby making it possible to compute SD transfer functions and power spectra. CosmoTherm also provides complementary tools for evaluating model predictions against COBE/FIRAS measurements through likelihood calculations and for forecasting their detectability with PIXIE-like experiments.",
-      "published": "2026-12-17T12:31:49.000Z",
-      "url": "https://arxiv.org/abs/2612.28539",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.28479",
       "title": "Quasinormal modes of nonlinearly scalarized black holes in Einstein--scalar--Gauss--Bonnet gravity",
       "authors": [
@@ -810,34 +1362,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.28295",
-      "title": "A strong electroweak phase transition through a singlet phase: gravitational waves, neutrino masses, and dark matter in the scoto-singlet model",
-      "authors": [
-        "Rameswar Sahu"
-      ],
-      "abstract": "The scoto-singlet model adds an inert scalar doublet, a real scalar singlet, and two singlet fermions to the Standard Model. A single $\\mathbb{Z}_2$ symmetry then generates neutrino masses at one loop and stabilizes the dark matter, while the new scalars can change the nature of the electroweak phase transition. We ask whether this transition can be strong enough to produce a gravitational-wave background observable by LISA, DECIGO, or BBO, while the model remains perturbative up to 10~TeV. Combining random scans with a targeted sampling based on active learning, we find that it can, but never in a single step. Every strong transition passes first through a phase in which the singlet field acquires an expectation value, and it occurs only when the singlet vacuum is neither too shallow nor too deep compared with the electroweak one. About one percent of the parameter points with a negative singlet mass parameter yield a signal detectable by DECIGO. This fraction is stable under a change of the renormalization scale, even though the predictions for individual points are not. The same parameter points can also explain the dark matter and the neutrino masses. No scalar can be the dark matter in this region, but the lightest singlet fermion reproduces the observed abundance through coannihilation with the odd scalars. The decay $μ\\to eγ$ then emerges as the most promising complementary probe of the model.",
-      "published": "2026-12-17T09:56:39.000Z",
-      "url": "https://arxiv.org/abs/2612.28295",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28281",
-      "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
-      "authors": [
-        "Jun'ya Kume"
-      ],
-      "abstract": "The gauge fields that source a chiral gravitational wave (GW) background in axion inflation also generate inflaton fluctuations. If these fluctuations appreciably modify gauge production, GW predictions based on a homogeneous inflaton become unreliable. We ask whether a non-canonical kinetic term can enhance the GW signal while keeping inflaton gradients small, even in the presence of significant gauge backreaction. To test the homogeneous approximation, we monitor the fractional change in the inflaton kinetic density due to spatial gradients. We first compare canonical and non-canonical models with nearly identical histories of the gauge production parameter $ξ$ in the absence of backreaction. Including backreaction yields a GW peak about seventeen times higher in the non-canonical model, with small gradients in both cases. We then scan the gauge coupling and the potential slope for a canonical inflaton and three non-canonical benchmarks with power-law kinetic terms. All three non-canonical benchmarks admit nearly maximally chiral signals with present-day peak amplitudes $Ω_{\\mathrm{GW},0}h^2\\sim10^{-8}$ while the gradient correction stays below $5\\%$ throughout the evolution. At fixed gauge coupling, the largest GW peak consistent with this bound can be more than an order of magnitude higher in the non-canonical case. These results further motivate searches for circular polarization as a probe of parity violation during inflation.",
-      "published": "2026-12-17T09:49:18.000Z",
-      "url": "https://arxiv.org/abs/2612.28281",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.28274",
       "title": "Null-Dependent Mass Deformations of ABJM Theory: Supersymmetric Waves and M-Brane Dynamics",
       "authors": [
@@ -854,23 +1378,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.28263",
-      "title": "Global Structures in Spontaneously Broken Gauge Theories",
-      "authors": [
-        "Youngho Go",
-        "Sungwoo Hong",
-        "Sung Mook Lee",
-        "Lian-Tao Wang"
-      ],
-      "abstract": "The global structure of a gauge group contains information beyond its Lie algebra and can have important consequences for the spectrum of particles and topological defects. In a spontaneously broken gauge theory, this structure is determined by the precise embedding of the unbroken gauge group into the ultraviolet (UV) gauge group. This is particularly relevant in the context of UV completion of the Standard Model into Grand Unification Theories (GUTs). We develop a systematic framework for determining the global structure of the infrared (IR) gauge group from this UV information. We also show how nontrivial quotients can arise from overlaps among the centers of different IR group factors. Several complementary methods are presented for extracting the global structure, using branching rules, projection matrices, and Smith normal form, and are applied to a variety of symmetry-breaking patterns relevant for GUTs. We further generalize the analysis to UV gauge groups with nontrivial global structure and determine which part of the UV quotient descends to the IR. This leads to constraints on the allowed IR particle spectrum, including an all-or-none rule for the branches of a UV irreducible representation. Finally, we relate the UV and IR global structures to the topology of the vacuum manifold and show how they control the topological charge sectors of magnetic monopoles and cosmic strings for connected stabilizers. These results provide a systematic way to connect discrete global information in UV completions to potentially observable low-energy particle spectra and topological defects.",
-      "published": "2026-12-17T09:36:50.000Z",
-      "url": "https://arxiv.org/abs/2612.28263",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.28183",
       "title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
       "authors": [
@@ -882,20 +1389,6 @@
       "url": "https://arxiv.org/abs/2612.28183",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "astro-ph.CO",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28122",
-      "title": "The Yang-Mills Mass Gap and Violation of Non-Abelian Bianchi Identity",
-      "authors": [
-        "Tsuneo Suzuki"
-      ],
-      "abstract": "When the Yang Mills (YM) gauge field contains a line-like singularity of the Dirac type, non-Abelian Bianchi identity is broken and the violation (VNABI) $J_μ(x)$ is found to be equal to Abelian monopole currents $k_μ(x)$ satisfying Abelian conservation conditions. There arise magnetic $(U(1)_m)^3$ kinematical symmetries in $SU(2)$ YM. This note is to review how the YM mass gap is explained mainly on the basis of the works done by the author and his collaborators. In the lattice framework, there are various interesting results showing the finite mass gap. It is possible to prove the existence of the continuum limit with respect to VNABI Abelian monopoles in $SU(2)$ and $SU(3)$ when the block-spin renormalization group and additional smooth gauge fixings reducing lattice artifact monopoles are used. The monopole density $ρ$ and the coupling constants $f_i\\equiv F(i)$ of the infrared effective monopole action are originally a function of the lattice distance $a(β)$, the number of the blocking transformation $n$ and the lattice volume $V$, but they are found to show a clear scaling behavior, that is, $ρ(a(β),n,V)\\to ρ(b=na(β))$ and $f_i(a(β),n,V)\\to f_i(b=na(β))$. In $SU(2)$, $ρ(b)$ and $f_i(b)$ are independent of the additional gauge fixings adopted for suppressing lattice artifact monopoles. Energy-entropy arguments are found to work also in the YM theory when the monopole entropy is evaluated by means of the monopole-loop distribution data.",
-      "published": "2026-12-17T07:53:08.000Z",
-      "url": "https://arxiv.org/abs/2612.28122",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -981,22 +1474,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.27961",
-      "title": "Dual canonical bases for iquantum groups",
-      "authors": [
-        "Ming Lu",
-        "Weiqiang Wang",
-        "Zhuoyi Zhao"
-      ],
-      "abstract": "We develop a new construction of universal iquantum groups associated with arbitrary Satake diagrams and apply it to construct dual canonical bases in finite type. Using a relative Hopf 2-cocycle, we construct a deformation of a parabolic algebra with a black Levi subalgebra and equip it with a comodule algebra structure. We then construct a character whose evaluation on the coaction realizes the deformed algebra as the universal iquantum group. In finite type, we establish the required integrality properties and the triangularity of the ibar involution, yielding dual canonical bases for universal iquantum groups.",
-      "published": "2026-12-17T05:43:58.000Z",
-      "url": "https://arxiv.org/abs/2612.27961",
-      "category": "Mathematics",
-      "primaryCategory": "math.QA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.27934",
       "title": "Probing effective quantum gravity with quasiperiodic oscillations",
       "authors": [
@@ -1021,182 +1498,6 @@
       "url": "https://arxiv.org/abs/2612.27930",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27814",
-      "title": "Uniqueness of the Moonshine Vertex Operator Algebra",
-      "authors": [
-        "Chongying Dong",
-        "Ziyang Jiang",
-        "Naihuan Jing",
-        "Li Ren"
-      ],
-      "abstract": "Let $V$ be a strongly rational holomorphic vertex operator algebra of central charge $24$ with $V_1=0$. We show that $V$ contains two mutually commuting simple Virasoro vertex operator algebras of central charge $1/2$. It follows by the orbifold construction that $V$ is isomorphic to the moonshine module $V^\\natural$. The proof of the existence of the two Virasoro vectors uses a restriction theorem for polynomials on $V_2$. The argument includes computer-assisted calculations with contractions of the product on $V_2$.",
-      "published": "2026-12-17T03:14:32.000Z",
-      "url": "https://arxiv.org/abs/2612.27814",
-      "category": "Mathematics",
-      "primaryCategory": "math.QA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27479",
-      "title": "SAT spaces and a Noncommutative Nevo-Zimmer Factor Theorem",
-      "authors": [
-        "Uri Bader",
-        "Guy Salomon"
-      ],
-      "abstract": "We introduce and study $B$-states, namely normal $G$-equivariant unital completely positive maps on $G$-von Neumann algebras into $L^\\infty(B)$, and we focus on the case where $B$ is a strongly approximately transitive (SAT) $G$-space. Our first main result is that, for every $G$-von Neumann algebra $M$ and every probability measure $ν$ representing the measure class of $B$, composition with $ν$ induces an order isomorphism from the cone of normal maps ${\\mathrm CP}_G^{\\mathrm n}(M,L^\\infty(B))$ onto its image in $M_*^+$. As a consequence, an ergodic $G$-von Neumann algebra admits at most one normal $G$-equivariant UCP map into $L^\\infty(B)$. We apply this framework to prove a noncommutative Nevo-Zimmer factor theorem. Let $G$ be a connected semisimple Lie group of real rank at least two, with finite center and no compact factors, and let $P<G$ be a minimal parabolic subgroup. Given a normal faithful invariant irreducibly ergodic UCP map $\\varphi : M \\to B(H)$ and a $G$-invariant von Neumann subalgebra $N\\subseteq L^\\infty(G/P)\\bar\\otimes M$ containing $1\\otimes M^G$, we show that its boundary algebra is of the form $L^\\infty(G/Q)$ for a parabolic subgroup $P\\leq Q\\leq G$. Moreover, for every vector state of $\\varphi$ there is a normal $G$-equivariant conditional expectation $N\\to L^\\infty(G/Q)$ preserving the corresponding scalar state. In particular, $Q=G$ precisely when the restricted operator-valued state is $G$-invariant.",
-      "published": "2026-12-16T20:01:57.000Z",
-      "url": "https://arxiv.org/abs/2612.27479",
-      "category": "Mathematics",
-      "primaryCategory": "math.OA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27388",
-      "title": "Neutrino masses from inelastic dark matter in light of LZ",
-      "authors": [
-        "David McKeen",
-        "John N. Ng",
-        "Douglas Tuckler",
-        "Martha Ulloa"
-      ],
-      "abstract": "We build an inelastic dark matter model that can explain the recent high-energy event seen at the LZ experiment where the dark matter mass splitting is connected at the loop level to the light neutrino mass scale. This involves a spontaneously broken gauged U(1)$_D$ and softly broken global lepton number. Inelastic dark matter scattering is realized through kinetic mixing of the U(1)$_D$ gauge boson with the photon. Explaining the observed scale of neutrino masses and the LZ scattering rate favours dark matter masses below about $500~{\\rm GeV}$ and dark photon masses above about $10~{\\rm GeV}$ with a kinetic mixing angle above $10^{-3}$. A two-Higgs U(1)$_D$ model allows this to be compatible with terrestrial dark photon searches and strong constraints on neutrinos from dark matter annihilation in the sun.",
-      "published": "2026-12-16T19:00:14.000Z",
-      "url": "https://arxiv.org/abs/2612.27388",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27378",
-      "title": "Four-Gluon Amplitudes in Global de Sitter Spacetime",
-      "authors": [
-        "Tomasz R. Taylor",
-        "Bin Zhu"
-      ],
-      "abstract": "We study four-gluon scattering processes in Yang-Mills theory in global de Sitter spacetime, with the gluon states in the Hilbert space of de Sitter symmetry group representations. At the tree level, the scattering amplitudes obey similar selection rules and conservation laws as their counterparts in Minkowski spacetime. All nonvanishing amplitudes describe the processes with MHV helicity configurations. They are functions of integer (or half-integer) quantum numbers and are finite for all values allowed by the selection rules. The MHV amplitudes have a simple form, similar to the conformal block decomposition of four-point functions in conformal field theory. We show that in the flat limit of infinite de Sitter radius, they reproduce standard MHV amplitudes.",
-      "published": "2026-12-16T19:00:05.000Z",
-      "url": "https://arxiv.org/abs/2612.27378",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27368",
-      "title": "Just a Phase? Dark Energy Transitions in Light of DESI",
-      "authors": [
-        "Seth Koren",
-        "Sai Chaitanya Tadepalli",
-        "Yuhsin Tsai"
-      ],
-      "abstract": "Does the observational preference for evolving dark energy imply a period of phantom-like behavior? We investigate whether a rapid phase transition converting a fraction of dark-sector vacuum energy into a redshifting fluid can accommodate this preference while maintaining $w_{\\rm eff}\\geq-1$ throughout cosmic history. Using CMB, DESI BAO, and three Type Ia supernova compilations, we find that the data primarily constrain the net dilution of dark-sector energy, with remarkably little sensitivity to the equation of state of the transition products. The preference for a recent transition is weakly localized and depends on the supernova compilation, with DES-Dovekie and Union3 favoring $z_{\\rm PT}\\sim 0.15$ and $0.2$, respectively. Despite their qualitatively different dynamics, transitions to matter and phantom-crossing $w_0w_a$ favor nearly identical epochs of matter--dark-sector equality and subsequent energy dilution across supernova compilations. Phase transitions better accommodate supernova distances, while $w_0w_a$ better accommodates DESI BAO and provides a modestly better overall fit. Much of the observational signature of phantom-crossing $w_0w_a$ can thus be reproduced by a dark sector with entirely non-phantom dynamics.",
-      "published": "2026-12-16T19:00:04.000Z",
-      "url": "https://arxiv.org/abs/2612.27368",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27355",
-      "title": "Coleman-Weinberg Dark Energy",
-      "authors": [
-        "Aleksandr Chatrchyan",
-        "Florian Niedermann",
-        "Martin S. Sloth"
-      ],
-      "abstract": "We consider the modulus of a complex scalar field charged under a local $\\mathrm{U}(1)$ as a quintessence candidate. In this simple model, evolving dark energy arises naturally at late times through radiative symmetry breaking. In addition, if the field is very weakly coupled to dark matter, it can also give rise to a sizeable yet transient energy contribution around matter-radiation equality, thereby providing a unified description of early and late dark energy with potential applications to both the Hubble tension and the DESI anomaly. An initial test against late-time cosmological datasets yields a fit improvement comparable to that obtained by varying the Taylor coefficients of the equation-of-state parameter.",
-      "published": "2026-12-16T19:00:02.000Z",
-      "url": "https://arxiv.org/abs/2612.27355",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27357",
-      "title": "Origin of cosmological neutrino mass bounds II: the power of matter",
-      "authors": [
-        "T. Bertólez-Martínez",
-        "I. Esteban. R. Hajjar",
-        "O. Mena",
-        "J. Salvado"
-      ],
-      "abstract": "Cosmological bounds on neutrino masses are approaching, or even contradicting, the lower limit from oscillations. Upcoming galaxy surveys should detect neutrino mass via the matter power spectrum, where neutrino free-streaming suppresses structure growth. In previous work, we separated neutrino-mass effects on the CMB into background ``energy-density'' effects, which modify the expansion rate; and perturbations ``neutrino-speed'' effects, which set the scale where neutrinos cluster. Here, we apply this separation to BAO and the matter power spectrum, determining which physical effects drive sensitivity and what a detection would measure. We find that CMB+BAO limits on perturbations effects are an order of magnitude weaker than on background effects. Importantly, we forecast that surveys such as Euclid can detect background effects at $\\sim 3σ$, but may lack sensitivity to perturbations effects: the anticipated measurement would mainly probe the expansion history. Further work is needed to measure the neutrino free-streaming scale; we outline the requirements.",
-      "published": "2026-12-16T19:00:02.000Z",
-      "url": "https://arxiv.org/abs/2612.27357",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27337",
-      "title": "Dark matter self-interactions from quantum forces",
-      "authors": [
-        "Steven Ferrante",
-        "Maxim Perelstein",
-        "Chinhsan Sieng",
-        "Bingrong Yu"
-      ],
-      "abstract": "Self-interacting dark matter is a well-motivated solution to the small-scale puzzles of cold dark matter. The cross sections it requires are so large that, for weak-scale dark matter, self-scattering through a light mediator is inherently non-perturbative, even at small couplings. If the mediator couples to much lighter particles, their pair exchange generates a quantum force that falls off as a power law at distances where the tree-level Yukawa is exponentially suppressed. We show that, despite its loop suppression, this quantum force can dominate low-energy scattering. This is because strong low-energy scattering is controlled primarily by the \\emph{size} of the interaction region rather than the \\emph{strength} of the force. The power-law tail extends this region far beyond the logarithmically growing Yukawa core, enhancing the cross section by much more than the naive loop factor. We illustrate this mechanism with the $1/r^5$ potential from light fermion pair exchange, although it applies more generally to particles of other spins and Lorentz structures. Using a piecewise potential that captures the short- and long-distance behavior of the full one, we derive closed-form scattering lengths at low energy and identify when the quantum force becomes dominant. For repulsive scattering, the enhancement grows with the dark-matter-to-mediator mass ratio until limited by unitarity. For attractive scattering, the quantum force introduces additional resonances, while the resonance-averaged cross section follows the repulsive enhancement. These effects can significantly shift the parameter space preferred by small-scale structure, showing that quantum forces should be taken into account in self-interacting dark matter phenomenology.",
-      "published": "2026-12-16T19:00:01.000Z",
-      "url": "https://arxiv.org/abs/2612.27337",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27342",
-      "title": "Dark Matter from a Second-Order Phase Transition",
-      "authors": [
-        "Edward W. Kolb",
-        "Gio Leone",
-        "Sarunas Verner"
-      ],
-      "abstract": "A stable dark matter scalar $χ$ can obtain a mass from its coupling to a scalar field $φ$ that undergoes a second-order thermal phase transition. If $φ$ tracks its equilibrium minimum through the transition, the condensate contribution to the squared mass of $χ$ switches on linearly at the critical temperature $T_c$, creating $χ$ particles through non-adiabatic mass generation. The $χ$ modes obey the Airy equation, and the yield is set by the momentum scale $k_*^3 = 2m_χ^2H_c$, with $H_c$ the Hubble rate at $T_c$. For example, if $T_c\\sim10^{12}\\,\\mathrm{GeV}$, this would account for dark matter with $m_χ\\sim 10^{8}\\,\\mathrm{GeV}$. Evolving $φ$ numerically from a small displacement that survives reheating, we reproduce the observed dark matter abundance, with nearly $90\\%$ produced in the first roll of $φ$.",
-      "published": "2026-12-16T19:00:01.000Z",
-      "url": "https://arxiv.org/abs/2612.27342",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27345",
-      "title": "Missing Five-Point Conditions in Higgs-Portal Dark Matter from Tree-Level Unitarity",
-      "authors": [
-        "Jaehoon Jeong",
-        "Pyungwon Ko",
-        "Yu-Hui Zheng"
-      ],
-      "abstract": "We present a compact test of tree unitarity and determine the associated cutoff scales. Using Higgs-portal (HP) scalar and vector dark matter (SDM and VDM) models as benchmarks, we start from general mass-basis interactions of dimension $\\leq 4$ without assuming their usual portal operators. In SDM, the missing relation between independent portal couplings first emerges at five points from tree unitarity. Its violation gives a finite cutoff, whereas the infinite-cutoff limit uniquely recovers the usual HP SDM model. In VDM, four-point tree unitarity requires additional degrees of freedom. With one additional scalar as the minimal possibility, four-point conditions establish two orthogonal radial structures but do not constrain their mixed potential couplings. At five points, we determine the missing conditions and finite cutoff scales for their violations. In the infinite-cutoff limit, the additional scalar sector reproduces the dark-Higgs realization, whose low-energy description can avoid the small-vector-mass singularities of the usual HP VDM model.",
-      "published": "2026-12-16T19:00:01.000Z",
-      "url": "https://arxiv.org/abs/2612.27345",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27352",
-      "title": "MQTools: A Python module for 3d $\\mathcal{N}=4$ Superconformal Field Theories",
-      "authors": [
-        "Alessandro Mininno"
-      ],
-      "abstract": "MQTools is a Python package for the study of three-dimensional $\\mathcal{N}=4$ quiver gauge theories. It contains tools to define framed and unframed quivers admitting classical and exceptional gauge groups. In the current version of MQTools, the user is able to define quivers, classify them, and compute their Higgs and Coulomb branch Hilbert series. Moreover, it includes a self-contained module for Lie algebras and compact Lie groups that, together with character-decomposition routines, makes it possible to identify the flavor symmetries of a gauge theory. Further functions are described in the main text, as well as in the online documentation at https://www.amininno.com/mqtools/. The package is open-source and in continuous development, available on GitHub at https://github.com/alexmininno/mqtools.",
-      "published": "2026-12-16T19:00:01.000Z",
-      "url": "https://arxiv.org/abs/2612.27352",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1244,84 +1545,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.27183",
-      "title": "Nonlocal integrable equations from string worldsheet symmetries",
-      "authors": [
-        "Ilmar Gahramanov",
-        "Ali Pazarci"
-      ],
-      "abstract": "The nonlinear Schrödinger equation has one local and three nonlocal reductions. We show that all four come from one complexified string sigma model on $\\mathbb R_t\\times S^3$. It has a $\\mathbb Z_2^4$ symmetry generated by worldsheet reflections, complex conjugation and transposition. At large spin, four fixed sets give the four reductions of the AKNS hierarchy, and the third string flow gives the Korteweg-de Vries and the local and nonlocal modified Korteweg-de Vries equations. After the Pohlmeyer reduction eight fixed sets give eight reductions of the complex sine-Gordon equation, and several appear to be new.",
-      "published": "2026-12-16T18:49:32.000Z",
-      "url": "https://arxiv.org/abs/2612.27183",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27135",
-      "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
-      "authors": [
-        "Jinheung Kim",
-        "Xu Deng",
-        "Jeong Han Kim",
-        "Pyungwon Ko",
-        "Jinmian Li"
-      ],
-      "abstract": "Single-component models of weakly interacting massive particle (WIMP) dark matter (DM) are stringently constrained by direct detection experiments and the observed DM relic density. These constraints can be partly relaxed or completely avoided if the dark sector has a richer structure beyond the single-component DM model. To illustrate this possibility, we introduce two non-minimal models that are renormalizable and gauge invariant, and discuss how they can evade these constraints. We then show that, from the viewpoint of collider phenomenology, these models can be described by minimal Higgs portal models with a smaller set of interactions. Based on this description, we investigate whether the spin of DM can be discriminated at a future muon collider. Such a measurement can provide information about the particle content and interaction structure of the underlying dark sector model. We consider Higgs portal DM pair production in association with two muons through off-shell mediators at a 10 TeV muon collider. The fermionic and vector DM models have different dependences on the invariant mass of the off-shell mediator, leading to different distributions of the recoil mass reconstructed from the muons. We employ a neural network to suppress the Standard Model backgrounds, and perform a statistical analysis based on a binned log-likelihood ratio of the recoil-mass distribution. For a heavy mediator with a mass in the range 3 TeV $\\lesssim m_H \\lesssim$ 10 TeV, a 10 TeV muon collider with an integrated luminosity of 10 ab$^{-1}$ can discriminate between the two models at the $2σ$ level for a portal mixing angle $\\sinα\\gtrsim 0.11$-$0.15$ when the fermion DM portal coupling is $g_ψ=1$, and $\\sinα\\gtrsim 0.05$ when $g_ψ=3$.",
-      "published": "2026-12-16T18:29:00.000Z",
-      "url": "https://arxiv.org/abs/2612.27135",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27063",
-      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
-      "authors": [
-        "Jiajie Mei"
-      ],
-      "abstract": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigations can help develop these systems, using cosmological wavefunctions as a laboratory. In an exploratory investigation of Born-Infeld electrodynamics, we developed the organization of AI research teams through ongoing scientific work. The investigation produced a new all-multiplicity two-minus wavefunction and demonstrated how an AI team could carry a substantial scientific problem to meaningful closure. A subsequent investigation of cosmological BCFW recursion revealed a complementary capability: a Main Agent used scientific understanding developed through sustained dialogue with the researcher to guide subsequent research decisions, revise unsuccessful approaches, and deliver a scientifically meaningful result. Together, these experiences illustrate how scientific understanding can shape the continuing work of AI research systems, while the demands of genuine scientific discovery can guide the development of new research practices.",
-      "published": "2026-12-16T17:52:58.000Z",
-      "url": "https://arxiv.org/abs/2612.27063",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27050",
-      "title": "Neutron-hidden neutron mixing in a string model: an instanton estimate for a compactification scale above the GUT scale",
-      "authors": [
-        "Michaël Sarrazin"
-      ],
-      "abstract": "Searches for neutron conversion into a hidden sector already constrain matter mixing in braneworld models. Previously estimated outside string theory, the elementary interbrane coupling $g$ is estimated here within the framework of the Type IIB model proposed in [M. Sarrazin, Eur. Phys. J. C $\\textbf{86}$, 1456 (2026)], where mixing can arise from a D-brane instanton and is exponentially suppressed as the wrapped internal four-volume increases. For an illustrative geometry with a compactification scale above the grand unification scale, we find that, under our reference assumptions on the neutron coupling and gauge background, the estimated neutron-hidden neutron mixing lies within a factor of a few of the sensitivity reached by the STEREO neutron regeneration search. We identify the region of parameter space where such searches could probe the mixing.",
-      "published": "2026-12-16T17:48:35.000Z",
-      "url": "https://arxiv.org/abs/2612.27050",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.27028",
-      "title": "D-brane actions at order $(α')^2$ from M-theory",
-      "authors": [
-        "Federico Compagnin",
-        "Manki Kim",
-        "Andreas Schachner",
-        "Simon Schreyer"
-      ],
-      "abstract": "We derive the bosonic effective action at order $(α')^2$ for bulk Type IIB states scattering off a D3-brane from a one-loop computation in M-theory. Describing the D3-brane as an M5-brane wrapped on a two-torus, we obtain a universal Schwinger proper-time representation of the corresponding amplitudes. The sum over Kaluza-Klein modes determines the modular coefficient functions, including their perturbative and D-instanton contributions, while the fermionic zero modes determine the kinematic tensors in light-cone gauge. We organise the resulting interactions by their $\\mathrm{U}(1)_{\\mathrm{R}}$ charge and derive the modular functions previously inferred from duality and supersymmetry. For the maximally $\\mathrm{U}(1)_{\\mathrm{R}}$-violating interactions $RG_3^2$, $(\\nabla F_5)G_3^2$ and $G_3^4$, we further obtain their covariant on-shell expressions, including both CP-even and CP-odd contributions.",
-      "published": "2026-12-16T17:37:23.000Z",
-      "url": "https://arxiv.org/abs/2612.27028",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.26793",
       "title": "Analytic structure of Kähler limits under two-sided ricci curvature bounds",
       "authors": [
@@ -1332,22 +1555,6 @@
       "url": "https://arxiv.org/abs/2612.26793",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.26725",
-      "title": "The phase diagram of the Witten black-D$_4$ holographic confining gauge theory, at finite constant curvature",
-      "authors": [
-        "Ahmad Ghodsi",
-        "Elias Kiritsis",
-        "Francesco Nitti"
-      ],
-      "abstract": "The holographic confining gauge theory in Witten's black D$_4$-brane model forms the stepping stone for the most successful top-down holographic proxy for QCD, the WSS model. The phase diagram of this theory, when the four-dimensional manifold on which it lives is a positive or negative constant-curvature manifold, is analyzed in detail. All relevant solutions are found in a conifold ansatz, and their free energies are compared. The phase diagram is then constructed. There are several first-order phase transitions in the case of positive curvature, but none when the curvature is negative. Exotic solutions are found whose boundary is $AdS_3\\times AdS_4$. The results are compared to similar results from bottom-up models of Einstein-dilaton gravity in five dimensions.",
-      "published": "2026-12-16T14:59:56.000Z",
-      "url": "https://arxiv.org/abs/2612.26725",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1428,6 +1635,36 @@
       "status": "Preprint"
     },
     {
+      "id": "2411.19199",
+      "title": "Operator Algebras of Universal Quantum Homomorphisms",
+      "authors": [
+        "Pierre Fima",
+        "Malay Mandal",
+        "Issan Patri"
+      ],
+      "abstract": "Given unital C*-algebras $A$ and $B$, we make a comprehensive study of, when it exists, the universal unital C*-algebra $\\mathcal U(A,B)$ generated by the coefficients of the uniquely defined unital $*$-homomorphism $\\rho\\,:\\, A\\rightarrow B\\otimes\\mathcal U(A,B)$, in which case the tuple $(A,B)$ is referred to a matched pair. When $B$ is finite dimensional, it is well known that $(A,B)$ is matched for any $A$ and in this case, we study properties including lifting property (LP), primitiveness and the UCT as well as the $K$-theory of $\\mathcal U(A,B)$. We also consider a natural \"reduced\" version of $\\mathcal U(A,B)$ for which we study exactness, nuclearity, simplicity, absence of non-trivial projections and $K$-theory. Further, we consider the von Neumann algebra generated by the reduced $\\mathcal U(A,B)$ and study factoriality, amenability, fullness, primeness, Cartan subalgebras, Connes' invariants, Haagerup property and Connes embeddability. Next, we consider the case when $B$ is infinite dimensional: first, we completely solve the matched pair problem, showing that for any non-trivial unital C*-algebra $A$, $\\mathcal U(A,B)$ exists if and only if $B$ is finite dimensional. When $B$ has the slice map property (S), in particular when $B$ has the strong operator approximation property (SOAP), we construct a unique unital locally C*-algebra generated by the coefficients of a universal continuous unital $*$-homomorphism $\\rho\\,:\\,A\\rightarrow B\\otimes\\mathcal U(A,B)$. We also give a new characterization of property (S) in terms of universal quantum homomorphisms. Finally, when $A$ is separable and has property (S), we study the natural unital quantum semigroup structure on $\\mathcal U(A,A)$.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2411.19199",
+      "category": "Mathematics",
+      "primaryCategory": "math.FA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.28058",
+      "title": "4D Topological Quantum Field Theory, part IV: (Twice) Extended Theories",
+      "authors": [
+        "Lily Reisch"
+      ],
+      "abstract": "We extend the TQFTs constructed earlier in this paper series (expected to yield all fully local 4D TQFTs in an appropriate sense, and whose path integral is the Douglas-Reutter state sum) into twice-extended TQFTs (4-3-2-1 theories). We construct the trifunctor Bord_{4,3,2,1}\\to3Vect explicitly, describing every component. We provide a pair of independent constructions: a manifestly topological one (through higher skein theory), and a manifestly finite one (through combinatorial decompositions of manifolds), together with an explicit equivalence of the two. To our knowledge, this is the first explicit construction of twice-extended TQFTs in globular higher category theory. Through a higher state-operator correspondence, the extension explicitly recovers the correlation functions of the observables internal to each theory. We develop new tools along the way, including a \"higher excision\" result (a 2-coend formula) for the gluing of skein 2-categories assigned to surfaces along boundary 1-manifolds. While we use 4D TQFTs for concreteness, the methods of this paper should generalize to all cobordism tricategories, and almost all generalize to non-semisimple settings. Physically, the extension encodes a strong notion of locality, and to recover the physics on complicated manifolds by cutting them into smaller pieces and gluing local data. The boundaries may themselves be cut up, all the way down to codimension 3, where a single (braided) 2-category controls everything. Topologically, we obtain a plethora of new invariants of manifolds and knotted submanifolds therein in all dimensions from 1 to 4 (including categorified link invariants and higher representations of mapping class groups), and the cutting-and-gluing formulae allow us to understand the behavior of these invariants under surgery operations. We close with a sketch of a few future directions, envisioning a larger program.",
+      "published": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.28058",
+      "category": "Mathematics",
+      "primaryCategory": "math.QA",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.25324",
       "title": "Gauge theory meets Klyachko's filtrations: higher rank Donaldson invariants as JK-residues",
       "authors": [
@@ -1471,64 +1708,6 @@
       "url": "https://arxiv.org/abs/2612.24966",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24669",
-      "title": "Complete Kähler Steady Solitons on Complex Surfaces with Nonnegative Bisectional Curvature",
-      "authors": [
-        "Wenjia Zhang"
-      ],
-      "abstract": "We classify complete gradient Kähler steady solitons on complex surfaces with nonnegative holomorphic bisectional curvature. If the Ricci tensor has a nontrivial kernel, the soliton is a quotient of flat $\\mathbb{C}^2$ or of the product of Hamilton's cigar with $\\mathbb{C}$. If the Ricci curvature is positive, the soliton is determined, up to scaling and biholomorphic isometry, by the ratio $\\varrho\\geq 1$ of the Ricci eigenvalues at the tip and the aperture $β$ of its tangent cone at infinity. Every pair $(β,\\varrho)\\in[0,π/2]\\times[1,\\infty)$ occurs. Without a curvature sign assumption, we also construct complete toric gradient Kähler steady solitons on $\\mathbb{C}^2$, including examples whose holomorphic bisectional curvature takes both signs.",
-      "published": "2026-12-15T15:27:35.000Z",
-      "url": "https://arxiv.org/abs/2612.24669",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24617",
-      "title": "Spin Dirac operators and Sullivan's conjecture on the smoothability of Lipschitz manifolds",
-      "authors": [
-        "Yuan Gao"
-      ],
-      "abstract": "We prove the smoothability conclusion in Sullivan's Dirac-operator conjecture: a closed oriented Lipschitz manifold admits a compatible smoothing if and only if it carries a cotangent structure whose local spin Dirac operators are essentially self-adjoint relative to the boundary near every point. We show that this condition holds near a point precisely when the cotangent structure has local degree one there. When the local degree is one everywhere, the given cotangent structure admits arbitrarily close approximations by cotangent structures induced by compatible smoothings. If the given bundle also carries a global spin structure, then for each sufficiently close approximation of the cotangent structure, the self-adjoint closure of the Dirac operator of the original cotangent structure represents the spin fundamental class of the corresponding smoothing with the transported spin structure. In even dimensions we obtain the twisted index formula.",
-      "published": "2026-12-15T14:59:53.000Z",
-      "url": "https://arxiv.org/abs/2612.24617",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24577",
-      "title": "Tracy-Widom calculus, noncommutative algebra, and Edgeworth expansions for unitary ensembles",
-      "authors": [
-        "Frederik Alexander",
-        "Folkmar Bornemann"
-      ],
-      "abstract": "In the Tracy-Widom calculus, Fredholm determinants of integrable kernels are naturally studied in two steps. The first expresses their logarithmic derivatives at the endpoints in terms of auxiliary quantities and derives a closed system of differential equations for these quantities. The second integrates this system, using Painlevé theory or other differential-algebraic methods, to obtain explicit representations. Both steps are algebraic in nature, and in this paper we make their algorithmic content explicit. Rather than hard-coding the resulting formulas, we formalize the underlying objects and reduce the derivation of auxiliary equations to two rewriting moves on operator words. We implement the resulting algorithm in SageMath using noncommutative operator algebra; the implementation is provided as supplementary material. As an application, we compute the first three finite-$N$ correction terms to the bulk scaling limit of the circular unitary ensemble (CUE) and to the hard-edge scaling limit of the Laguerre unitary ensemble (LUE). This extends previous work of the second author on the soft-edge scaling limits of the Gaussian unitary ensemble (GUE) and the LUE.",
-      "published": "2026-12-15T14:40:15.000Z",
-      "url": "https://arxiv.org/abs/2612.24577",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.24518",
-      "title": "The Dirac Operator on the Hyperbolic Clifford Algebra - Part II",
-      "authors": [
-        "E. Notte-Cuello",
-        "J. M. Hoff da Silva"
-      ],
-      "abstract": "In this work we define and study Dirac operators on the hyperbolic Clifford algebra $\\mathbb R^H=\\mathcal{C}\\ell(H_V)$, the ``mother algebra'' of the hyperbolic space $H_V=V\\oplus V^*$, in three stages of increasing generality. First, the it standard hyperbolic Dirac operator $\\partial\\!\\!/_H=\\partial\\!\\!/_H^{+}+\\partial\\!\\!/_H^{-}$ on the hyperbolic Clifford bundle $\\mathcal{C}\\ell(H(M))$, whose two halves are Dirac-type operators for $\\mathring g$ and $-\\mathring g$ obtained from the isotropic extension of the Levi-Civita connection. Second, its generalization $\\boldsymbol{\\partial}_H$ to an arbitrary linear connection with torsion and non-metricity. Third, the spinorial Dirac operator $\\partial^s_H$ on the hyperbolic spin-Clifford bundle, defined through the anchor of $TM\\oplus T^*M$, for which we compute the square, the decomposition into two Dirac-type operators, the Hodge--de Rham realization on the canonical ideal spinor bundle and the Dirac--Hestenes form. Finally we analyse the corresponding Dirac equation: we prove its covariance, a no-go result for massive solutions with the anchor operator, and its reduction to the Dirac--Kähler equation when the positive half of the operator is used.",
-      "published": "2026-12-15T14:07:11.000Z",
-      "url": "https://arxiv.org/abs/2612.24518",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1603,178 +1782,6 @@
       "abstract": "Learned direction-of-arrival (DOA) estimators are accurate in reverberant rooms, but most are trained for a single microphone array and must be retrained whenever the array changes. Yet the array geometry is known at inference time and gives the propagation delays in closed form. We ask: can known propagation physics make one learned localizer work on arrays it has never seen? We formulate multi-source DOA estimation as operator learning from the recording and the microphone coordinates to a direction field on the azimuth circle. The proposed Geometry-Kernel Neural Operator (GKNO) places the physics in a parameter-free steering kernel that phase-aligns every microphone pair to a query direction, and learns only how to aggregate the aligned features over pairs, time frames, and directions. The model accepts any number of microphones, is equivariant to array rotation, and can output directions at any angular resolution. We compare it with eight learned and six classical baselines on simulated reverberant scenes with one or two talkers, with the number of sources given. Evaluated on a 1° grid of directions, GKNO (0.91M parameters) achieves state-of-the-art performance, with a mean absolute error of 2.78° and a median error of 1.03°. It generalizes well to array geometries not seen in training and, without fine-tuning, to real recordings with one talker and with mixtures of two recorded talkers. Code: https://github.com/ShuoZHANG-BOT/GKNO",
       "published": "2026-12-12T21:42:30.000Z",
       "url": "https://arxiv.org/abs/2612.20261",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19627",
-      "title": "Information Geometry of Neyman Orthogonality: Finite Displacements and Higher-Order Structure in Double/Debiased Machine Learning",
-      "authors": [
-        "Dimitri Loutchko",
-        "Ayaka Sakata"
-      ],
-      "abstract": "Debiasing techniques are central to semiparametric inference, particularly when nuisance parameters are estimated using machine learning. Double/debiased machine learning provides a framework for such inference through Neyman orthogonalization of estimating scores. We develop an information-geometric foundation for Neyman orthogonalization by treating scores as covector fields and evaluating them along horizontal lifts of target directions. For Hessian geometries induced by likelihood functions or moment conditions, the dually flat structure naturally describes the horizontal foliation and decouples finite target and nuisance displacements. We derive exact score-transport and finite-displacement identities, showing how the Amari-Chentsov tensor controls higher-order nuisance sensitivity and finite estimation errors. We further characterize exact Neyman orthogonality away from the truth and propose three approaches to achieve it: correcting the score, deforming the underlying potential, and algebraically adjusting the weighting tensor in moment-based models. Finally, we extend the analysis to general moment-induced geometries, which need not be dually flat. Although horizontal lifts and finite-displacement identities remain available, an additional defect term couples target and nuisance displacements. Our results clarify the geometry underlying Neyman orthogonalization and provide a foundation for developing and analyzing new debiasing methods.",
-      "published": "2026-12-12T04:12:00.000Z",
-      "url": "https://arxiv.org/abs/2612.19627",
-      "category": "AI for Science",
-      "primaryCategory": "stat.ML",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.19029",
-      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-      "authors": [
-        "Daniel Sanchez",
-        "Tolga Birdal",
-        "Stefanos Zafeiriou",
-        "Simone Foti",
-        "Massimiliano Esposito"
-      ],
-      "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
-      "published": "2026-12-11T18:59:04.000Z",
-      "url": "https://arxiv.org/abs/2612.19029",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18853",
-      "title": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
-      "authors": [
-        "Rodolphe Barlogis",
-        "Ferhat Tamssaouet",
-        "Quentin Falcoz",
-        "Stéphane Grieu"
-      ],
-      "abstract": "This work relies solely on the physics-informed learning paradigm to train a surrogate model for a classical 2D wave scattering problem and then use this differentiable model to solve the corresponding inverse problem. The test case proposed is a Helmholtz equation defined on a 2D square domain with two scatterers with given geometry. A method developed in previous works is used to encode the geometry and smoothly enforce the homogeneous Neumann boundary condition along their contours. A neural operator is trained to learn the mapping from scatterer configurations to the scattered wavefield over a continuous space of admissible geometries. The differentiability of the learned operator is exploited to solve the inverse problem with gradient descent optimization of the geometry encodings. It is evaluated on different geometries of scatterer that can have any positions on the domain, geometries seen during training or unseen geometries: scatterer of circular shape and arbitrary radius and scatterer with random contours but that remain smooth for different noise levels. The proposed method is purely physics-informed and requires no training data; data generated by the finite element method serves solely as a reference baseline.",
-      "published": "2026-12-11T17:10:57.000Z",
-      "url": "https://arxiv.org/abs/2612.18853",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.18045",
-      "title": "Trajectory-Level Physics-Informed Uncertainty Quantification",
-      "authors": [
-        "Yu Zhang",
-        "Liuhua Peng",
-        "Changliang Zou"
-      ],
-      "abstract": "Neural operators predict solution fields for new physical inputs but do not by themselves quantify predictive uncertainty. We consider settings in which each input is observed at a finite, input-dependent set of queried locations, with possibly dependent responses. Our goal is to construct prediction intervals that control the expected trajectory-level average miscoverage rate over the queried locations of a new trajectory. We learn a positive error scale from training trajectories using queried locations and physics residuals, and calibrate either a shared or input-dependent threshold to formulate the prediction intervals. The physics-informed residuals provide input-specific information beyond location and help capture local coverage variation. Under trajectory exchangeability, we establish finite-sample control of expected trajectory-level miscoverage for a shared threshold and weighted risk bounds for input-dependent thresholds. We also characterize when physics-informed scaling reduces variation in local coverage. Experiments on two simulated PDEs, composite thermography, and electromagnetic scattering show that physics residuals can improve coverage stability while maintaining target mean coverage.",
-      "published": "2026-12-11T06:43:15.000Z",
-      "url": "https://arxiv.org/abs/2612.18045",
-      "category": "AI for Science",
-      "primaryCategory": "stat.ML",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.17197",
-      "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
-      "authors": [
-        "Cristian Rodriguez Albagli",
-        "Brianna Mitchell",
-        "Mugdha Daftardar",
-        "Hardik Kolisetty"
-      ],
-      "abstract": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an architecture designed to govern candidate knowledge as admitted, deferred, rejected, abstained from, or quarantined before entering active memory. Heart QC evaluates candidate knowledge such as facts, rules, or inferences through a sequential six-stage pipeline: precision validation, contradiction detection, entropy gating, interference analysis, governance scoring, and spectral guard. The architecture combines these mechanisms through deterministic reasoning paths, symbolic features, high-entropy facts, and explicit provenance to enforce conclusions that are both reproducible and auditable. Instead of treating hallucination as a post-hoc filter, Heart QC mitigates safety as an architectural governance control; where safety is mathematical, not heuristic. Knowledge that is defined as uncertain or structurally unsafe is rejected from entering the active memory state. Evaluation reports a reduction in observed hallucinations from 24% in the Chat-GPT baseline to 0% observed in the Heart QC governance condition, with a reported latency below 1 ms. Heart QC additionally enforces formal safety guardrails designed to ensure component-wise monotonicity across all admitted knowledge. Deterministic Interference-Weighted Ensemble Reasoning (DIWER) works alongside Heart QC by maintaining multiple proof paths, modeling evidence agreement and conflict, and supplying reproducible confidence and interference signals to governance decisions.",
-      "published": "2026-12-10T17:52:21.000Z",
-      "url": "https://arxiv.org/abs/2612.17197",
-      "category": "AI for Science",
-      "primaryCategory": "cs.AI",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.29296",
-      "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
-      "authors": [
-        "Tianyi Yu",
-        "Lilin Wang"
-      ],
-      "abstract": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic hashes, and enforces deployment selection and rollback gating. Across 1,753 frozen programs and 1,358,528 simulated robot-arm replays, catalogue filtering alone left only 1 of 1,824 targets uninterrupted across five generations despite 246 passes at both endpoints. Uniform eight-target validation selection on frozen archives narrowed TENET's extended-model lead over a tool graph from 33.07 to 4.69 percentage points, while per-handover continuity gating cut mid-lineage losses from 419 to 7 across 3,770 endpoint-passing tasks. Orthogonalizing operating cues reversed dispatch gains, and three additional engineering workloads verify provenance invalidation and applicability refusal while demarcating formal governance from physical modelling competence.",
-      "published": "2026-12-17T18:11:38.000Z",
-      "url": "https://arxiv.org/abs/2612.29296",
-      "category": "AI for Science",
-      "primaryCategory": "cs.AI",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28912",
-      "title": "Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?",
-      "authors": [
-        "Jayabrata Bhaduri"
-      ],
-      "abstract": "Time-series foundation models are used zero-shot on many kinds of data, but it is unclear whether their forecast scenarios are useful for rare, extreme geophysical events. We test TimesFM 3.0, with TimesFM 2.5 as a secondary arm, on hourly Dst, the ring-current index used to define geomagnetic storms. Given the first 13 hours after the onset of a severe storm and 512 hours of context, each model generated 1,000 scenario paths for the next 168 hours (the recovery phase) by one-step ancestral sampling from its decile forecasts. We compared them with a mean-reverting jump-diffusion and a historical-analog bootstrap, using a 0-dimensional persistence fingerprint (P1), coverage of the observed series by the 5-95% band (P2) and a comparison against both baselines (P3). The primary event was the May 2024 Gannon storm; three storms tested robustness, and two storms from 2025-2026 were reported separately. Protocol, thresholds and code were hashed before any forecast was generated, and 32 sealed outputs were verified against a manifest. The pre-specified verdict for TimesFM 3.0 is FAIL: on the primary event P1 (27.1%) and P2 (100%) were met, but the analog bootstrap matched the storm shape slightly more often (30.8%), and the robustness criterion was met on one of three events. A post-hoc diagnostic shows that P2 is easy to pass: the TimesFM 3.0 band is on average about five times wider than the observed range and reaches about -2,000 nT, far below any recorded value, while the median path tracks the storm. The study was not pre-registered and most events are probably in the models' training data.",
-      "published": "2026-12-17T15:24:28.000Z",
-      "url": "https://arxiv.org/abs/2612.28912",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.28845",
-      "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
-      "authors": [
-        "Saleh Sadeghi Gougheri",
-        "Wei Sun"
-      ],
-      "abstract": "Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domains, and operating conditions. This survey provides a comprehensive review of the evolution of FMs from cross-domain learning to grid-native intelligence. The first part establishes the technical foundations of modern FMs, covering input representations, embeddings, backbone architectures, pretraining, fine-tuning, and inference-time adaptation. The second part examines their application and specialization in power systems, organizing power- and energy-domain studies into five categories: general language and multimodal FMs, general time-series FMs, energy-domain FMs, grid foundation models, and FM-enabled systems. The reviewed models are analyzed in terms of their architectures, data representations, training strategies, capabilities, and limitations. Drawing on 183 references, including 68 FM-related studies in power and energy systems, the survey introduces a structured evidence-grading framework to assess the transferability, generalization, and operational validation of representative models. The findings indicate that forecasting and steady-state network analysis are the most developed applications, while real-time control, inverter-dominated dynamics, protection, restoration, planning, and integrated cyber-physical reasoning remain underexplored. Cross-task generalization, physical feasibility, and operational validation also remain significant challenges. Finally, this survey presents an evaluation framework and a research roadmap toward multimodal, topology-aware, physics-grounded, and trustworthy grid-native intelligence.",
-      "published": "2026-12-17T14:52:52.000Z",
-      "url": "https://arxiv.org/abs/2612.28845",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.26859",
-      "title": "Studying Mathematical Reasoning through the Gadget Game",
-      "authors": [
-        "Jonas Bayer",
-        "Jacob Loader",
-        "Katherine M. Collins",
-        "Josephine Lee",
-        "Samuel Cheyette",
-        "Tracey Mills",
-        "Simon Frieder",
-        "Adrian Weller",
-        "Joshua B. Tenenbaum",
-        "W. T. Gowers"
-      ],
-      "abstract": "Mathematicians regularly come up with multi-step solutions to difficult problems, formulating intermediate statements, deciding which ones to attempt to prove, and judging when to start, stop, or come back to a question. While critical to expert mathematical reasoning, such cognitive feats are not restricted to those with substantial mathematical training. What drives these and similar cognitive processes in people (and machines) across a broad range of mathematical experience? Studying mathematical reasoning is challenging, in part because of a lack of engaging yet controlled environments in which to do so. We introduce a new game -- the Gadget Game -- for this purpose. As a proof of concept, we show that any instance of the semigroup word problem can be encoded as a level, so the game can in principle express any formal statement. In practice, however, we create levels by manually translating mathematical statements; the resulting puzzles do not require in-depth mathematical knowledge and are often enjoyable to play. This makes the game suitable for large online studies with a broad range of participants and potentially serving as an engaging environment for people to develop their own reasoning capacities. Here, we introduce the Gadget Game framework and provide an initial glimpse into some human play behaviour through a think-aloud study with two experienced mathematics students. We believe the Gadget Game is a ripe domain for interesting research in mathematical reasoning across natural and artificial intelligence.",
-      "published": "2026-12-16T16:01:26.000Z",
-      "url": "https://arxiv.org/abs/2612.26859",
-      "category": "AI for Science",
-      "primaryCategory": "cs.AI",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.14753",
-      "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
-      "authors": [
-        "Xinyi Zhang",
-        "Yuange Liu",
-        "Lincen Yang",
-        "Tianrui Hui",
-        "Yimin Liu",
-        "Qi Zang",
-        "Nan Pu",
-        "Wenjing Li",
-        "Zhun Zhong"
-      ],
-      "abstract": "Physics-Informed Neural Networks (PINNs) have achieved remarkable progress in solving partial differential equations (PDEs). However, their performance on challenging problems such as reaction-diffusion and wave-dominated equations remains limited due to the complex multiscale oscillatory structures of their solutions. Existing approaches mainly improve spectral representation by enhancing the network's ability to capture multiscale frequency components. Nevertheless, under soft-constraint training, stronger representational capacity does not necessarily translate into higher prediction accuracy and may even degrade performance. We attribute this drawback to a representation-optimization mismatch, arising from 1) limited spectral information integration and 2) severe optimization conflicts. To address these challenges, we propose a novel plug-and-play Spectrum-Aware Feasible Manifold Learning (SFML) framework, which integrates a Backbone-Decoupled Spectral Router (BSR) with Feasible Manifold Reparameterization (FMR). BSR introduces an independent gated routing pathway that learns task-adaptive multiscale spectral signals without modifying the native solver, enabling more flexible and effective spectral information integration. FMR embeds the BSR-enhanced prediction into a learnable feasible manifold that enforces prescribed conditions by construction through reparameterization. Together, these two components enhance spectral expressivity while mitigating optimization conflicts, bridge representation and optimization, and hence consistently improve prediction accuracy. Extensive experiments on eight representative PDE benchmarks demonstrate the broad applicability of SFML across diverse equation types. On the 1D Wave benchmark, SFML reduces the rMAE of KAN from $0.0437$ to $0.0026$, achieving a $94.1\\%$ error reduction.",
-      "published": "2026-12-09T10:40:46.000Z",
-      "url": "https://arxiv.org/abs/2612.14753",
       "category": "AI for Science",
       "primaryCategory": "cs.LG",
       "source": "arXiv",
