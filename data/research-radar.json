@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:07:50.464Z",
+  "updatedAt": "2026-12-22T20:00:33.017Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -1347,6 +1347,23 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.25350",
+      "title": "(No) Swampland Distance Conjecture in Asymptotic Safety",
+      "authors": [
+        "Ivano Basile",
+        "Benjamin Knorr",
+        "Alessia Platania",
+        "Marc Schiffer"
+      ],
+      "abstract": "The swampland distance conjecture posits that infinite-distance limits in the space of vacua or parameters are accompanied by towers of light species, driving the gravitational cutoff (the species scale) parametrically below the Planck scale. In this paper we show that the connection between infinite-distance limits and species limits does not hold in asymptotically safe quantum gravity. After discussing several settings in which the distinction is manifest, we focus on Einstein-Maxwell theory coupled to a massive charged fermion. We estimate the gravitational cutoff with the functional renormalization group, using the Wilson coefficient of the Goroff-Sagnotti term as a proxy. We find that the cutoff remains finite in Planck units as the gauge coupling is sent to zero. Infinite- distance limits are thus not species limits in this setup, reflecting the absence of UV/IR mixing in field-theoretic completions of gravity.",
+      "published": "2026-12-15T19:04:30.000Z",
+      "url": "https://arxiv.org/abs/2612.25350",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.32177",
       "title": "Potential Energy in $T\\bar{T}$-Deformed Holographic QCD-like Theories",
       "authors": [
@@ -1527,20 +1544,6 @@
       "abstract": "Webs of 5-branes that can terminate on 7-branes are Leung-Vafa dual to non-toric local Calabi-Yau threefolds. Through an alternative chain of dualities, we construct their corresponding mirrors. In this paper, we focus on Reid's Pagoda geometries, where, curiously, this chain of dualities executes a kind of reverse Hori-Vafa mirror map.",
       "published": "2026-12-18T18:15:42.000Z",
       "url": "https://arxiv.org/abs/2612.31261",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31213",
-      "title": "Conifold Cartography and Monodromy Staircases in the Flux Landscape",
-      "authors": [
-        "Andreas Schachner"
-      ],
-      "abstract": "We develop scalable methods for constructing flux compactifications of Type IIB string theory on orientifolds of Calabi-Yau threefold hypersurfaces in which a subset of complex structure moduli are stabilised close to conifold loci. We combine an analytic approximation for the conifold modulus with a numerical solution of the full flux $F$-term equations. Using JAXVacua, we find $251{,}678$ $F$-flat solutions with non-zero three-form flux through the vanishing cycle across $1{,}536$ coni-LCS limits with $h^{1,2}=2,3,4,5$. As a second application, we use monodromies to trace vacua across branches of the multi-valued scalar potential. In multi-parameter models we find $89$ monodromy-connected sequences comprising $1{,}451$ minima. These include finite arithmetic cycles and chains that extend across flop walls into adjacent chambers of the extended Kähler cone of the mirror Calabi-Yau threefold.",
-      "published": "2026-12-18T17:41:34.000Z",
-      "url": "https://arxiv.org/abs/2612.31213",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
       "source": "arXiv",
