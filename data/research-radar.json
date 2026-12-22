@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:31:52.471Z",
+  "updatedAt": "2026-12-22T15:07:50.464Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -86,6 +86,330 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.35521",
+      "title": "Peccei-Quinn Symmetry Restoration During Inflation",
+      "authors": [
+        "Seung J. Lee",
+        "Sarunas Verner",
+        "Bingrong Yu"
+      ],
+      "abstract": "We show that inflationary fluctuations can statistically restore the Peccei--Quinn symmetry even when the late-time axion decay constant $f_a$ is much larger than the inflationary Hubble scale $H_I$. An inflaton-dependent metric factor $K(\\varphi)$ reduces the effective decay constant to $Kf_a$ and the radial potential barrier by a factor of $K^4$. Monte Carlo simulations on the Euclidean four-sphere show that the field can reach the origin even at strong bare coupling. In lattice simulations without thermal corrections, we find that superhorizon winding persists into radiation domination. The QCD axion can lose phase coherence during low-scale inflation. For ultralight axions, delayed string reentry can produce a characteristic gravitational wave spectrum, with a larger decay constant yielding a stronger low frequency signal and a lower turnover frequency.",
+      "published": "2026-12-21T18:59:40.000Z",
+      "url": "https://arxiv.org/abs/2612.35521",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35515",
+      "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
+      "authors": [
+        "Ananya Mukherjee",
+        "Sayantan Bhattacharya"
+      ],
+      "abstract": "The imprint of local primordial non-Gaussianity on galaxy and quasar clustering grows toward large scales, where foregrounds and variations in survey depth can mimic the signal. We cross-correlate 1.95 million optically selected Gaia DR4 galaxies and quasars in six redshift shells with the Planck PR4 cosmic microwave background (CMB) lensing map over 54% of the sky at Galactic latitudes $|b|\\geq20^\\circ$. DESI and SDSS spectra calibrate the redshift distributions. Smaller-scale clustering constrains the tracer biases. Using these cross-spectra alone and assuming a universal halo response ($p=1$), we find $f_{\\rm NL}^{\\rm loc}=+1^{+29}_{-28}$ in the CMB convention (68% credible interval). For a recent-merger quasar response ($p_{\\rm qso}=1.6$), we obtain $f_{\\rm NL}^{\\rm loc}=+7^{+43}_{-41}$, and marginalizing over $1\\leq p_{\\rm qso}\\leq1.6$ gives $f_{\\rm NL}^{\\rm loc}=+5^{+37}_{-35}$. In the lowest-redshift shell, quasars cluster more strongly than predicted. Euclid imaging reveals a sharp rise in the fraction of extended hosts, but their sky distribution does not explain the excess. We trace much of it to stars in nearby dwarf galaxies and globular clusters. Masking these systems or selecting astrometrically stationary sources brings the auto-power into agreement with the model at $25\\leq\\ell<74$. Adding the two recovered bands at $25\\leq\\ell<56$ shifts the masked estimate of $f_{\\rm NL}^{\\rm loc}$ by $0.04$ and narrows its credible interval by less than 1%. An exploratory analysis with angular redshift fluctuations yields $σ(f_{\\rm NL}^{\\rm loc})\\simeq15$--17 at $p=1$.",
+      "published": "2026-12-21T18:59:17.000Z",
+      "url": "https://arxiv.org/abs/2612.35515",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35492",
+      "title": "Towards $p$-adic Supersymmetric Gauge Theories",
+      "authors": [
+        "Ilmar Gahramanov",
+        "Firdevs Karakus"
+      ],
+      "abstract": "We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\\mathbb{Q}_p^\\times$. Localization of an $\\mathcal N=4$ chiral multiplet on a circle of length $\\ln p$ at refinement $\\mathfrak y=\\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel. The ramified characters of $\\mathbb{Q}_p^\\times$ play the role of flux sectors, and the unit part of the Fayet-Iliopoulos parameter plays the role of the theta angle. For abelian theories we compute the partition function exactly. It has two Higgs phases without vortex corrections, separated by a wall on whose generic part it equals the reduced Jeffrey-Kirwan residue. Near the singular point it has an exact two-term expansion, with a logarithm at the balanced value of the masses but without monodromy. For two flavors its value at the singular point equals a Wess-Zumino partition function, which gives a supersymmetric interpretation of a non-Archimedean Barnes identity.",
+      "published": "2026-12-21T18:54:14.000Z",
+      "url": "https://arxiv.org/abs/2612.35492",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35490",
+      "title": "Noncommutative curvature and phase structure: an exactly solvable quartic matrix model",
+      "authors": [
+        "Dragan Prekrat",
+        "Juraj Tekel"
+      ],
+      "abstract": "We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model. Omitting the kinetic term gives a quartic Kontsevich model with the equidistant curvature spectrum of the truncated Heisenberg algebra. The angular integral then factorises at finite matrix size, and in the planar limit the squared eigenvalues form a Chern--Simons-type gas with a hard wall. For positive quartic coupling, including indefinite and negative-definite external matrices, the equilibrium is unique and symmetric; both phases and the planar free energy are given in closed form up to one elementary endpoint equation. The one-cut/two-cut boundary is an elementary function of the couplings, with a third-order transition all along its length. As the quartic coupling vanishes, the boundary ends at the upper edge of the curvature spectrum, at the mass scale suggested for the triple point of the full model. The continued negative-quartic saddle instead ends on a line with the planar exponents of pure two-dimensional gravity, which approaches the lower edge. The separation of the endpoints thus measures the width, rather than the mean, of the curvature spectrum. In between, a central core and a peripheral condensate produce at most four density maxima, without additional cuts. We also obtain the general solution of the constrained Stieltjes--Wigert saddle at arbitrary positive finite 't~Hooft coupling, together with its minimum-eigenvalue large-deviation rate. The exact line explains why the weak-curvature expansion fails at small quartic coupling, while a conformal resummation of the same series recovers the endpoint within $0.4\\%$ at the eighth and higher orders tested, and independent full-matrix Monte Carlo simulations support the planar solution. The results provide a curvature-only benchmark for the relation between phase structure and renormalisation.",
+      "published": "2026-12-21T18:53:36.000Z",
+      "url": "https://arxiv.org/abs/2612.35490",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35436",
+      "title": "The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the C$\\boldsymbolν$B",
+      "authors": [
+        "Pietro Ghedini",
+        "Stefano Gariazzo"
+      ],
+      "abstract": "The gravitational potential of the Milky Way modifies the local distribution of relic neutrinos, making the expected signal from the Cosmic Neutrino Background (C$ν$B) sensitive to the properties of the galactic dark matter halo. Since such dependence is primarily affected by the mass of the Milky Way, $M_\\mathrm{MW}$, we aim to use a direct detection experiment in order to constrain it. Focusing on a PTOLEMY-like experiment, we investigate the sensitivity to the halo mass under different assumptions on the detector energy resolution, target mass and neutrino mass. Although the neutrino clustering exhibits a clear dependence on the Milky Way halo mass, we find that obtaining constraints on it is difficult because an observation of multiple neutrino capture peaks is required in order to break the degeneracies with other parameters. In the most optimistic case identified in our analysis, we find that a bigger and more precise PTOLEMY-like experiment could obtain an indication of a positive neutrino measurement of the Milky Way halo mass, while a claim for a measurement would require an even better experimental setup. Such constraint would be not competitive with existing astrophysical measurements, but since it will be obtained with a totally complementary method, it will confirm our knowledge of the Milky Way halo in an independent way.",
+      "published": "2026-12-21T18:35:09.000Z",
+      "url": "https://arxiv.org/abs/2612.35436",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35434",
+      "title": "Torsional Carroll Supergravity",
+      "authors": [
+        "Francisco Barriga",
+        "Patrick Concha",
+        "Nelson Merino",
+        "Lucrezia Ravera",
+        "Evelyn Rodríguez"
+      ],
+      "abstract": "We construct the minimal $\\mathcal{N}=1$ and the extended $\\mathcal{N}=2$ supersymmetric extensions of three-dimensional Carrollian Mielke-Baekler gravity in the Chern-Simons formulation. Starting from the corresponding relativistic Mielke-Baekler superalgebras, we perform direct ultra-relativistic contractions and derive Carrollian superalgebras admitting non-degenerate invariant bilinear forms. These allow us to construct well-defined ultra-relativistic Chern-Simons supergravity actions without enlarging the starting relativistic superalgebras or resorting to algebra expansions. The resulting theories are characterized by two parameters $p$ and $q$, which control spatial rotation and Carroll boost curvatures and the on-shell temporal supertorsion, respectively. When $q=0$, the temporal supertorsion vanishes on-shell, although gravitino bilinears can still source the bosonic temporal torsion. Particular choices of these parameters reproduce AdS-Carroll supergravity and its flat limit, together with a torsional branch with vanishing spatial rotation and Carroll boost curvatures. Our results provide a unified framework for studying the interplay between torsion and supersymmetry in Carrollian geometries.",
+      "published": "2026-12-21T18:34:22.000Z",
+      "url": "https://arxiv.org/abs/2612.35434",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35431",
+      "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+      "authors": [
+        "Angan Mukherjee",
+        "Victor M. Zavala"
+      ],
+      "abstract": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging.",
+      "published": "2026-12-21T18:33:52.000Z",
+      "url": "https://arxiv.org/abs/2612.35431",
+      "category": "AI for Science",
+      "primaryCategory": "stat.ML",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35401",
+      "title": "Multipartite entanglement under relativistic mode decomposition",
+      "authors": [
+        "Byoungjoon Ahn",
+        "Jaydeep Kumar Basak",
+        "Keun-Young Kim",
+        "Yeong Han Park",
+        "Junggi Yoon"
+      ],
+      "abstract": "We investigate multipartite entanglement distributed among modes of a free Dirac field as seen by multiple relatively accelerated parties. Specifically, we explore three relativistic settings: uniformly accelerated observers in flat spacetime, static observers outside a Schwarzschild black hole, and quantum fields in an expanding universe. Using several multipartite entanglement probes, including concurrence fill, entropic fill, Markov gap, and L-entropy, we study the relativistic evolution of initially bipartite, tripartite, and quadripartite entangled states. Across the systems considered, the different quantities display qualitatively consistent behavior, while the detailed entanglement profiles depend sensitively on the underlying spacetime and the associated non-inertial parameters. The three scenarios exhibit distinct monotonicity properties together with characteristic patterns of entanglement enhancement and degradation. We further find that relativistic mode decomposition can partially distinguish quadripartite states that are degenerate with respect to the L-entropy in the inertial frame, thereby providing a finer characterization of their multipartite entanglement structure. Finally, using quantum teleportation as an operational probe, we analyze the corresponding success probabilities and show that they vary consistently with the relevant non-inertial parameters. These results illustrate how relativistic effects modify multipartite entanglement in which otherwise indistinguishable entanglement structures can be differentiated.",
+      "published": "2026-12-21T18:18:28.000Z",
+      "url": "https://arxiv.org/abs/2612.35401",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35398",
+      "title": "Emergent early dark energy in teleparallel Galileon cosmology: From radiation domination to cosmic acceleration",
+      "authors": [
+        "Khireddine nouicer"
+      ],
+      "abstract": "We investigate the cosmological evolution of a shift-symmetric cubic Galileon in power-law $f(T)$ gravity, focusing on the non-tracker branch characterized by a nonvanishing conserved scalar charge. In the cubic-dominated metric limit, the Galileon fraction reaches a primordial maximum at $a_c=2a_{\\rm eq}/3$, independently of its amplitude, even when scalar backreaction is taken into account. The canonical kinetic term delays the maximum, whereas the torsion correction advances it. Both displacements are suppressed by the hierarchy between the primordial and de Sitter expansion rates, with $m=1/3$ separating their asymptotic regimes of dominance. We establish the convergence of the expanding homogeneous branch towards a unique de Sitter attractor. Retaining all Lorentz components of the perturbed tetrad, we derive the quadratic action and obtain charge-independent sufficient conditions for ghost and gradient stability of the resolved short-wavelength modes. The particular correction proportional to $\\sqrt{T}$ leaves the homogeneous evolution unchanged while modifying the perturbations. We further show that the conserved scalar charge controls the onset of the tracker regime and can prevent transient superluminal scalar propagation. For $m=0.39$, matching the reference acoustic angle yields an illustrative cosmology with a peak Galileon fraction of $5.84\\%$ and $H_0=71.96\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$, while maintaining subluminal scalar propagation in the short-wavelength limit. These results motivate a further investigation of finite-wavelength perturbations and their observational signatures.",
+      "published": "2026-12-21T18:16:28.000Z",
+      "url": "https://arxiv.org/abs/2612.35398",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35392",
+      "title": "EFTs in de Sitter: Limits on Locality and a Path towards Positivity",
+      "authors": [
+        "Mariana Carrillo Gonzalez",
+        "Claudia de Rham",
+        "Sadra Jazayeri",
+        "Andrew J. Tolley"
+      ],
+      "abstract": "The physical requirements of unitarity and causality place powerful constraints on the space of consistent quantum effective field theories (EFTs). The direct extension of one such class of constraints, positivity bounds, from Minkowski to de Sitter space is challenged by the different notions of decoupling and locality that arise due to the time dependence of the de Sitter background carried by $H$. For instance, integrating out heavy physics at mass scale $Λ$ generates effects in the effective action that are non-perturbative in $H/Λ$, with no analogue in Minkowski space. These effects are particularly transparent in the computation of loops via the heat-kernel representation, where the semiclassical expansion receives contributions from multiple worldline saddles and naturally acquires a trans-series structure. The issue for positivity arguments is that even in the presence of a large microscopic mass gap $Λ$, the analytic structure of de Sitter correlation functions contains non-perturbative branch-cut contributions at scales of order $H$, leading to a restricted notion of locality. Despite this, the usual rules of EFT can be understood to apply order by order, but with a limitation. For $Λ\\gg H$, the non-perturbative effects are exponentially suppressed, and local EFT observables provide controlled approximations provided the derivative expansion is truncated at order $N_*\\lesssim πΛ/( 2 H \\ln (2 Λ/(d H)))$, in $(d+1)$ dimensions. Beyond this order, the derivative expansion of the EFT is no longer an expansion in $1/Λ$ but becomes an expansion in $1/H$, which is of limited use. (abridged)",
+      "published": "2026-12-21T18:15:32.000Z",
+      "url": "https://arxiv.org/abs/2612.35392",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35388",
+      "title": "Disentangling Active and Sterile Neutrinos in Cosmology",
+      "authors": [
+        "Hanyu Cheng",
+        "Pietro Ghedini",
+        "Olga Mena",
+        "Eleonora di Valentino",
+        "Luca Visinelli"
+      ],
+      "abstract": "Recent cosmic microwave background (CMB) measurements favor values of the effective number of relativistic species, $N_{\\rm eff}$, somewhat below the Standard Model prediction of $3.044$. Cosmological analyses of sterile neutrinos usually assume that active neutrinos retain their standard relic abundance, thereby imposing $N_{\\rm eff}\\geq3.044$. However, since $N_{\\rm eff}$ measures an energy density, a reduced active neutrino abundance could accommodate additional relativistic species even for $N_{\\rm eff}<3.044$. To our knowledge, this is the first systematic cosmological analysis allowing the abundances of active neutrinos and a massive sterile neutrino to vary independently, $N_{\\rm eff}=N_{\\rm eff}^{\\rm active}+ΔN_{\\rm eff}$, for both thermal and Dodelson--Widrow-like distributions. We explore different assumptions about the active neutrino masses and their ordering. Using CMB, DESI DR2 and Pantheon+ measurements, with and without the SH0ES calibration, we find that constraints on the sterile abundance depend strongly on the assumptions made about the active sector. Nevertheless, the effective sterile neutrino mass remains tightly constrained, with 95% CL upper bounds ranging from $0.039$ to $0.076\\,\\mathrm{eV}$ when combining CMB and DESI data. Our results demonstrate that a sizable sterile neutrino population can be accommodated even for $N_{\\rm eff}<3.044$.",
+      "published": "2026-12-21T18:14:17.000Z",
+      "url": "https://arxiv.org/abs/2612.35388",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35380",
+      "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
+      "authors": [
+        "Tomáš Bezděk",
+        "Tobias Köppl",
+        "Barbara Wohlmuth"
+      ],
+      "abstract": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PDEs). However, extracting quantities of interest without reconstructing the complete solution remains a central challenge, as readout costs may diminish the potential quantum advantage. In this work, we formulate the local readout problem as the estimation of aggregated probability mass over a prescribed region of an amplitude-encoded quantum solution. We provide a theoretical and quantitative cost comparison of classical sampling, oracle-based probability aggregation, quantum amplitude estimation, and iterative quantum amplitude estimation with respect to prescribed accuracy $\\varepsilon$ and confidence $1-δ$. The theoretical analysis establishes an improvement in the accuracy dependence from $\\mathcal{O}(\\varepsilon^{-2}\\ln(2/δ))$ for sampling-based methods to $\\mathcal{O}(\\varepsilon^{-1}\\ln(2/δ))$ for amplitude-estimation methods. To further investigate these costs, we implement a quantum transport solver in Qrisp and verify its behavior through state-vector simulations. Numerical experiments confirm the predicted scaling of the readout costs, while circuit-resource estimates account for the complete solver--readout workflow. The resulting execution-time estimates are compared with representative coherence times of superconducting quantum hardware. Our results highlight that improved asymptotic query complexity comes at the cost of increasingly deep coherent circuits and therefore does not necessarily imply a practical execution advantage.",
+      "published": "2026-12-21T18:10:49.000Z",
+      "url": "https://arxiv.org/abs/2612.35380",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35339",
+      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+      "authors": [
+        "Wen-jun Shi",
+        "Carlo Cafaro"
+      ],
+      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derived from time-energy uncertainty relations, their investigation has so far focused mainly on single-particle systems. In this paper, we take a step toward extending the study of quantum acceleration limits to twoqubit systems. In particular, we investigate the relationship between quantum acceleration and its corresponding upper bound. Starting from rigorous analytical expressions for both quantities, we examine the underlying Hamiltonian structure and derive exact conditions that provide further insight into the nature of the acceleration bounds. Using Mathematica, we perform extensive numerical investigations of two representative interaction models and identify several distinctive features of quantum acceleration limits. These include scenarios in which quantum acceleration progressively approaches and eventually overlaps with its upper bound as time evolves, as well as regimes in which the degree of proximity between the acceleration and its bound becomes increasingly stable as the interaction parameters vary. Furthermore, by examining the geometrical relationship between quantum entanglement and the quantum acceleration bound, we find that entanglement does not generally have a unique or universal effect on the extent to which quantum acceleration approaches its upper bound. This observation provides additional insight into the interplay between quantum correlations and the dynamical constraints governing quantum evolution.",
+      "published": "2026-12-21T17:51:41.000Z",
+      "url": "https://arxiv.org/abs/2612.35339",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35322",
+      "title": "Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators",
+      "authors": [
+        "Yen-Ju Chen",
+        "Sheng-Hsuan Huang",
+        "Thomas Dirmeier",
+        "Kaisa Laiho",
+        "Dmitry V. Strekalov",
+        "Andrea Aiello",
+        "Gerd Leuchs",
+        "Christoph Marquardt"
+      ],
+      "abstract": "Quantum teleportation is a key building block for implementing hybrid quantum networks operating across multiple wavelength regimes. To efficiently interface atomic quantum memories with flying qubits transmitted through optical fiber channels, narrowband entangled photons with controllable bandwidths and tunable central wavelengths bridging atomic transitions and telecommunication wavelengths are highly desirable. Here, we demonstrate quantum teleportation between atomic and telecommunication wavelengths using independent narrowband photon sources based on whispering gallery mode resonators (WGMRs). The generated signal photons are tuned near the cesium D2 transition, while the idler photons lie in the telecom O-band. By leveraging the bandwidth tunability of WGMRs via evanescent coupling, we achieve spectral matching between independent narrowband sources and high-visibility Hong-Ou-Mandel interference. We experimentally realize quantum teleportation of photonic polarization states mediated by telecom photons, achieving teleportation fidelities exceeding the classical limit. Our results demonstrate the versatility of WGMR-based photon sources as a promising platform for hybrid quantum networks.",
+      "published": "2026-12-21T17:43:02.000Z",
+      "url": "https://arxiv.org/abs/2612.35322",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35308",
+      "title": "Symmetry-protected entanglement in quantum registers: global versus independent local Markovian noise",
+      "authors": [
+        "Nunzia Cerrato",
+        "Vasco Cavina",
+        "Ashkan Abedi",
+        "Vittorio Giovannetti",
+        "Dario De Santis"
+      ],
+      "abstract": "We study how the spatial correlation structure of Markovian noise affects the entanglement stored in a quantum register composed of $N$ Bell pairs, comparing independent local noise with collective, global noise of equal total strength. It is known that, under global noise, the entanglement survives in symmetry-protected stationary states. We derive an exact, closed-form expression for the asymptotic negativity as a function of $N$, in terms of the multiplicities of the irreducible representations of $SU(2)$. This symmetry-protected manifold is, however, fragile: any nonzero admixture of independent single-qubit noise restores a finite positive partial transpose (PPT) time, and makes the manifold metastable when the admixture is small. When a small fraction $λ$ of the noise is local, this time is inversely proportional to $λ$. Moreover, for disordered dephasing rates its dependence on $λ$ is non-monotonic for large $λ$, as the purely local limit is dominated by the longest-lived qubit.",
+      "published": "2026-12-21T17:35:53.000Z",
+      "url": "https://arxiv.org/abs/2612.35308",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35281",
+      "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
+      "authors": [
+        "Saba Shalamberidze",
+        "Azadeh Maleknejad",
+        "Dmitri E. Kharzeev"
+      ],
+      "abstract": "Isotropic circular polarization of the gravitational-wave background offers a clean and valuable probe of fundamental physics imprinted by parity violation in the early Universe, as astrophysical populations produce no net Stokes $V$ on average. We consider networks of terrestrial cold-atom interferometers, spanning operating, planned, and proposed facilities, to identify the detector geometries and network configurations sensitive to isotropic Stokes $V$. We compute the sensitivity of terrestrial detector pairs to the isotropic intensity (Stokes $I$) and circular polarization (Stokes $V$) of the background, comparing configurations drawn from AION-100, MAGIS-100, AICE, AION-km, MAGIS-km, ZAIGA, and ELGAR. The Stokes $V$ overlap is proportional to the scalar triple product $(\\hat{u}_a\\times\\hat{u}_b)\\cdotΔ\\hat{\\mathbf{x}}$. Vertical-vertical pairs are blind to isotropic $V$ because their radial baselines and separation vector lie in a common plane. A suitably oriented baseline with a horizontal component breaks this coplanarity and gives the pair the handedness needed to probe isotropic $V$. We account for atom shot noise and seismic gravity-gradient noise (GGN) from Rayleigh waves in our sensitivity forecasts. For the nominal 100 m-scale configurations, AICE-ZAIGA gives the best shot-noise sensitivities to both intensity ($h^2Ω_I\\simeq6\\times10^{-9}$) and circular polarization ($h^2|Ω_V|\\simeq4\\times10^{-7}$). It is the only 100 m-scale pair whose polarization sensitivity falls below the one-e-fold BBN benchmark for a fully chiral background with $ΔN_{\\rm eff}=0.1$. At km scales, AION-km-MAGIS-km reaches the lowest intensity threshold, $h^2Ω_I\\simeq1.6\\times10^{-11}$. ZAIGA paired with either MAGIS-km or AION-km gives the best polarization sensitivity, $h^2|Ω_V|\\simeq7\\times10^{-9}$, nearly two orders of magnitude below the same benchmark.",
+      "published": "2026-12-21T17:24:31.000Z",
+      "url": "https://arxiv.org/abs/2612.35281",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35245",
+      "title": "Probing coannihilating scalar dark matter with semi-visible Higgs decays",
+      "authors": [
+        "Arnab Roy",
+        "German Valencia"
+      ],
+      "abstract": "We study semi-visible Higgs decays, $H\\to\\ell^+\\ell^-+\\rm E{\\!\\!\\!/}_T$, as a probe of a dark sector with two complex scalars in which the heavier state decays into the lighter, stable one and a pair of leptons. Working in an effective field theory with operators up to dimension six and a $\\mathbb{Z}_2$ symmetry, the decay rate is controlled by the off-diagonal Higgs portal coupling $C_{H12}$, while the operator mediating the transition between the two scalars, either a contact interaction with leptons or an effective photon coupling, determines the kinematics. Using $pp\\to ZH$ with $Z\\to jj$ and a boosted-decision-tree analysis, we find that the HL-LHC with $3~{\\rm ab}^{-1}$ can probe $C_{H12}\\simeq(1$-$2)\\times10^{-3}$ at the $3σ$ level, beyond current limits on exotic Higgs decays. Interpreting the lighter scalar as thermal dark matter, coannihilation through the Higgs portal alone is accessible only in a narrow region near the Higgs resonance, where direct and indirect detection signals are suppressed. When the relic abundance is instead set by a muon contact interaction, the HL-LHC can test a much wider region, $m_{φ_1}\\simeq34$-55 GeV for $m_{φ_2}=45$-60 GeV, consistent with perturbative unitarity.",
+      "published": "2026-12-21T17:14:32.000Z",
+      "url": "https://arxiv.org/abs/2612.35245",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35233",
+      "title": "Acoustic Charged Black Holes in an ABG Spacetime: Energy Conditions, Thermodynamics, and Topological Properties",
+      "authors": [
+        "Leonardo Balart",
+        "Simon Fonseca",
+        "Carlos E. Romero-Figueroa",
+        "Francisco Tello-Ortiz",
+        "J. R. Villanueva"
+      ],
+      "abstract": "We construct acoustic charged black holes by embedding a relativistic superfluid flow in the regular Ayón-Beato--García spacetime and study their horizon structure, the energy conditions of the effective source of the acoustic geometry, and their thermodynamics. The acoustic metric inherits the regular de Sitter core of the background, although the flow itself is not hydrodynamically regular at the center. Using an exact root-counting method based on Sturm sequences, we map the regions of the charge--tuning-parameter plane where the effective source satisfies the weak and dominant energy conditions on the whole domain where the flow is defined. In a broad region the acoustic flow restores the dominant energy condition that the background violates asymptotically, whereas the conditions fail for every tuning parameter on Schwarzschild and horizonless Reissner--Nordström backgrounds. For the outer acoustic horizon we obtain the acoustic Hawking temperature, the mass representation of the fundamental relation, a Komar--Smarr relation, and the geometrothermodynamic curvature, whose singularities follow the divergences of the response functions with tuning-independent critical exponents and amplitudes that grow with the tuning parameter. Treating the acoustic horizons as topological defects of a generalized free energy built with the acoustic Hawking temperature, we show that charged configurations share the topological class of the Reissner--Nordström black hole, the neutral limit falls into the Schwarzschild class, and the tuning parameter selects the flow that maximizes the temperature of stable acoustic horizons.",
+      "published": "2026-12-21T17:06:14.000Z",
+      "url": "https://arxiv.org/abs/2612.35233",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35207",
+      "title": "A Quantum Gravity in the Schrödinger Picture",
+      "authors": [
+        "Benjamin Koch",
+        "Ali Riahinia"
+      ],
+      "abstract": "Celebrating a century of Erwin Schrödinger's breakthrough (1926--2026), we formulate the quantisation of static, spherically symmetric gravity in the Schrödinger picture and derive the evolution of the metric wave function in areal radius. This allows us to address questions like\"How much of a quantum black hole is determined by its mass?\" or in other words \"How furry could a supposedly bald black hole possibly be?\". We further find that the propagator translates and dilates the spacetime wave function. For Hermite--Gaussian states centred around the classical solution, the mean metric function follows the Schwarzschild--(anti-)de Sitter profile, while the width scales as the inverse radius. Distinct states can therefore share the same classical mass and the same mean metric function $\\langle \\hat g \\rangle$ and yet differ in the higher moments that enter the quantum-corrected geodesic equation.",
+      "published": "2026-12-21T16:56:38.000Z",
+      "url": "https://arxiv.org/abs/2612.35207",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35122",
+      "title": "Anisotropic ghosts in cosmological and quasitopological gravities",
+      "authors": [
+        "Carlos Pastor-Marcos"
+      ],
+      "abstract": "Higher-curvature gravities generally propagate more degrees of freedom than general relativity. Cosmological and quasitopological gravities, however, are designed to keep second-order equations on Friedmann-Lemaître-Robertson-Walker (FLRW) and static spherically symmetric backgrounds, respectively, and thus open purely geometric routes to inflation and regular black holes. In this work, we ask whether this property survives in a slightly anisotropic Universe. We describe the curvature of Bianchi I spacetimes by six eigenvalues, pictured as the edges of a graph with four vertices, so that every polynomial invariant of the Riemann tensor becomes a polynomial in them, symmetric under any relabeling of the vertices. We first show that, on generic Bianchi I backgrounds, the polynomial densities with second-order equations reduce to the Lovelock ones, so that every polynomial cosmological gravity that does not do so has fourth-order equations there. A single number on FLRW backgrounds then splits them into two branches. In the first, the extra modes appear on FLRW wherever this number is non-zero. In the second, they are invisible on FLRW, and a trace lemma based on permutation symmetry alone shows that near it their kinetic matrix is traceless, with no definite sign unless it vanishes at first order. For its cubic family, we obtain in closed form the rates of the homogeneous modes around de Sitter, which also depend on a coupling absent from the Friedmann equation. For any direction of the shear, one of them grows at a rate proportional to the inverse square root of the anisotropy, and we recover the known instability of cubic geometric inflation. Finally, we find that two non-polynomial quasitopological densities have fourth-order equations on generic Bianchi I and are not smooth at FLRW, these results showing that second-order Friedmann equations hide extra modes rather than remove them.",
+      "published": "2026-12-21T16:22:36.000Z",
+      "url": "https://arxiv.org/abs/2612.35122",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.29379",
       "title": "Extremality Horizons and the Boundaries of Complex Moduli Space",
       "authors": [
@@ -99,6 +423,99 @@
       "url": "https://arxiv.org/abs/2612.29379",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35037",
+      "title": "Accelerating Kerr-Newman-NUT Black Holes in the Bertotti-Robinson Universe",
+      "authors": [
+        "Kenneth Hong"
+      ],
+      "abstract": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolský, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background. In the absence of the background field, the metric reduces to the aligned Plebański--Demiański solution in the $A^+$ form. We examine the horizon and rod structures and show that the axial conformal ends are locally described by the Bertotti--Robinson geometry. In the NUT-free sector, electromagnetic equilibrium requires $Am=Be$, with balanced rotating black holes lying in the subcritical acceleration regime. Neutral extremal horizons exhibit electromagnetic flux expulsion, while balanced charged extremal black holes have the near-horizon geometry and electromagnetic field of extremal Kerr--Newman black holes with effective parameters.",
+      "published": "2026-12-21T15:36:21.000Z",
+      "url": "https://arxiv.org/abs/2612.35037",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35032",
+      "title": "Symplectic leaves of Coulomb branches",
+      "authors": [
+        "Ben Webster"
+      ],
+      "abstract": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves. Using a local description of these varieties, we reduce the classification of the symplectic leaves of rational Coulomb branches to that of the zero-dimensional leaves of certain smaller Coulomb branches, and identify their transverse slices with slices in these smaller Coulomb branches. We apply this to quiver gauge theories, including those of affine type A, and give preliminary results relating these slices to leaves of Higgs branches.",
+      "published": "2026-12-21T15:35:13.000Z",
+      "url": "https://arxiv.org/abs/2612.35032",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.35013",
+      "title": "Full-colour parton showers on a quantum computer",
+      "authors": [
+        "Jack Y. Araz",
+        "Richard D. P. East",
+        "Jeffrey R. Forshaw",
+        "Maxence Grandadam",
+        "Ross Jenkinson",
+        "Maciej Koch-Janusz"
+      ],
+      "abstract": "In high-energy particle collisions, quarks and gluons (partons) radiate soft gluons coherently, with quantum interference governed by their joint colour state. The colour space grows exponentially with the number of gluons, and standard parton showers cannot fully capture the interference beyond the leading-colour approximation. Here we present a hybrid parton shower in which a classical processor samples momenta and a quantum processor evolves the full colour state. A single unitary interaction generates both gluon emission and the evolution of the colour state in the absence of emission. Measuring one qubit after each emission attempt yields a shower history of unit weight. The colour symmetry of the strong interaction reduces each attempt to one rotation per radiating colour line. Both the number of qubits and the gate count per attempt grow linearly with the number of partons. On the IBM Phoenix quantum computer, we reproduce the string effect and observe colour correlations developing between initially uncorrelated partons when no gluon is emitted, an effect that vanishes at leading colour. These are the first full-colour parton shower simulations on quantum hardware.",
+      "published": "2026-12-21T15:26:13.000Z",
+      "url": "https://arxiv.org/abs/2612.35013",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.34995",
+      "title": "A short proof of the uniform Sobolev inequality on Kahler spaces",
+      "authors": [
+        "Bin Guo",
+        "Jian Song",
+        "Jacob Sturm"
+      ],
+      "abstract": "The uniform Sobolev inequality of Guo, Phong, Song and Sturm is a basic tool for geometric analysis on singular Kahler spaces. We give a short proof of this inequality, based on an $L^\\infty$-estimate for the Poisson equation. We also show that the Sobolev constants at the critical exponent can be arbitrarily large, in a fixed Kahler class on a complex torus with uniformly bounded volume densities.",
+      "published": "2026-12-21T15:18:20.000Z",
+      "url": "https://arxiv.org/abs/2612.34995",
+      "category": "Mathematics",
+      "primaryCategory": "math.DG",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.34909",
+      "title": "Non-Hermitian gravitons in inflation",
+      "authors": [
+        "Sugumi Kanno",
+        "Jiro Soda",
+        "Akira Taniguchi"
+      ],
+      "abstract": "Motivated by quantum gravity, we investigate the effects of non-Hermitian graviton evolution during inflation on primordial gravitational waves. We introduce a time-dependent imaginary contribution to the graviton frequency, common to all modes, during a finite period of inflation. Using a time-dependent Dyson map, we obtain an equivalent Hermitian description of the system and calculate the tensor power spectrum. We analytically show that the enhancement mechanism considered here requires the imaginary part of the graviton frequency to change sign during inflation. Interestingly, we find numerically that a prominent and narrow peak can appear in the tensor power spectrum on small scales while the spectrum on large scales remains close to the standard prediction. Depending on the duration of the non-Hermitian phase, the peak may lie within the frequency bands of future space-based gravitational wave detectors.",
+      "published": "2026-12-21T14:38:43.000Z",
+      "url": "https://arxiv.org/abs/2612.34909",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.34817",
+      "title": "Hydrodynamic quantum information spreading in quadratic open systems: A review",
+      "authors": [
+        "Vincenzo Alba"
+      ],
+      "abstract": "We review recent progress on the spreading of quantum information in quadratic fermionic and bosonic systems subject to Markovian dissipation, focusing on the weakly-dissipative hydrodynamic limit. After introducing the logarithmic negativity as a measure of entanglement in mixed Gaussian states and the Lindblad dynamics of quadratic systems, we show that the dynamics of entanglement entropies, mutual information and negativity is described by a quasiparticle picture in which dissipation modifies the correlations of the quasiparticles but not their kinematics. In free models, the full correlation matrix of the entangled multiplets, including the off-diagonal correlations that determine the negativity, is transported ballistically. Dissipation turns the entangled pairs into mixed states: the negativity shows a damped ``rise and fall'', and its relation with the Rényi-1/2 mutual information breaks down. The same framework describes localized losses, which generate entanglement across the impurity. We conclude with an overview of integrable Lindbladians beyond the quadratic case and of possible routes towards interacting systems.",
+      "published": "2026-12-21T13:54:20.000Z",
+      "url": "https://arxiv.org/abs/2612.34817",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -672,25 +1089,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.33840",
-      "title": "A TWA solver of open quantum many-body dynamics beyond Lindblad paradigm",
-      "authors": [
-        "Juan E. Ardila-García",
-        "Hossein Hosseinabadi",
-        "Michael F. O'Keeffe",
-        "Herbert Vinck-Posada",
-        "Martino Stefanini",
-        "Jamir Marino"
-      ],
-      "abstract": "The Lindblad master equation has been a cornerstone of open quantum dynamics for decades. Yet, recent advances have revealed a growing number of platforms where its underlying assumptions break down. In this work, we extend the truncated Wigner approximation to systems coupled to non-Markovian environments, based on a generalized Langevin equation with memory integrals and correlated noise. The computational cost grows only polynomially with the number of system degrees of freedom, while the independent evolution of trajectories enables efficient parallelization on GPUs, providing a scalable approach to non-Markovian open quantum many-body dynamics. We apply the method to a number of case studies, ranging from open systems close to criticality and/or driven by time-dependent fields, to the combined effect of Markovian and non-Markovian dissipation in strongly coupled light-matter systems. We benchmark its predictions against exact solutions when available, finding agreement over a wide range of parameters where the conventional Lindblad description breaks down. Our method thus offers a versatile, scalable route to open quantum many-body dynamics beyond the Lindblad framework, with potential applications to trapped ions, multimode cavity QED, waveguide QED, and reservoir engineering beyond the Markovian limit.",
-      "published": "2026-12-21T02:01:16.000Z",
-      "url": "https://arxiv.org/abs/2612.33840",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.33804",
       "title": "Post-Inflationary Solitons: Profiles and Properties",
       "authors": [
@@ -702,24 +1100,6 @@
       "url": "https://arxiv.org/abs/2612.33804",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33801",
-      "title": "Real-Space Fragmentation and Entanglement Transition in Strongly Nonlocal Systems",
-      "authors": [
-        "Mingsheng Tian",
-        "Kaiye Shi",
-        "Feng-Xiao Sun",
-        "Qiongyi He",
-        "Wei Zhang"
-      ],
-      "abstract": "The growing control of nonlocal couplings in synthetic platforms makes their emergent physics increasingly important. Here, we identify a class of fragmented eigenstates that are not extended over the whole system but confined to disconnected spatial regions, a phenomenon we call real-space fragmentation. These states arise in nonlocal systems with tunable long-range hopping over a characteristic radius. The single-particle spectrum features a three-band structure, with two side bands and a central band hosting distinct types of fragmented eigenstates. As the ratio between the system size and the hopping radius is varied, the fragmentation pattern of eigenstates remains stable between successive integer values of this ratio, but changes abruptly when the ratio crosses an integer, accompanied by a strong localization transition in disconnected regions. Many-body ground states constructed from these fragmented eigenstates exhibit an anomalous entanglement crossover from volume-law to logarithmic scaling, due to their spatially separated correlation patterns. These results reveal a nonlocal regime in which boundaries and long-range hopping jointly control spectral structure, real-space localization, and entanglement scaling.",
-      "published": "2026-12-21T01:09:08.000Z",
-      "url": "https://arxiv.org/abs/2612.33801",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -781,56 +1161,6 @@
       "url": "https://arxiv.org/abs/2612.33567",
       "category": "Mathematics",
       "primaryCategory": "math.DG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33562",
-      "title": "Electromagnetic field in plasma Cosmology with a cosmological constant",
-      "authors": [
-        "D. Panigrahi",
-        "S> Chatterjee"
-      ],
-      "abstract": "We investigate electromagnetic-wave propagation in a plasma within an exponentially expanding, spatially flat Friedmann--Robertson--Walker (FRW) universe with a positive cosmological constant $Λ$. Employing the well-known $(3+1)$ formalism, the linearised electromagnetic-wave equation is solved exactly using Hankel functions. The electric-field amplitude in the adopted formulation decays as $a^{-3}(t)$, while the instantaneous frequency redshifts as $a^{-1}(t)$. The propagation characteristics reveal a finite limiting comoving distance and a constant proper cosmological event horizon. The dispersion relation, dielectric function, and phase and group velocities are subsequently investigated in the presence of plasma. Both velocities remain constant in the ultrarelativistic regime, whereas in the nonrelativistic regime, the phase velocity decreases and the group velocity increases towards the speed of light within the local dispersion approximation. Interestingly, their product remains equal to $c^2$. These results demonstrate the influence of accelerated cosmic expansion on the dielectric response and propagation characteristics of electromagnetic waves in a plasma environment.",
-      "published": "2026-12-20T18:49:15.000Z",
-      "url": "https://arxiv.org/abs/2612.33562",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33554",
-      "title": "Optical Signatures of Black-Bounce Spacetimes in Modified Gravity",
-      "authors": [
-        "C. F. S. Pereira",
-        "Marcos V. de S. Silva",
-        "A. A. Araújo Filho",
-        "A. R. Soares",
-        "R. L. L. Vitória",
-        "W. Spalenza",
-        "H. Belich"
-      ],
-      "abstract": "The optical signatures of regular compact objects offer a promising avenue for investigating potential deviations from general relativity and exploring the causal nature of spacetime. In this work, we investigate the optical properties of a black-bounce geometry in the framework of modified gravity (MOG),which admits regular black hole and traversable wormhole configurations. We analyze the stability of circular photon orbits through the Gaussian curvature of the optical geometry and gravitational light deflection in the weak- and strong-field regimes using the Gauss--Bonnet and Bozza--Tsukamoto formalisms. We also investigate Einstein rings, observables associated with relativistic images, and the Shapiro time delay. For a fixed mass parameter,our results reveal that the modified gravity parameter enhances weak-field light deflection and the Shapiro time delay while modifying the characteristics of relativistic images. At fixed asymptotic mass $M(1+α)$, instead, the leading-order weak-field observables become independent of $α$, and the critical curve shrinks as $α$ increases. Furthermore, we investigate the optical appearance of these geometries surrounded by geometrically and optically thin accretion disks. For the configurations considered, the modified gravity parameter determines the critical impact parameter, whereas the bounce parameter affects the widths of the lensing and photon rings and the inner region of the images. Both black holes and traversable wormholes can exhibit similar ring structures and central brightness depressions, with more pronounced differences emerging when the emission is concentrated near the event horizon or wormhole throat. Together, these results highlight the complementary role of gravitational lensing and optical appearance in probing the nature of regular compact objects and investigating potential deviations from general relativity.",
-      "published": "2026-12-20T18:36:04.000Z",
-      "url": "https://arxiv.org/abs/2612.33554",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33542",
-      "title": "Optimizing Entanglement Distillation and Swap Decisions in Homogeneous Quantum Repeater Chains",
-      "authors": [
-        "Atreya Vedantam",
-        "Krishna Jagannathan"
-      ],
-      "abstract": "Entanglement distribution is a fundamental function of quantum communication networks. We study the scheduling of entanglement swaps and distillations in a homogeneous quantum repeater chain in the high fidelity regime. We adopt a linearized distillation model that captures the key features of the underlying physical process. For a chain with a single repeater, we characterize the gain of a Distill-at-Expiry policy and establish its asymptotic optimality. For longer chains, we uncover a combinatorial structure underlying the Swap-ASAP rate: for a chain of length $n$, its leading-order coefficient is $C_n/(n-1)!,$ where $C_n$ is a Catalan number, reflecting the fact that each successful delivery corresponds to a binary tree of arrivals. This yields the counterintuitive finding that highly imbalanced swaps, which join a single elementary link to the remainder of the chain, account for a fraction that tends to $5/8$ of the delivery rate. We further show that the age of a delivered link has the same distribution regardless of where its final swap occurs. At highly imbalanced swaps, for the links involved, it is optimal to delay distillation on the long side while distilling immediately on the short side. Combining these insights, we design Span-Aware-Distillation, a local policy that improves on Swap-ASAP. Together, these results reveal structural principles for scheduling entanglement swaps and distillations in quantum repeater networks.",
-      "published": "2026-12-20T18:15:46.000Z",
-      "url": "https://arxiv.org/abs/2612.33542",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -926,39 +1256,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.33309",
-      "title": "Cosmological implications and Dynamical system analysis for phantom dark energy and Hessence dark energy on Amended FRW",
-      "authors": [
-        "Moumita Dinda",
-        "Ratul Mandal",
-        "Ujjal Debnath"
-      ],
-      "abstract": "This work explores the cosmological evolution of two dark energy models, namely phantom dark energy and Hessence dark energy, in the context of an Amended Friedmann-Robertson-Walker (AFRW) universe. The impact of these scalar field models on the expansion history and the late-time development of the universe are investigated using the modified cosmological framework. The relevant Hubble parameter is obtained to characterize the cosmic expansion, and the field equations are developed for both hessence and phantom dark energy. The cosmological parameters are statistically constrained using Cosmic Chronometers (CC) and Baryon Acoustic Oscillation (BAO) datasets in order to evaluate the observational validity of the suggested theories. Following the presentation of the matching cosmological setup's field equation, we introduce suitable dimensionless variables and the cosmological field equations are converted into an autonomous dynamical systems. By identifying the critical points and using eigenvalue analysis to assess their stability, stable, unstable, and saddle solutions corresponding to various cosmic epochs can be found. The ensuing phase-space analysis shows how the cosmos behaves asymptotically and what circumstances lead to accelerated expansion. The study shows that the AFRW framework offers a consistent framework for studying scalar-field dark energy models, and that the combined dynamical systems analysis and observational constraints provide important insights into the long-term cosmological evolution and viability of phantom and hessence dark energy.",
-      "published": "2026-12-20T14:31:19.000Z",
-      "url": "https://arxiv.org/abs/2612.33309",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33272",
-      "title": "Relativistic mean motion resonance breaking as a source of eccentric mergers near supermassive black holes",
-      "authors": [
-        "Jordan W. N. Moncrieff",
-        "Evgeni Grishin",
-        "Fiona H. Panther",
-        "Alessandro A. Trani"
-      ],
-      "abstract": "The disks of active galactic nuclei are a promising source of stellar mass black hole mergers. Mergers that occur close to the supermassive black hole (SMBH) could carry detectable imprints on the gravitational waveform, such as Doppler shifts and strong lensing. Here, we explore an understudied channel for producing such mergers within $\\sim 10-40$ gravitational radii of the SMBH. Pairs of stellar mass black holes that migrate inward locked in mean motion resonances are destabilised when general relativistic apsidal precession pushes neighbouring resonances into overlap, and the resonance breaks at a radius that is predicted by a modification of the Chirikov criterion. Repeated close encounters follow resonance breaking, and in most systems the pair eventually merges. Mergers are either direct plunges, or highly eccentric captures in the LIGO band. Precursor GW bursts from close scatters could be detected by next generation detectors such as the Einstein Telescope and DECIGO. For SMBHs of $\\lesssim 2 \\times10^{6} M_\\odot$, LISA could observe the extreme mass ratio inspiral of the resonant pair before the resonance breaks, providing an independent probe of this channel.",
-      "published": "2026-12-20T13:59:24.000Z",
-      "url": "https://arxiv.org/abs/2612.33272",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.33254",
       "title": "Rational vertex operator algebras with $C_1$-cofinite modules",
       "authors": [
@@ -1004,39 +1301,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.32967",
-      "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
-      "authors": [
-        "Roger de Belsunce",
-        "James M. Sullivan",
-        "Mikhail M. Ivanov",
-        "Vera Gluscevic",
-        "Anton Chudaykin",
-        "Oliver H. E. Philcox"
-      ],
-      "abstract": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k). Many of them lead to scale-dependent modifications of P(k), including free-streaming and interacting dark matter, ultralight axions, non-standard neutrinos, and primordial black holes. We propose an efficient method to constrain such models with a reconstruction of P(k) from its band-powers. Combining Planck and the Atacama Cosmology Telescope (ACT) DR6 observations of the cosmic microwave background (CMB) primary anisotropies and lensing, Dark Energy Spectroscopic Instrument (DESI) DR1 galaxy and quasar clustering, and high-resolution Lyman-$α$ (Ly-$α$) forest data from MIKE/HIRES, we reconstruct P(k) as a set of bandpowers over nearly five decades in wavenumber. We assume a $Λ$CDM expansion history and account for the cosmology dependence of the matter power spectrum via a Gaussian approximation to the full large-scale structure likelihoods. We model each tracer except the CMB primaries at one-loop order in effective field theory which allows an efficient analytic reconstruction of the underlying linear matter power spectrum. The resulting bandpowers can be used to constrain dark matter models. As an illustration, we apply it to two dark matter candidates and constrain (i) the thermal-relic warm dark matter mass to $m_{\\rm WDM} > 4.27\\,\\mathrm{keV}$ (95\\% C.L.); and (ii) density fractions $f_{\\rm ax}$ of an ultralight axion subcomponent in the range $10^{-32}\\leq m_a\\, [\\mathrm{eV}] \\leq 10^{-22}$. In particular, the Ly-$α$ forest yields the tightest constraints to date for axion masses ($m_a \\geq 10^{-25}\\,\\mathrm{eV}$), $f_{\\rm ax}\\lesssim 10\\%$~(95\\% C.L.).",
-      "published": "2026-12-20T07:32:14.000Z",
-      "url": "https://arxiv.org/abs/2612.32967",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.32917",
-      "title": "Asymmetric entanglement generation in de Sitter spacetime: The role of clock rates",
-      "authors": [
-        "Yao Jin"
-      ],
-      "abstract": "In the framework of open quantum systems, we analyze the dynamical evolution of two two-level probe atoms with different transition frequencies and different clock rates coupled to a conformal massless scalar field in the de Sitter-invariant vacuum. The different clock rates arise from the different radial positions with respect to an inertial observer, which also give the two atoms different effective temperatures $T_1$ and $T_2$. Our results show that, to maximize the correlation-dependent state-evolution coefficients and thereby to generate entanglement through the vacuum-fluctuated field with the largest concurrence, the transition frequencies $ω_1$, $ω_2$ of the two atoms and their position-dependent clock-rate factors $γ_1=dτ_1/dt$, $γ_2=dτ_2/dt$ should satisfy $ω_1γ_1=ω_2γ_2\\equivω_0$. Although the relation between the correlation-dependent coefficients and the proper spatial separation $d$ of the atoms depends on the separation direction, it becomes independent of the direction when the separation is much smaller than the de Sitter radius. The equivalent Minkowski description does not use the local effective temperature and separation. Notably, the dynamics of the atoms in this case is identical to that of two atoms with the same frequency $ω_0$ separated by the dilated distance $d/γ_1$ in Minkowski spacetime at the reduced temperature $γ_1T_1=γ_2T_2$, which equals the Gibbons--Hawking temperature.",
-      "published": "2026-12-20T06:07:34.000Z",
-      "url": "https://arxiv.org/abs/2612.32917",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.32850",
       "title": "Quantum monopole Love numbers of near-extremal black holes with massive moduli",
       "authors": [
@@ -1047,20 +1311,6 @@
       "url": "https://arxiv.org/abs/2612.32850",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.32747",
-      "title": "Extension of Symmetry and the Uniqueness of Black Holes",
-      "authors": [
-        "Spyros Alexakis"
-      ],
-      "abstract": "We address the question of uniqueness of stationary black holes in 3+1 dimensions. We approach this challenge via the technique of extension of symmetry. We show that for rotating non-degenerate bifurcate event horizons, the jet of a rotational Killing field $\\Z$ that exists on the horizon in fact extends to the entire ergoregion ${\\cal E}^{3+1}$ surrounding it, and from there to the entire black hole exterior. This is accomplished by constructing a continuous and increasing family of piecewise smooth surfaces which are convex with respect to certain null geodesics, so that the foliation exhausts the entire ergoregion ${\\cal E}^{3+1}$. Earlier results on the extension of Killing fields across such surfaces establish that $\\Z$ extends as a Killing field to the entire black hole exterior. For a single vacuum (or electrovacuum) black hole one derives that the black hole must agree with the Kerr (or Kerr-Newman) solutions, by appealing to the classical Carter-Robinson theorem. The result also shows that multiple stationary black holes with rotating nondegenerate horizons must necessarily be rotationally symmetric; the non-existence of these was recently shown. Our methods extend beyond vacuum and electrovacuum, and beyond $Λ=0$: We generalize the extension of Killing fields construction to the broad class of Einstein-matter black holes, for matter fields whose equations of motion are of wave type. For a subclass of these matter models, we also obtain a uniqueness theorem when $Λ=0$. The stress-energy tensor of the additional matter fields vanishes, and the exterior is Kerr in vacuum or Kerr--Newman in electrovacuum. We derive these no-hair results without assuming analyticity or rotational symmetry a priori.",
-      "published": "2026-12-20T02:23:01.000Z",
-      "url": "https://arxiv.org/abs/2612.32747",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1093,68 +1343,6 @@
       "url": "https://arxiv.org/abs/2612.32495",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.32461",
-      "title": "Machine learning prospects in black hole X-ray modelling",
-      "authors": [
-        "Swarnim Shashank",
-        "Temurbek Mirzaev",
-        "Honghui Liu"
-      ],
-      "abstract": "X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas. However, the physical models used for data analyses are becoming expensive. Some, such as radiative-transfer models, are expensive to compute; others are cheaper to compute but are too large to store as tables or too slow to evaluate as often as a statistical fit requires. This chapter reviews how machine learning methods are being implemented to remove these limits. Physics-informed neural networks and neural operators are discussed as a way to accelerate the radiative transfer calculation of the local reflection spectrum, with the governing equations, rather than a library of precomputed solutions, supplying the training signal. Neural network emulators that replace existing models in spectral fitting are then described for relativistic reverberation, for radiative transfer in accretion disc winds, and for relativistic transfer functions. In each case, training set costs more to produce than the network costs to train, and accuracy depends more on what is learned and how it is represented than on the architecture. The chapter closes with practical guidance on building, validating and deploying emulators for X-ray spectral analysis.",
-      "published": "2026-12-19T18:05:43.000Z",
-      "url": "https://arxiv.org/abs/2612.32461",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.25350",
-      "title": "(No) Swampland Distance Conjecture in Asymptotic Safety",
-      "authors": [
-        "Ivano Basile",
-        "Benjamin Knorr",
-        "Alessia Platania",
-        "Marc Schiffer"
-      ],
-      "abstract": "The swampland distance conjecture posits that infinite-distance limits in the space of vacua or parameters are accompanied by towers of light species, driving the gravitational cutoff (the species scale) parametrically below the Planck scale. In this paper we show that the connection between infinite-distance limits and species limits does not hold in asymptotically safe quantum gravity. After discussing several settings in which the distinction is manifest, we focus on Einstein-Maxwell theory coupled to a massive charged fermion. We estimate the gravitational cutoff with the functional renormalization group, using the Wilson coefficient of the Goroff-Sagnotti term as a proxy. We find that the cutoff remains finite in Planck units as the gauge coupling is sent to zero. Infinite- distance limits are thus not species limits in this setup, reflecting the absence of UV/IR mixing in field-theoretic completions of gravity.",
-      "published": "2026-12-15T19:04:30.000Z",
-      "url": "https://arxiv.org/abs/2612.25350",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.32178",
-      "title": "100 Black Holes in Numerical Relativity on GPUs with BAMcore",
-      "authors": [
-        "Bernd Brügmann",
-        "Henrique Gieg",
-        "Felix M. Heinze",
-        "Guilherme Leite Bruzão",
-        "Ivan Markin",
-        "Ananya Adhikari",
-        "Leon Berthel",
-        "Daniela Cors",
-        "Conner Dailey",
-        "Tim Dietrich",
-        "Jorge Expósito-Patiño",
-        "David Hilditch",
-        "Krinio Marouda",
-        "Anna Neuweiler",
-        "Hannes R. Rüter",
-        "Mads Sørensen"
-      ],
-      "abstract": "Numerical relativity simulations address computational challenges of increasing complexity. We present BAMcore, a new code that implements the methods of the codes BAM and bamps for GPU computing with Kokkos and MPI. As a first step, fourth-order finite differencing methods with adaptive mesh refinement have been implemented for vacuum spacetimes. Features include refinements on cell-centered grids in a global octree, a fourth-order multigrid elliptic solver on the same grids, and local time-stepping with dense Runge-Kutta methods at refinement boundaries. The puncture method for black hole initial data, evolutions, black hole parameter estimates, and gravitational wave extraction is available. As examples we show critical collapse of Brill waves in 3d, and first exploratory simulations of $N > 2$ black holes up to $N=100$. We consider compact black hole clusters with randomized initial positions and momenta that collapse toward a central black hole in about twice the free-fall time. Such clusters benefit from spatial and temporal local refinements, ranging from high resolution near each black hole puncture to large grids in the wave zone. Such dynamic grids pose a non-trivial challenge for distributed GPU computing. We demonstrate robust performance of BAMcore for up to $N=100$ black holes on small GPU clusters.",
-      "published": "2026-12-19T13:58:36.000Z",
-      "url": "https://arxiv.org/abs/2612.32178",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1226,34 +1414,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.31732",
-      "title": "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
-      "authors": [
-        "Sutirtha Mukherjee"
-      ],
-      "abstract": "The spatial distribution of gamma rays from dark matter (DM) annihilation is usually assumed to follow an astrophysical $J$-factor which is usually assumed to depend on the square of the density distribution of dark matter along the line-of-sight, which is valid for $s$-wave annihilation. This simple dependence of the $J$-factor can be altered through two main mechanisms: a) velocity dependence of the DM annihilation cross-section, b) inclusion of substructure in the DM halo. Combining these two is non-trivial since the substructures have different velocity dispersions which need to be taken into account when constructing the velocity-dependent $J$-factors. We calculate these factors for three Milky Way mass models, using Eddington inversion techniques in the spherically symmetric approximation and considering orbital anisotropy observed from experimental data and large scale cosmological surveys . In applying these factors to the published Fermi-LAT gamma-ray line-flux limits, the $s$-wave limit at 102~GeV in the $41^\\circ$ region changes from $7.09\\times10^{-28}$ to $2.65\\times10^{-28}$~cm$^3$\\,s$^{-1}$ as increasing complexity of milky way mass models, and inclusion of orbital anisotropy changes the $p$-wave limit by about 10\\%. The same halo models suppress endothermic scattering at the 248~keV LUX-ZEPLIN recoil energy under our adopted boundary conditions. We show that it is crucial to account for the substructure effects when trying to draw inferences of the velocity dependence of the annihilation signal. As with all J-factor inferences, our prediction has a large uncertainty in the region very close to the galactic center due to a poorly constrained inner DM density profile, however, our predictions are robust away from the galactic center.",
-      "published": "2026-12-18T22:57:04.000Z",
-      "url": "https://arxiv.org/abs/2612.31732",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31722",
-      "title": "Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits",
-      "authors": [
-        "Yu-Dai Tsai"
-      ],
-      "abstract": "We use 79,363 transits of 1,777 asteroids observed by Gaia to constrain the radial distribution of dark matter (DM). For a uniform density, our nominal one-sided $95\\%$ upper limit is $8.90 \\times 10^{-15}$ kg m$^{-3}$. This is $1.66 \\times 10^{7}$ times the mean DM density in the solar neighborhood commonly assumed in direct detection experiments, $\\barρ_{\\mathrm{DM}} = 0.3$ GeV $c^{-2}$ cm$^{-3}$. The region between 1.5 and 3.5 astronomical units (au) accounts for $97.3\\%$ of the response to a uniform density. Allowing the density to vary with radius, we constrain its volume-weighted average in a Gaussian window. For a standard deviation of 0.25 au, the simultaneous $95\\%$ upper limit is most stringent near 2.41 au, where it reaches $10.52 \\times 10^{-15}$ kg m$^{-3}$, or $1.97 \\times 10^{7} \\barρ_{\\mathrm{DM}}$. How much does the radial distribution matter? Placing a fixed mass in the innermost and outermost of 16 equal-width shells can reduce the astrometric signal to $30\\%$ of that for a uniform belt. Following the same asteroids over longer intervals and at different orbital phases helps distinguish the displacement due to DM from a small change in the initial orbit. For 787 asteroids, spreading the same number of transits over 5.49 years instead of three reduces the formal uncertainty by a median factor of 7.27. Our constraints cover a new regime of radii and provide a roadmap to ultimately discover dark matter, gravitationally, in the solar system.",
-      "published": "2026-12-18T22:33:32.000Z",
-      "url": "https://arxiv.org/abs/2612.31722",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.31675",
       "title": "Holonomy crossings and symplectic area in classical SU(3) Yang-Mills dynamics",
       "authors": [
@@ -1279,23 +1439,6 @@
       "abstract": "The normalized character map of the p-adic Heisenberg vertex operator algebra takes values in Serre's ring of p-adic modular forms. We prove that it is surjective for every odd prime p, and integrally so. At p=2 the integral statement fails, and we determine the image exactly. Its defect depends on the integral structure. The integral structures we consider are orders, graded lattices closed under all products of the vertex algebra. We show that for two particular self-dual orders the integral statement holds at every prime, but we leave open the question of whether it holds for all self-dual orders. We also show that maximal orders exist in every simple, finitely strongly generated vertex operator algebra of CFT type with weight one space killed by L(1) over a field of characteristic 0, relative to any Dedekind domain with that fraction field. For odd p, every integral form of a given weight is the character of a state of the unit ball that is an eigenvector, of the same weight, for the continuous action of the p-adic units extending Zhu's grading.",
       "published": "2026-12-18T21:12:53.000Z",
       "url": "https://arxiv.org/abs/2612.31656",
-      "category": "Mathematics",
-      "primaryCategory": "math.QA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31612",
-      "title": "Exotic Quantum Group and Quantum Hypergroup C$^\\ast$-norms",
-      "authors": [
-        "Benjamin Anderson-Sackaney",
-        "Michael Brannan",
-        "Nico Spronk",
-        "Matthew Wiersma"
-      ],
-      "abstract": "We introduce and study exotic quantum hypergroup $C^*$-algebras associated to the Kac type double coset duals of discrete quantum groups, viewed as discrete quantum hypergroups. Non-amenable examples satisfying a certain integrable Haagerup property are shown to admit a continuum of non-isomorphic exotic quantum hypergroup $C^*$-algebras. We show the double coset spaces associated to quotients of (non Kac type) free unitary compact quantum groups by free orthogonal compact quantum groups are such examples, giving the first non-trivial, non-quantum group examples. For Kac type discrete quantum groups, we introduce spaces of symmetrized $p$-psuedofunctions and relate their enveloping $C^*$-algebras to $\\ell^p$-$C^*$-algebras. We introduce a version of Powers' averaging property and the unique trace property in this context and show they are equivalent to the namesake properties of the reduced $C^*$-algebras. We also investigate the local lifting property, local reflexivity using Kirchberg's factorization property, and obtain new examples of exotic tensor product $C^*$-norms.",
-      "published": "2026-12-18T20:26:03.000Z",
-      "url": "https://arxiv.org/abs/2612.31612",
       "category": "Mathematics",
       "primaryCategory": "math.QA",
       "source": "arXiv",
@@ -1348,54 +1491,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.31343",
-      "title": "Flexible quantum error correction in silicon",
-      "authors": [
-        "IBM Silicon Spin Qubit Team",
-        "Michael Abraham",
-        "Edwin Acuna",
-        "Moonmoon Akmal",
-        "Carter Andrews",
-        "Hussein P. Anton",
-        "Katherine M. Beech",
-        "Aaron J. Bluestone",
-        "Jacob Z. Blumoff",
-        "Matthew G. Borselli",
-        "Brydon Boyd",
-        "Jacob T. Boyer",
-        "Peter D. Brewer",
-        "Steven L. Brown",
-        "Joseph D. Broz",
-        "Steven S. Bui",
-        "Tyler A. Cain",
-        "John B. Carpenter",
-        "Stephen Carr",
-        "Brittany E. Carter",
-        "Faustin W. Carter",
-        "Matthew D. Chambers",
-        "James M. Chappell",
-        "Kevin C. Chen",
-        "Maxwell D. Choi",
-        "Matthew N. H. Chow",
-        "Justin E. Christensen",
-        "Aaron M. Chronister",
-        "Andrew M. Clapper",
-        "Abigail A. Coker",
-        "Michael D. Cornelius",
-        "Gregory M. Crosswhite",
-        "Garrison M. Crouch",
-        "Stanislav Culaclii",
-        "Erik S. Daniel"
-      ],
-      "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
-      "published": "2026-12-18T18:53:17.000Z",
-      "url": "https://arxiv.org/abs/2612.31343",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.31340",
       "title": "Massive amplitude relations in type IIB superstring theory",
       "authors": [
@@ -1406,20 +1501,6 @@
       "url": "https://arxiv.org/abs/2612.31340",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31320",
-      "title": "Two Resource Thresholds for Entanglement in Collective Atomic Dark States",
-      "authors": [
-        "Yuyao Jian"
-      ],
-      "abstract": "We study entanglement generated by monitoring collective emission from $N$ two-level atoms, of which $m$ are individually addressable. The entanglement of formation between the addressed and remaining atoms vanishes uniformly over the allowed dark subspace when $m=o(\\sqrt{N})$. For $m/\\sqrt{N}\\to c\\in(0,2]$, a half-excited Dicke input attains the supremum over that subspace, given asymptotically by the entropy of a Poisson law of mean $c^2/4$. With the remaining atoms initially in their ground state, transverse quantum Fisher information characterizes when ideal no-click filtering yields vanishing entanglement. Sublinear input depth gives vanishing entanglement, while a linear-depth Dicke cluster yields finite entanglement with nonzero probability. A fidelity witness certifies entanglement with imperfect photon detection.",
-      "published": "2026-12-18T18:44:26.000Z",
-      "url": "https://arxiv.org/abs/2612.31320",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1462,112 +1543,6 @@
       "url": "https://arxiv.org/abs/2612.31213",
       "category": "High-Energy Theory",
       "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31208",
-      "title": "Complete D3-brane actions at order $(α')^2$",
-      "authors": [
-        "Federico Compagnin",
-        "Andreas Schachner"
-      ],
-      "abstract": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields. The M-theory calculation of the companion paper arXiv:2612.27028 determines these interactions for a restricted set of light-cone polarisations. To obtain a covariant action, including the worldvolume gauge field, we combine this information with T-duality, S-duality, supersymmetry Ward identities and disk amplitudes. Among others, we compute novel tree-level scattering amplitudes involving massless closed-string states scattering off a flat D3-brane, up to four points and including RR states. These results, including the new disk amplitudes and couplings in both frames, are available on GitHub https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings. We provide a proposal for the $(α')^2$ corrections to all orders in the string coupling by organising the disk couplings according to their $U(1)_R$ charge and proposing a modular completion using the coefficient functions derived in arXiv:2612.27028. As an application and verification, we evaluate these couplings for different background solutions. We also compute the potential of a D3-brane probe in the Klebanov-Strassler throat. The corrections cancel even upon adding a supersymmetry-breaking component to the imaginary self-dual three-form flux and adjusting the warp factor accordingly.",
-      "published": "2026-12-18T17:40:20.000Z",
-      "url": "https://arxiv.org/abs/2612.31208",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31187",
-      "title": "Spinor measures and the geometry of odd moduli",
-      "authors": [
-        "Mauricio Corrêa",
-        "Ron Donagi",
-        "Simone Noja"
-      ],
-      "abstract": "We study how the geometry of odd moduli governs the structure of the spinor-valued measure on supermoduli spaces with Ramond punctures. By relating infinitesimal periods to multiplication of sections on spin curves, we determine the charge sectors that occur and their generic orders of vanishing in the odd directions. We also identify the obstruction to spin invariance of the balanced sector. A Lagrangian presentation of the derived period complex establishes the Ward identities for arbitrary Ramond counts, including components with empty good locus. The geometry of the cohomology jump locus is captured by an intrinsic Pfaffian ideal whose tenth power defines the vanishing scheme of the measure. We obtain refined vanishing estimates and prove that, in the absence of Ramond punctures, the measure vanishes identically for opposite spin parities in every genus.",
-      "published": "2026-12-18T17:22:09.000Z",
-      "url": "https://arxiv.org/abs/2612.31187",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.31134",
-      "title": "Compression of 2D quantum circuits with belief propagation",
-      "authors": [
-        "Sean Casey",
-        "Niall F. Robertson"
-      ],
-      "abstract": "Variational compression with matrix product operators (MPOs) is an established way to reduce depth in one-dimensional (1D) quantum circuits, but quasi-1D methods do not carry over at scale in two-dimensional (2D) circuits. To allow variational compression to take full advantage of the 2D connectivity in existing quantum hardware, we introduce a method that uses tensor network operators (TNOs) -- higher-dimensional generalisations of MPOs -- to create a general bridge from the existing 1D algorithms to 2D circuit compression. We use belief propagation (BP) to approximate the contractions and introduce a number of techniques to create a scalable algorithm for computing the relevant cost function and its gradient efficiently. These techniques are amalgamated into a single ``BP cost-and-gradient oracle'' that can be applied with a variety of optimisation algorithms developed and analysed in the 1D circuit compression literature. We demonstrate the algorithm by achieving significant compression of the time evolution of the Ising and XXZ models on a $10\\times 10$ square grid.",
-      "published": "2026-12-18T16:47:06.000Z",
-      "url": "https://arxiv.org/abs/2612.31134",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.33666",
-      "title": "Transport-Aware Adaptive Entangling Gates for Trapped-Ion Quantum Computing",
-      "authors": [
-        "Qingqing Duan"
-      ],
-      "abstract": "Considerable effort has been devoted to minimising the motional excitation of trapped ions during transport.However, the extent to which residual motion affects a subsequent entangling gate depends on how the excitation is distributed amongst the vibrational modes. Here, we investigate two mechanisms by which coherent motion affects microwave-driven Molmer-Sorensen gates. Incomplete closure of the spin-dependent trajectories in phase space gives rise to a phase which depends on the initial coherent displacement. In addition, owing to anharmonic coupling, excitation of one mode can alter the frequency of another. We show that, for a fixed amount of coherent motional energy, redistributing the excitation between two modes can reverse the relative effectiveness of adjusting the drive frequency and the starting time of the gate. Exploiting this dependence, we propose transport-aware adaptive entangling gates, in which the complex mode amplitudes predicted from the transport voltages are used to select both parameters. We simulate a 28-ion system with 84 vibrational modes and 111 control electrodes. For a residual frequency uncertainty of 20 Hz, the fraction of cases in which a 150 microseconds gate achieves an average fidelity of at least 99.9% increases from 84.06% for a calibrated fixed gate to 98.59% for the adaptive gate under the same current constraints. Requiring at least 99% of cases to meet this fidelity criterion, we obtain reductions in mean cooling time of 50.9% and 67.7% for two ensembles of transport waveforms. The corresponding reductions in mean local execution time are 14.2% and 19.3%, respectively, before allowance for additional control latency. These results show how knowledge of the motional state can relax the requirements on motional state preparation for high-fidelity entangling gates.",
-      "published": "2026-12-20T21:02:47.000Z",
-      "url": "https://arxiv.org/abs/2612.33666",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.30596",
-      "title": "Dual canonical bases of iquantum groups II: braid group symmetries",
-      "authors": [
-        "Ming Lu",
-        "Zhuoyi Zhao",
-        "Xujie Zhou"
-      ],
-      "abstract": "We establish the invariance of the dual canonical bases of universal iquantum groups of finite type under braid group symmetries. By relating the iHopf algebra realization of universal iquantum groups to the star product construction of Kolb and Yakimov, we derive explicit formulas for the relative braid group symmetries on iHopf algebras. We then construct dual PBW bases for universal iquantum groups and establish their transformation formulas under relative braid group symmetries. Together with a characterization of the dual canonical bases in terms of dual PBW bases, these formulas yield the invariance of the dual canonical bases under the braid group symmetries associated with both black and white nodes of the Satake diagrams.",
-      "published": "2026-12-18T12:08:40.000Z",
-      "url": "https://arxiv.org/abs/2612.30596",
-      "category": "Mathematics",
-      "primaryCategory": "math.QA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.30424",
-      "title": "This Week's Finds in Mathematical Physics (151-200)",
-      "authors": [
-        "John C. Baez"
-      ],
-      "abstract": "These are the fourth 50 issues of This Week's Finds of Mathematical Physics, from June 26, 2000 to December 31, 2003. These issues discuss Dynkin diagrams and flag varieties, Frobenius algebras and ambidextrous adjunctions, Young diagrams, 11-dimensional supergravity and M-theory, Jordan algebras and the octonions, elliptic curves and modular forms, classifying spaces and Eilenberg-Mac Lane spaces, and other topics in mathematics and physics. They were typeset in 2020 by Tim Hosgood. If you see typos or other problems please report them.",
-      "published": "2026-12-18T10:04:13.000Z",
-      "url": "https://arxiv.org/abs/2612.30424",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.30166",
-      "title": "Curvature decay and metric rigidity on complete noncompact Kähler manifolds",
-      "authors": [
-        "Pang Xu",
-        "Sha Yao",
-        "Xin-An Ren"
-      ],
-      "abstract": "We prove that, under intrinsic bounds of order $(1+r)^{-2}$ on holomorphic sectional curvature, a complete Kähler metric on a noncompact complex manifold is uniquely determined by its positive unnormalized holomorphic sectional curvature $Q$. The bounds are two-sided for the given metric, whereas a Hermitian metric with the same $Q$ need only satisfy a lower bound of this order in its own distance. On $\\C$, we construct two complete nonisometric metrics with the same $Q$ whose holomorphic sectional curvatures have lower bounds of order $(1+r)^{-3}$ and upper bounds of order $(1+r)^{-2}$. These metrics are not even uniformly equivalent. For two complete Kähler metrics with the same $Q$, however, rigidity persists if the upper bounds remain of order $(1+r)^{-2}$ and the lower bounds of that order are weakened by a single logarithmic factor. The proofs combine length comparison with Schwarz estimates obtained from logarithmic distance cutoffs and weighted gradient--Hessian exhaustions. We also give a compactness criterion for slowly decaying positive holomorphic sectional curvature and prove comparison and rigidity results under negative curvature bounds in every complex dimension.",
-      "published": "2026-12-18T06:56:06.000Z",
-      "url": "https://arxiv.org/abs/2612.30166",
-      "category": "Mathematics",
-      "primaryCategory": "math.DG",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1773,21 +1748,6 @@
       "abstract": "Driven by the surge of pre-training paradigms, time-series foundation models have achieved promising performance across different tasks and exhibited remarkable adaptability with limited samples. However, dedicated foundation model development for non-stationary industrial signals remains in a nascent stage, particularly in rotating machinery fault diagnosis, which is vital to averting unplanned downtime and ensuring operational safety. This development is fundamentally constrained by triple bottlenecks: extreme dataset imbalance stemming from isolated collection; incomplete coverage of the physical condition space due to discrete and sparse operating conditions; and low scalability caused by the destructive nature of fault data acquisition. To address these challenges, we propose PhysFD, a physics-driven foundation model for fault diagnosis. By integrating fault mechanisms with sampling across the physical condition space, we synthesize physically consistent and accurately labeled fault signals along with corresponding physics-driven formulas. This correspondence enables us to construct a large-scale paired dataset to pre-train PhysFD via cross-modal alignment. Extensive few-shot evaluations across 20 real-world datasets demonstrate that PhysFD outperforms the strongest baseline by an average of 17.2% in accuracy and 19.0% in F1 score. Additionally, pre-training on our physics-driven synthesized data yields a 6.8% improvement over real-world data under equivalent scales.",
       "published": "2026-12-15T12:51:51.000Z",
       "url": "https://arxiv.org/abs/2612.24409",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.23320",
-      "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
-      "authors": [
-        "Chang He",
-        "Shancong Mou"
-      ],
-      "abstract": "Neural operators learn the solution maps of parametric partial differential equations (PDEs), and their training relies on solver data for supervision. Purely physics-informed, i.e., label-free, training minimizes the residual of the discretized PDE instead, and one of its major bottlenecks is the ill-conditioning of this loss, under which a small residual is not a small error. Manually designed preconditioners remove this bottleneck for certain PDEs, but they face two challenges: (1) each design is specific to one PDE, and (2) even for a known PDE, a fixed preconditioner cannot follow conditioning that changes with the state. In this paper, we propose an online automatic preconditioning method in which a two-level preconditioner is learned jointly with the neural operator. Unlike offline training approaches, it does not rely on the generalization of a trained neural network to new PDE instances. It is therefore agnostic to the PDE, and it adjusts to state-dependent conditioning without an iterative solver inside the training loop. We demonstrate the method on five PDEs: the Helmholtz, nonlinear diffusion, Burgers, Allen--Cahn and steady Navier--Stokes equations. The learned preconditioner substantially improves label-free training. (1) Where a manually designed preconditioner is available, the learned one performs comparably. (2) Where no cheap one exists, it brings label-free training to the accuracy of supervised training. (3) It also lets label-free training truly exploit its unlimited training data, so that on some PDEs it even outperforms supervised training. Overall, this work provides an initial exploration of general-purpose, problem-agnostic and automatic preconditioners for the physics-informed training of neural operators.",
-      "published": "2026-12-14T21:01:40.000Z",
-      "url": "https://arxiv.org/abs/2612.23320",
       "category": "AI for Science",
       "primaryCategory": "cs.LG",
       "source": "arXiv",
