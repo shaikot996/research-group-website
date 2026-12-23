@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:13:53.019Z",
+  "updatedAt": "2026-12-23T15:00:48.312Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -1015,6 +1015,22 @@
       "status": "Preprint"
     },
     {
+      "id": "2612.30255",
+      "title": "A Frontier de Sitter model in M theory",
+      "authors": [
+        "G. Bruno De Luca",
+        "Eva Silverstein",
+        "Gonzalo Torroba"
+      ],
+      "abstract": "We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature from multiple research groups, put together cleanly in a novel way by AI. Stabilization is two-tiered, working throughout with internal fields matched consistently to local sources. First the negative tension of OM5 planes nearly cancels the positive energies of a negatively curved twisted torus and the flux required by the localized OM5 charge. Additional flux, negative Casimir energy and $E_8$ wall magnetic energy then compete with the small remainder. Using standard EFT -- power counting and assumptions on local source matching and response -- we find a metastable de Sitter minimum at large radius, with cosmological constant $Λ/M_4^2\\simeq 7\\times10^{-35}$. Curvatures and field strengths are weak outside the OM5 cores, which are governed by local supersymmetry. To analyze the stability in KK directions, we developed strategies for simplifying the Hessian analysis incorporating the necessary warp-factor constraint, eliciting physically rigorous reasoning from the mathematically rigorous AI model. It used these strategies to bound residual forces and Hessian components through a KK scale $0.12/\\ell_{11}$, finding stability: ``Under the stated assumptions on local source matching and M-theory EFT power counting, we show that the four-dimensional effective potential has a positive local minimum. After solving the warp-factor constraint and allowing the inhomogeneous fields to relax, the estimated corrections are small enough to preserve the energy well.'' We provide simpler by-hand estimates of residual forces and systematically analyze the model's insensitivity to irrelevant operators, finding robustness for a wide range of Wilson coefficients. We supply Python code for numerics and Lean verification of wall vector bundle properties.",
+      "published": "2026-12-18T07:59:14.000Z",
+      "url": "https://arxiv.org/abs/2612.30255",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
       "id": "2612.36249",
       "title": "Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures",
       "authors": [
@@ -1506,25 +1522,6 @@
       "url": "https://arxiv.org/abs/2612.34460",
       "category": "Mathematics",
       "primaryCategory": "math.OA",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.34373",
-      "title": "Subsystem ETH for SU(3) Lattice Gauge Theory on a Plaquette Chain",
-      "authors": [
-        "David Horn",
-        "Clemens Seidl",
-        "Berndt Müller",
-        "Andreas Schäfer",
-        "Xiaojun Yao",
-        "Vincent Chen"
-      ],
-      "abstract": "We explore the validity of the Eigenstate Thermalization Hypothesis (ETH) for pure SU(3) lattice gauge theory on a linear plaquette chain with periodic boundary conditions. Using exact diagonalization, we demonstrate the operator ETH for a Hilbert space of link variables that goes beyond the minimal truncation and includes the irreducible representations $\\mathrm{\\textbf{1}}, \\mathrm{\\textbf{3}}, \\overline{\\mathrm{\\textbf{3}}}, \\mathrm{\\textbf{6}}, \\overline{\\mathrm{\\textbf{6}}}, \\mathrm{\\textbf{8}}$. We identify the range of coupling constants in which the system shows GOE-like behavior in the eigenvalue spectrum and investigate various ETH signatures at a specific GOE coupling. We furthermore present numerical evidence that the gauge theory in the minimal truncation $\\mathrm{\\textbf{1}}, \\mathrm{\\textbf{3}}, \\overline{\\mathrm{\\textbf{3}}}$ satisfies the subsystem ETH conditions at a specific GOE coupling, implying the validity of the ETH for all bounded operators supported on that subsystem. Our results support the expectation that this non-Abelian gauge theory is a chaotic quantum system fulfilling the (subsystem) ETH.",
-      "published": "2026-12-21T09:27:44.000Z",
-      "url": "https://arxiv.org/abs/2612.34373",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
       "source": "arXiv",
       "status": "Preprint"
     },
