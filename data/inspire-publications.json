@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:55:52.873Z",
+  "updatedAt": "2026-12-24T09:02:18.698Z",
   "records": [
     {
       "id": "3242934",
@@ -142,7 +142,7 @@
       "journal": "JHEP 02 010",
       "arxiv": "2506.16391",
       "doi": "10.1007/JHEP02(2026)010",
-      "citations": 9,
+      "citations": 10,
       "url": "https://inspirehep.net/literature/2937270"
     },
     {
@@ -214,7 +214,7 @@
       "journal": "Phys.Rev.D 111 L061904",
       "arxiv": "2411.15302",
       "doi": "10.1103/PhysRevD.111.L061904",
-      "citations": 21,
+      "citations": 22,
       "url": "https://inspirehep.net/literature/2851702"
     },
     {
