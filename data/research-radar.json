@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:08:02.522Z",
+  "updatedAt": "2026-12-28T17:57:51.749Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
@@ -874,7 +874,7 @@
       "published": "2026-12-24T04:42:29.000Z",
       "url": "https://arxiv.org/abs/2612.40305",
       "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
+      "primaryCategory": "astro-ph.CO",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -920,7 +920,7 @@
       "published": "2026-12-24T02:06:15.000Z",
       "url": "https://arxiv.org/abs/2612.40178",
       "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
+      "primaryCategory": "astro-ph.CO",
       "source": "arXiv",
       "status": "Preprint"
     },
