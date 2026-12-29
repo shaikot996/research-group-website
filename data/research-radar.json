@@ -1,10 +1,124 @@
 {
-  "updatedAt": "2026-12-29T08:19:17.245Z",
+  "updatedAt": "2026-12-29T15:53:07.112Z",
   "status": "verified",
   "sources": [
     "arXiv official API and official subject feeds"
   ],
   "papers": [
+    {
+      "id": "2612.45393",
+      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+      "authors": [
+        "Arjun D. Shettigar",
+        "Sourin Das"
+      ],
+      "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph states exist for $2m=4,8,10,12$. We find solutions for $2m=6$ for every prime $p$, and for $2m=14$ and $18$ for $p=5,7,11$. The latter yield codes on the $\\{13,4\\}$ and $\\{17,4\\}$ hyperbolic tilings, where the fraction varies only from $0.469$ to $0.546$ and from $0.475$ to $0.534$, respectively. The worst case value is closer to $0.5$ as compared to the HaPPY code and the difference between the best and worst case, which signifies the positional dependence of the boundary region, is also smaller. No-cloning requires the best and worst-case fractions to sum to more than 1. Our codes reach $1.016$ and $1.008$, hence satisfying it. Unlike the HaPPY code, both have a nonzero erasure threshold, with lower bounds of $1/70$ and $1/117$ and a failure probability that falls doubly exponentially with the number of layers.",
+      "published": "2026-12-28T18:59:52.000Z",
+      "url": "https://arxiv.org/abs/2612.45393",
+      "category": "Quantum Information",
+      "primaryCategory": "quant-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45389",
+      "title": "Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology",
+      "authors": [
+        "Jannik Truong",
+        "Greg Aldering",
+        "John Banovetz",
+        "Saul Perlmutter"
+      ],
+      "abstract": "Type Ia supernovae (SNe Ia) near the epoch of dark energy-matter equality are particularly sensitive probes of dynamical dark energy. Wide-field multi-object spectrographs such as DESI, 4MOST, and Subaru/PFS can obtain spectra of live supernovae at scale, thereby lowering the systematics floor of otherwise photometry-only campaigns. We develop strategies for transient programs that piggyback on such highly multiplexed parent spectroscopic surveys by re-prioritizing their observing queue based on candidates derived from transient alerts, which we call active triggering. Ranking tiles by candidate count, and breaking ties in favor of tiles whose candidates become unobservable sooner, already comes within a few percent of the yield attainable with perfect foresight. If each pointing is observed two to three times per uniform data release of the parent survey, active triggering retains most of its potential yield without requiring additional pointings. Applied to the remainder of DESI Run 1, these principles yield more than three times as many near-peak SN Ia spectra as alert-agnostic passive scheduling, while accelerating survey completion. The resulting sample is straightforward to characterize. Spare fibers make loose and reproducible selection cuts affordable - if a fraction $p$ of candidates are desired, active triggering achieves around $\\sqrt{p}$ of the yield from a perfectly clean selection pool, compared to $p$ for single-object follow-up. With tiers of different depths, a luminosity-dependent selection is avoided if deeper tiers are blind to shallower ones and observing windows are fixed. In this way, the scheduler imposes minimal selection effects beyond those of the alert stream.",
+      "published": "2026-12-28T18:59:13.000Z",
+      "url": "https://arxiv.org/abs/2612.45389",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45383",
+      "title": "$α'$-Bootstrap II: The bosonic and heterotic string at eight derivatives",
+      "authors": [
+        "Falk Hassler",
+        "Luca Scala"
+      ],
+      "abstract": "In a recent work [arXiv:2607.05487], we proposed a new framework for the computation of $α'$ corrections in string theory. The method, called $α'$-bootstrap, relies on an extended version of double field theory. It is highly efficient from a computational point of view, due to its iterative nature that is easy to implement on a computer. Here we optimize the prescription and push the computations up to order $α'^3$. Leaving aside the $ζ(3)$-corrections, we find all corrections in the $a$ and $b$ towers up to this order and match them to the results for the bosonic and heterotic string in the literature.",
+      "published": "2026-12-28T18:59:02.000Z",
+      "url": "https://arxiv.org/abs/2612.45383",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45367",
+      "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
+      "authors": [
+        "Hyungrok Kim"
+      ],
+      "abstract": "We study domain walls in three-dimensional adjusted higher gauge theories. In three dimensions, the electric flux of a two-form potential is a quantised constant, which labels superselection sectors. We show that the adjustment turns this flux into a dynamical Chern-Simons level: a single theory contains Yang-Mills-Chern-Simons theories at an infinite series of levels as its sectors; the theta angle of the two-form potential selects the one of lowest energy. A charged wall is therefore both a Brown-Teitelboim membrane and a level-changing interface: the flux jumps by the charge and the level by the 't Hooft anomaly of the worldsheet theory, so that the level can relax by bubble nucleation. We construct such worldsheet theories from the 2-group data. For the string 2-group of SU(2) at level one, the walls with chiral fermions between consecutive levels are expected to carry consecutive unitary minimal models (plus a free boson). If the one-form gauge group is disconnected, the flux also determines the unbroken gauge group and the discrete part of the level; a level-changing wall can then end on a vortex. For instance, if SU(2) is broken to its centre, the sectors alternate between the toric code and the double semion model although the two-form potential and the gauge field no longer interact locally. Further examples are the T-duality 2-group and a doubled string 2-group, whose walls separate discrete gauge theories of different order and Turaev-Viro theories, respectively. As a by-product, we show that a gauge 2-group with compact one-form gauge group admits an adjustment if and only if its connected part does and that the extension is essentially unique.",
+      "published": "2026-12-28T18:54:07.000Z",
+      "url": "https://arxiv.org/abs/2612.45367",
+      "category": "Mathematics",
+      "primaryCategory": "math-ph",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45302",
+      "title": "A standard candle two billion years after the Big Bang",
+      "authors": [
+        "Ming-Yang Zhuang",
+        "Lei Hu",
+        "Yue Shen",
+        "Zhiwei Pan",
+        "Justin D. R. Pierel",
+        "Lifan Wang",
+        "Michael Engesser",
+        "Matthew Siebert",
+        "Zachary Stone",
+        "Feige Wang",
+        "Qiaoya Wu"
+      ],
+      "abstract": "Type Ia supernovae serve as standardizable candles through an empirical relation between peak luminosity, light-curve width and color calibrated in the nearby Universe. Whether this relation holds in the younger, more metal-poor stellar populations of the early Universe remains uncertain. Here we report SN 2026afyl, an unlensed Type Ia supernova at redshift $z=3.057$ discovered with the James Webb Space Telescope. Its projected separation of 2.1 kiloparsecs from the center of the compact, metal-poor host galaxy allowed us to obtain a rest-frame optical spectrum with little host contamination. The spectrum shows the silicon and calcium absorption features of a normal Type Ia supernova. A joint fit to the spectrum and three epochs of imaging places both its light-curve width and color within the ranges commonly used for cosmology. Applying the local luminosity calibration yields a distance modulus that differs from the prediction of a spatially flat $Λ$ cold dark matter cosmology by $-0.01\\pm0.18$ magnitudes. This agreement suggests that the luminosity relation used to standardize nearby Type Ia supernovae already held two billion years after the Big Bang.",
+      "published": "2026-12-28T18:22:20.000Z",
+      "url": "https://arxiv.org/abs/2612.45302",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "astro-ph.CO",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45301",
+      "title": "Clifford(11,1) String Theory I: Geometry",
+      "authors": [
+        "Andrew J. S. Hamilton",
+        "Tyler McMaken"
+      ],
+      "abstract": "This paper explores tachyonic, open bosonic string theory in which fermions are not strings, but rather reside on the D-brane boundary of open strings. The open-string tachyon is identified with a Higgs field transforming in the adjoint representation. The fermions of a generation of the standard model, including both internal and Weyl degrees of freedom, occupy a spinor representation of Spin(11,1), and the Brauer-Weyl algebra of tensor products of the spinors is the Clifford algebra Cl(11,1) in 11+1 dimensions. The Chan-Paton condition that open strings transform in a tensor representation of the fermions at its endpoints requires the gauge group to be the group G$^2$(10) = U(16) generated by multivectors of grade 2 (mod 4) of the transverse Clifford algebra Cl(10). The U(1) factor of U(16) generates a transverse spatial rotation of the 3+1 large spacetime dimensions, leaving as internal gauge group the rank 15 subgroup SU(16). The 11+1 dimensions of the fermionic D-brane and the 15 dimensions of the bosonic torus combine to a total of 12+15 = 27 dimensions, one more than the 26 dimensions required by bosonic string theory. Grand symmetry breaking breaks SU(16) to the rank 14 group SU(8)$_R$ $\\times$ SU(8)$_L$, yielding a spacetime of 12+14 = 26 dimensions, as required by bosonic string theory. After Pati-Salam symmetry breaking to the standard model, the 10 compact dimensions of the fermionic D-brane become the product of a weak Calabi-Yau 2-fold and a colour Calabi-Yau 3-fold.",
+      "published": "2026-12-28T18:22:10.000Z",
+      "url": "https://arxiv.org/abs/2612.45301",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45253",
+      "title": "Correlators in Two Holographic Ensembles",
+      "authors": [
+        "Jesse van Muiden"
+      ],
+      "abstract": "We study how the choice of holographic ensemble, fixing either the flux quantum $N$ or its conjugate holonomy $μ$, affects local correlators. On $\\mathrm{AdS}_4\\times S^7/\\mathbb Z_k$ we compute the two-point function of metric fluctuations, corresponding on the boundary to the stress-tensor two-point function in the canonical and grand canonical ensemble. In this case the difference between ensembles comes at order $(L/\\ell_p)^0$, and arises from two one-loop diagrams involving a collective holonomy mode. The same diagrams correct the cubic graviton vertex. We reproduce the first two subleading corrections from the bulk in agreement with ABJM localization. Connected four-point functions distinguish the ensembles already at tree level, when a single holonomy line can join two quadratic vertices. At fixed $μ$, rank fluctuations lead to a violation of cluster decomposition. Requiring cluster decomposition at fixed $N$ imposes nontrivial constraints on the grand canonical correlators. We show that the ensemble differences at the orders studied here leave the eleven-dimensional flat-space amplitude unchanged.",
+      "published": "2026-12-28T17:53:28.000Z",
+      "url": "https://arxiv.org/abs/2612.45253",
+      "category": "High-Energy Theory",
+      "primaryCategory": "hep-th",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
     {
       "id": "2612.45196",
       "title": "Effects of Field-Space Geometry on Bubble Nucleation in Cosmological Phase Transitions",
@@ -649,8 +763,8 @@
       "abstract": "Quantum clock interferometry offers a means of exploring the interplay between quantum mechanics and general relativity. Here we show how an entangled network of spatially distributed quantum memories enables quantum interference to probe spacetime curvature. A single photon in a superposition of two frequencies is distributed among the memories and interferes after storage and retrieval. Three equally spaced memories resolve the second spatial difference of the gravitational redshift profile, giving access to a tidal component of spacetime curvature. We derive the interference probabilities, including the phases introduced by memory control fields. For a terrestrial array spanning one kilometre, we predict a curvature contribution to the relative envelope phase approaching 0.1 rad after ten seconds of storage. A complementary protocol employing a three-photon W state encoded in frequency eliminates the common optical carrier while retaining curvature sensitivity. Our results open new possibilities for experimental investigations of quantum coherence and entanglement in curved spacetime.",
       "published": "2026-12-27T22:57:26.000Z",
       "url": "https://arxiv.org/abs/2612.44008",
-      "category": "Quantum Information",
-      "primaryCategory": "quant-ph",
+      "category": "Quantum Gravity & Cosmology",
+      "primaryCategory": "gr-qc",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -803,68 +917,6 @@
       "abstract": "Quasinormal modes are used to identify black holes. We show that two different black holes can have exactly the same modes. The wave equation is the quantum Seiberg-Witten curve of SU(2) gauge theory with three flavors: the two horizons and the long-range tail. We find its physical origin in string theory, where flavors are charges of a closed string. Exchanging flavors keeps the modes but turns Reissner-Nordström into Kaluza-Klein black holes, also for gravitational waves. By counting flavors we find novel pairs with rotation, acceleration or a cosmological constant. Kerr is its own partner.",
       "published": "2026-12-27T11:10:43.000Z",
       "url": "https://arxiv.org/abs/2612.43454",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.43325",
-      "title": "Linear mode stability of charged Gauss--Bonnet--AdS black holes along the triple line",
-      "authors": [
-        "Mohammad Reza Alipour"
-      ],
-      "abstract": "Thermodynamic coexistence does not guarantee the dynamical stability of the coexisting phases. We investigate this distinction along the canonical triple line of charged black holes in six-dimensional Einstein--Gauss--Bonnet--AdS gravity. At fixed total charge and boundary sources, we find that the intermediate and large black holes are free of exponentially growing gravito-electromagnetic modes throughout the triple line. The small black hole develops a tensor instability below a unique dimensionless charge $q_*\\simeq 0.07275204$ and remains mode stable at and above this threshold. Away from the triple line, we exhibit two degenerate global minima of the spherical free energy that are both tensor unstable. We establish scalar stability on all three branches through a common energy deformation and exact rational verification of two polynomial inequalities. As $q$ approaches $q_*$ from below, the critical multipole diverges as $(q_*-q)^{-1}$. For a class of nonextremal Lovelock black holes, we derive the limiting sequence $2m+1$ of rescaled tensor instability thresholds and its first correction, where $m$ labels the radial level. In six dimensions, the corresponding static pole residues in the formal boundary response are exponentially suppressed at fixed $m$ as $J=\\ell(\\ell+3)\\to\\infty$, with a $J^{5/2}$ prefactor. The instability occurs outside the regime of a controlled higher-derivative expansion.",
-      "published": "2026-12-27T07:34:34.000Z",
-      "url": "https://arxiv.org/abs/2612.43325",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.43307",
-      "title": "Exact Tension Bounds and the Non-Existence of Regular Coleman--de Luccia Bounces in a Quartic AdS$_4$ Scalar Model",
-      "authors": [
-        "M. Naghdi"
-      ],
-      "abstract": "We derive an explicit potential-dependent lower bound on the integrated scalar gradient for regular $O(4)$-symmetric Coleman--de Luccia bounces between two AdS$_4$ vacua. Combining this lower bound with the general geometric upper bound on the same quantity yields a two-sided constraint, without invoking the thin-wall approximation, and provides an exclusion criterion computable directly from the scalar potential and the AdS$_4$ scales of the two vacua. Strict monotonicity of the profile is also established; it is needed for the supplementary potential-dependent upper bound, but not for the two bounds underlying the non-existence criterion. Within the thin-wall junction description, the wall-tension condition is both necessary and sufficient for a finite-radius stationary junction solution, with bubble radius and Euclidean action diverging as the inverse square root of the distance to the critical tension. For an explicit quartic potential, the lower bound exceeds the geometric ceiling by a factor of $11.6$, and a complementary energy-dissipation bound, certified by outward-rounded interval arithmetic, is violated as well. No regular nontrivial bounce with the standard false-vacuum boundary condition therefore exists; two families of neighbouring potentials ($225$ models) show that this is not a fine-tuned feature. As a consistency check, genuine bounces constructed where the obstruction is absent satisfy all bounds and exact identities and reproduce thin-wall predictions to sub-percent accuracy, while quantifying the slack of the potential-only criterion. The barrier top is Breitenlohner--Freedman stable at the scalar level, and the Hawking--Moss configuration is inadmissible at fixed conformal-boundary data. The result excludes one specified semiclassical saddle; it does not establish absolute stability of the false vacuum or determine the total decay rate.",
-      "published": "2026-12-27T07:10:40.000Z",
-      "url": "https://arxiv.org/abs/2612.43307",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.43300",
-      "title": "Dynamical instability and stability of Kalb-Ramond black holes: A tale of two curvature couplings",
-      "authors": [
-        "Zhong-Xi Yu",
-        "Xiang-Yue Guo",
-        "Yang Zhang",
-        "Mandula Huhe",
-        "Hong-Da Lyu",
-        "Shoulong Li"
-      ],
-      "abstract": "Nonminimal couplings of a Kalb-Ramond two-form field to the Ricci tensor or the Ricci scalar admit exact black-hole solutions, offering stringent tests of spontaneous Lorentz symmetry breaking at low energies. However, their physical viability fundamentally depends on their dynamical stability. In this Letter, we perform a systematic linear stability analysis of both classes of solutions, including coupled metric and Kalb-Ramond field perturbations. For the Ricci-tensor coupling, the absence of ghosts in the odd-parity sector requires the Lorentz-violating parameter to lie within $1/2<\\ell_1<1$, a parameter region disconnected from the GR limit and incompatible with the Solar-System bounds $|\\ell_1|\\lesssim10^{-12}$. Consequently, these black holes inevitably suffer from a ghost instability for any nonzero coupling compatible with Solar-System tests. In contrast, for the Ricci-scalar coupling, we establish linear stability against both odd- and even-parity perturbations for $\\ell_2<1$, opening up the possibility of further constraining spontaneous Lorentz symmetry breaking in the strong-field gravity regime.",
-      "published": "2026-12-27T07:05:12.000Z",
-      "url": "https://arxiv.org/abs/2612.43300",
-      "category": "Quantum Gravity & Cosmology",
-      "primaryCategory": "gr-qc",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.43202",
-      "title": "Resolving the Coupling Constant Problem in Black Hole Thermodynamics",
-      "authors": [
-        "Peng Yu",
-        "Yuan Zhong"
-      ],
-      "abstract": "Extended black hole thermodynamics treats couplings as state variables to unlock rich phase transitions and reconcile the first law with the Smarr relation. However, couplings define a fixed theory rather than a black hole state. We trace this coupling constant problem to conflating active state variations with passive dimensional scaling. Direct coupling variations generically break on-shell presymplectic-current conservation, obstructing a slice-independent Hamiltonian description, and render charge variations surface-dependent or non-integrable. Within the fixed-coupling solution phase space formalism, exact symmetries yield the standard first law while the Noether identity independently retains bulk coupling terms in the Smarr relation. In a first-order dual Bardeen model, this framework recovers the area law, resolves the temperature and potential mismatches, and shows that regularity fixes the state at given magnetic charge, precluding canonical phase transitions. Genuinely new state variables require additional integration constants.",
-      "published": "2026-12-27T04:14:58.000Z",
-      "url": "https://arxiv.org/abs/2612.43202",
       "category": "Quantum Gravity & Cosmology",
       "primaryCategory": "gr-qc",
       "source": "arXiv",
@@ -1487,37 +1539,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.40594",
-      "title": "A photon-sphere bound on the Lyapunov exponents of circular orbits in Reissner-Nordström spacetime",
-      "authors": [
-        "Chuanhong Gao",
-        "Deyou Chen"
-      ],
-      "abstract": "The surface gravity $κ$ of a black hole does not provide a universal upper bound on the radial Lyapunov exponent $λ$ of unstable circular orbits. We prove analytically that, throughout the Reissner-Nordström black hole parameter range, including extremality, neutral and charged massive particles on unstable circular orbits outside the photon sphere satisfy $0 < λ^2 < λ_{\\mathrm{ph}}^2$, where $λ_{\\mathrm{ph}}$ is the Lyapunov exponent of the unstable photon sphere. The proof relies on a decomposition of $λ^2$ into a purely geometric term that decreases strictly outside the photon sphere and a strictly negative correction at finite angular momentum. The bound is sharp, as it is approached by neutral particles in the ultrarelativistic limit. Consequently, unstable timelike circular orbits violating $λ\\leq κ$ exist outside the photon sphere if and only if $λ_{\\mathrm{ph}} > κ$. We further extend the entropy bounds for unstable circular null geodesics to massive particles, obtaining $λ^2 < 4π/(27S)$, where $S$ is the Bekenstein-Hawking entropy. In the Schwarzschild limit, $λ$ decreases strictly with increasing orbital radius along the entire unstable circular-orbit branch, and $λ^2$ asymptotically approaches the entropy bound in the ultrarelativistic limit.",
-      "published": "2026-12-24T08:44:57.000Z",
-      "url": "https://arxiv.org/abs/2612.40594",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-th",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2612.42652",
-      "title": "Multimode Migdal Effect for Light Dark Matter in Polyatomic Targets",
-      "authors": [
-        "Tianshun Song",
-        "Murat Abdughani",
-        "Arapat Ablimit"
-      ],
-      "abstract": "Extending the molecular Migdal effect to polyatomic targets requires a unified treatment of electronic excitation, multimode vibrational recoil, and coherent nuclear interference. Guided by exploratory electronic-structure calculations on candidate molecules including CH$_4$, H$_2$O, HCl, and NO, we select NH$_3$ and HCN as representative nonlinear and linear polyatomic systems, respectively. We compute state-resolved dark-matter--nucleon cross-section projections for both molecules under heavy- and light-mediator interactions using a common exposure normalization, benchmarked against diatomic CO. Our NH$_3$ model separates strongly mode-selective nonadiabatic electronic coupling from a fully multimode nuclear recoil response. In HCN, destructive interference between the C--H and C--N bond contributions suppresses the nonadiabatic coupling rate relative to the incoherent bond sum by approximately 65\\% for a heavy mediator and 50\\% for a light mediator at the sampled dark-matter masses of 99 and 200~MeV. Switching to a light mediator shifts the response toward smaller momentum transfers, moving peak sensitivity to lower masses and suppressing truncation dependence. These results connect electronic structure, coherent multimode recoil, and mediator kinematics for sub-GeV dark-matter searches.",
-      "published": "2026-12-26T08:48:23.000Z",
-      "url": "https://arxiv.org/abs/2612.42652",
-      "category": "High-Energy Theory",
-      "primaryCategory": "hep-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.39743",
       "title": "Dirac operators of non-metric connections on SU(3)",
       "authors": [
@@ -1568,24 +1589,6 @@
       "status": "Preprint"
     },
     {
-      "id": "2612.39228",
-      "title": "Type II on $\\mathbb{C}^4/Γ$: K-theory, Symmetries, and Strings",
-      "authors": [
-        "Mirjam Cvetič",
-        "Max Hübner",
-        "Jiahua Tian",
-        "Yi-Nan Wang",
-        "Hao N. Zhang"
-      ],
-      "abstract": "We consider the 2D quantum field theories engineered by type II strings on the Calabi-Yau fourfold orbifolds $X=\\mathbb{C}^4/Γ$ and derive their 3D symmetry theories from the equivariant differential K-theory of the asymptotic boundary $\\partial X=S^7/Γ$. The K-theory of Calabi-Yau fourfolds can differ from their cohomology by non-trivial extension structures reflecting brane annihilation effects, resulting in a necessarily K-theoretic characterization of D-brane constructed defects. For isolated orbifolds we derive abelian BF theories in IIA and abelian spin Chern-Simons theories in IIB, including their quadratic refinements, using McKay quivers and $η$-invariants. We incorporate R-symmetries and construct symmetry surfaces associated to half-BPS line operators in IIA. At terminal singularities the localized perturbative spectrum comprises RR flux sectors in IIA and chiral bosons in IIB, for which we propose a lattice vertex operator algebra description. The McKay Euler pairing determines both fundamental string creation in IIA and vertex operator OPE exponents in IIB. We classify polarizations for terminal cyclic quotients, finding that IIB polarizations exist precisely for groups of perfect-square order. For crepant resolutions we study the BPS spectrum of wrapped D-branes and discuss the M-theory origin of the K-theoretic extensions.",
-      "published": "2026-12-23T14:43:49.000Z",
-      "url": "https://arxiv.org/abs/2612.39228",
-      "category": "Mathematics",
-      "primaryCategory": "math-ph",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
       "id": "2612.41888",
       "title": "Optimal shot complexity for certifying gate updates in variational quantum machine learning",
       "authors": [
@@ -1628,6 +1631,45 @@
       "url": "https://arxiv.org/abs/2612.35431",
       "category": "AI for Science",
       "primaryCategory": "stat.ML",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45266",
+      "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+      "authors": [
+        "Azizjon Kobilov",
+        "Peizhuo Yu",
+        "Jianglin Lan"
+      ],
+      "abstract": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic programming (GP) to generate behavior tree (BT)-based robot task plans from natural-language instructions and improve planning performance through fine-tuning. The framework integrates and automates task-plan generation, evaluation, refinement, collection of high-fitness task plans, and LLM fine-tuning for subsequent tasks. LARGE-TRE is evaluated on simulated mobile manipulation tasks of increasing complexity and compared with baseline methods. The results show that LARGE-TRE generates higher-fitness task plans within seconds, whereas the baseline methods require up to several hundred seconds. Fine-tuning the LLM enables the framework to generalize to more complex, unseen scenarios and to perform reliably under various uncertain conditions. A task plan generated by LARGE-TRE is successfully executed in a physics-based simulation, completing the assigned task.",
+      "published": "2026-12-28T17:59:54.000Z",
+      "url": "https://arxiv.org/abs/2612.45266",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
+      "source": "arXiv",
+      "status": "Preprint"
+    },
+    {
+      "id": "2612.45237",
+      "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "authors": [
+        "Peijie Wang",
+        "Ming-Liang Zhang",
+        "Yinggao Wang",
+        "Jun Cao",
+        "Zhong-Zhi Li",
+        "Pi Bu",
+        "Hongda Sun",
+        "Houwen Peng",
+        "Fei Yin",
+        "Cheng-Lin Liu"
+      ],
+      "abstract": "Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce. Existing data-generation methods focus primarily on plane geometry, while solid-geometry problem generation remains limited in both diversity and reliability. We present SolidGeoGen, a symbolic framework for generating diverse solid-geometry problems with aligned diagrams, formal representations, and verifiable reasoning traces. This design ensures high-quality, internally consistent data for both training and evaluation. Building on SolidGeoGen, we construct S$^2$Bench, a Solid-Spatial Benchmark comprising 2,000 problems across ten solid-geometry and spatial-reasoning tasks. We further build S$^2$Train, a training corpus containing 10,000 examples. Leveraging S$^2$Train, we propose VISTA, a Visual-structure-Informed and Symbolic-Trace-Assisted training framework. Extensive evaluation highlights the difficulty of S$^2$Bench: all evaluated open-source MLLMs achieve below 30% average accuracy, while even the strongest proprietary model reaches only 67.2%. VISTA substantially improves accuracy on S$^2$Bench at both 9B and 27B scales, while achieving consistent gains on external benchmarks for multimodal math reasoning and spatial intelligence. These results demonstrate that symbolic generation can provide scalable and reliable supervision for advancing complex multimodal reasoning in MLLMs.",
+      "published": "2026-12-28T17:46:59.000Z",
+      "url": "https://arxiv.org/abs/2612.45237",
+      "category": "AI for Science",
+      "primaryCategory": "cs.AI",
       "source": "arXiv",
       "status": "Preprint"
     },
@@ -1715,45 +1757,6 @@
       "abstract": "Applying physics-informed Gaussian process regression to an eigenvalue problem poses a fundamental challenge because homogeneous observations produce a trivial predictive mean and an uninformative data-fit term in the marginal likelihood. Drawing inspiration from system identification,{ we construct a covariance-based indicator that imposes both the governing differential equation and the boundary conditions via an augmented constraint operator. For a finite-dimensional analogue, we prove that the posterior covariance is non-trivial exactly when the augmented constraint matrix has a non-trivial null space, and that the resulting posterior samples inherently satisfy the boundary conditions. This algebraic property motivates a computable spectral indicator for the kernel-collocation setting. We illustrate this approach across five examples: a rational eigenvalue problem for a loaded string, and four linear problems (one- and two-dimensional Dirichlet Laplacians, a two-dimensional Darcy-type operator with a spatially varying coefficient, and a one-dimensional cantilever beam). Notably, in the two-dimensional Laplace example featuring a repeated eigenvalue, our posterior samples successfully explore distinct directions within the associated eigenspace.",
       "published": "2026-12-18T05:00:00.000Z",
       "url": "https://arxiv.org/abs/2601.06462",
-      "category": "AI for Science",
-      "primaryCategory": "cs.LG",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2601.06795",
-      "title": "GDEPO: Correctness-Guided Policy Optimization for Formal Automated Theorem Proving",
-      "authors": [
-        "Zhengqing Yan",
-        "Fan Guo",
-        "Xinyang Liu",
-        "Yi Zhang",
-        "Kang Song"
-      ],
-      "abstract": "Further training of high-performing models for formal automated theorem proving (ATP) may yield diminishing returns under existing reinforcement learning (RL) mechanisms. We show that standard Group Relative Policy Optimization (GRPO) may assign negative advantages to correct trajectories despite correctness-prioritized reward ranking, inducing local optimization signals inconsistent with correctness feedback. To further exploit the latent learning potential of a given training problem set, we propose Group Dual-Dynamic and Equal-Right Advantage Policy Optimization (GDEPO). Equal-Right Advantage (ERA) decouples correctness-based advantage sign constraints from auxiliary reward-based magnitude modulation, ensuring advantage sign consistency when the group empirical correctness rate does not exceed a predefined threshold. Dynamic Additional Sampling (DAS) and Dynamic Additional Iterations (DAI) adaptively extend trajectory exploration and utilization according to correctness feedback, respectively. With pass@32 adopted in our evaluations, GDEPO-Prover-8B improves upon the reference performance of Goedel-Prover-V2-8B, increasing the pass rate on miniF2F-test from 84.6% to 86.2% and the numbers of solved problems on MathOlympiadBench and PutnamBench from 56 to 65 and from 25 to 46, respectively. With matched training problem sets and epoch counts, GDEPO outperforms GRPO-Binary on the latter two benchmarks across five training data configurations. Comparisons under identical composite rewards further support the effectiveness of ERA, while ablation experiments support the functional complementarity of the three components. These findings suggest that improved advantage estimation and adaptive computational allocation can provide further learning opportunities within a given training problem set.",
-      "published": "2026-12-18T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2601.06795",
-      "category": "AI for Science",
-      "primaryCategory": "cs.AI",
-      "source": "arXiv",
-      "status": "Preprint"
-    },
-    {
-      "id": "2601.19552",
-      "title": "Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory",
-      "authors": [
-        "Gert Aarts",
-        "Diaa E. Habibi",
-        "Andreas Ipp",
-        "David I. M\\\"uller",
-        "Thomas R. Ranner",
-        "Lingxiao Wang",
-        "Wei Wang",
-        "Qianteng Zhu"
-      ],
-      "abstract": "We demonstrate that gauge equivariant diffusion models can accurately model the physics of non-Abelian lattice gauge theory using the Metropolis-adjusted annealed Langevin algorithm (MAALA), as exemplified by computations in two-dimensional U(2) and SU(2) gauge theories. Our network architecture is based on lattice gauge equivariant convolutional neural networks (L-CNNs), which respect local and global symmetries on the lattice. Models are trained on a single ensemble generated using a traditional Monte Carlo method. By studying Wilson loops of various size as well as the topological susceptibility, we find that the diffusion approach generalizes remarkably well to larger inverse couplings and lattice sizes with negligible loss of accuracy while retaining moderately high acceptance rates.",
-      "published": "2026-12-18T05:00:00.000Z",
-      "url": "https://arxiv.org/abs/2601.19552",
       "category": "AI for Science",
       "primaryCategory": "cs.LG",
       "source": "arXiv",
