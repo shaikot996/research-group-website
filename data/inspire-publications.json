@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T09:38:40.479Z",
+  "updatedAt": "2027-01-01T09:57:22.951Z",
   "records": [
+    {
+      "id": "3249725",
+      "title": "Why Can We Not Decouple? Obstructions to Parametric Scale Separation in Supersymmetric AdS$_5$ Vacua",
+      "authors": "Hai, Mishaal, Kamal, Ahmed Rakin",
+      "year": 2026,
+      "date": "2026-12-30",
+      "journal": null,
+      "arxiv": "2612.49191",
+      "doi": null,
+      "citations": 0,
+      "url": "https://inspirehep.net/literature/3249725"
+    },
     {
       "id": "3242934",
       "title": "We Keep, We Lose, We Gain: Scale Separation along Holographic RG Flows",
@@ -10,7 +22,7 @@
       "journal": null,
       "arxiv": "2612.22860",
       "doi": null,
-      "citations": 0,
+      "citations": 1,
       "url": "https://inspirehep.net/literature/3242934"
     },
     {
@@ -46,7 +58,7 @@
       "journal": null,
       "arxiv": "2610.30248",
       "doi": null,
-      "citations": 2,
+      "citations": 3,
       "url": "https://inspirehep.net/literature/3217980"
     },
     {
@@ -94,7 +106,7 @@
       "journal": "JHEP 06 188",
       "arxiv": "2512.19793",
       "doi": "10.1007/JHEP06(2026)188",
-      "citations": 6,
+      "citations": 7,
       "url": "https://inspirehep.net/literature/3095325"
     },
     {
