@@ -222,6 +222,23 @@ if (existsSync(path.join(out, "index.html"))) {
   if (!home.includes('src="/static-demo.js"')) errors.push("Static interactions script is missing or improperly prefixed");
   if (!home.includes('href="/people/"')) errors.push("People navigation does not point to the domain root");
 }
+const ratulPath=path.join(out,"affiliates","ratul-mahanta","index.html");
+if(!existsSync(ratulPath)){
+  errors.push("Unlisted Ratul Mahanta profile was not exported");
+}else{
+  const page=await readFile(ratulPath,"utf8");
+  if(!page.includes("Ratul Mahanta")||!page.includes("1744386"))
+    errors.push("Unlisted collaborator profile is incomplete");
+  if(!/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(page))
+    errors.push("Unlisted collaborator profile is missing noindex");
+}
+const ratulRoute="/affiliates/ratul-mahanta/";
+for(const rel of ["sitemap.xml","search-index.json","people/index.html"]){
+  const f=path.join(out,rel);
+  if(existsSync(f)&&(await readFile(f,"utf8")).includes(ratulRoute))
+    errors.push("Unlisted researcher URL leaked into "+rel);
+}
+
 if (errors.length) {
   console.error(`Pages verification failed (${errors.length} problems):`);
   for (const err of errors.slice(0, 60)) console.error(` - ${err}`);

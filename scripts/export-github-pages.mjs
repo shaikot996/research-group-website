@@ -401,7 +401,7 @@ function firstTagText(html, tag) {
 }
 
 async function writeStaticHelpers() {
-  const searchIndex = [...pages.entries()].map(([route, html]) => ({
+  const searchIndex = [...pages.entries()].filter(([route]) => route !== "/affiliates/ratul-mahanta").map(([route, html]) => ({
     route: pagePublicUrl(route),
     title: firstTagText(html, "h1") || firstTagText(html, "title") || route,
     text: stripTags(html).slice(0, 12000),
@@ -646,6 +646,8 @@ async function main() {
   await mkdir(outDir, { recursive: true });
 
   await copyStaticDirectories();
+  // Explicitly export the unlisted affiliate page: it has no discoverable inbound links.
+  queuePage("/affiliates/ratul-mahanta");
   await crawlPages();
   // Next.js serves these dynamic SEO/feed endpoints; include them in the
   // otherwise static GitHub Pages artifact at the official domain root.

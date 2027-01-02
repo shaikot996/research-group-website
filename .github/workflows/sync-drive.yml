@@ -91,6 +91,9 @@ jobs:
           echo "::error::PI/Co-PI Drive sync incomplete; keeping the previous Pages deployment."
           exit 1
 
+      - name: Sync unlisted external research collaborator from Google Docs
+        run: npm run sync:affiliate
+
       - name: Sync News and Events from Google Drive
         id: editorial_sync
         continue-on-error: true

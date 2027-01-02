@@ -1,0 +1,42 @@
+{
+  "name": "Ratul Mahanta",
+  "role": "External Research Collaborator & Undergraduate Thesis Supervisor",
+  "position": "Postdoctoral Researcher, USTC, Hefei (listed by INSPIRE; current appointment to be reconfirmed)",
+  "affiliation": "University of Science and Technology of China (USTC), Hefei, China (INSPIRE record)",
+  "email": null,
+  "website": null,
+  "inspire": "https://inspirehep.net/authors/1744386",
+  "bio": "Ratul Mahanta is a theoretical physicist whose published research spans string theory, string cosmology and compactification, conformal field theory and modular methods, and aspects of early-universe physics. INSPIRE lists postdoctoral research appointments at INFN Bologna (2021–2023), the University of Winnipeg (2024–2025), and USTC, Hefei (from 2025). He collaborates with researchers associated with the SAM Research Group, including on time-dependent flux backgrounds in type IIB supergravity. His connection to BRAC University undergraduate research includes student thesis supervision and research mentoring.",
+  "interests": [
+    "String theory and supergravity",
+    "Flux compactifications and moduli dynamics",
+    "Early-universe cosmology and string phenomenology",
+    "Conformal field theory and modular methods",
+    "String thermodynamics and related early-universe phenomena"
+  ],
+  "research": "BRAC University Research Seed Grant Initiative (RSGI), 'Time Dependent Backgrounds in String Theory and Early Universe Cosmology' (2025–2026): publicly identified as a project Co-Principal Investigator, working with Mahbubul Alam Majumdar (PI) and Ahmed Rakin Kamal (Co-PI). This role is specific to the funded project and does not imply employment by BRAC University or a formal standing PI appointment in SAM.",
+  "supervision": "Undergraduate thesis supervision and research mentoring connected with BRAC University physics students. Walid Hasan's public research page independently documents Dr Mahanta as his research-internship supervisor and an RSGI project Co-PI. Individual student names and thesis titles can be added after verification.",
+  "publicationsNote": "Research articles and preprints are sourced automatically from the verified INSPIRE author profile (ID 1744386); the website displays the INSPIRE-indexed list and links to individual literature records.",
+  "sources": [
+    {
+      "label": "INSPIRE author record",
+      "url": "https://inspirehep.net/authors/1744386"
+    },
+    {
+      "label": "SAM funded project record",
+      "url": "https://sam.cse.bracu.ac.bd/projects/time-dependent-compactification/"
+    },
+    {
+      "label": "Walid Hasan research page",
+      "url": "https://hasan-walid.github.io/research/"
+    },
+    {
+      "label": "USTC preprints listing",
+      "url": "https://pcft.ustc.edu.cn/PCFT_English/2025/list.htm"
+    },
+    {
+      "label": "ICTP Physics for Bangladesh mentorship",
+      "url": "https://physicsforbangladesh.org/internships/2025-online-summer-internship/"
+    }
+  ]
+}
