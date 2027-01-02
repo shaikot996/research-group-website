@@ -29,7 +29,8 @@ assert.ok(ahmedProfile.includes("Researcher") && ahmedProfile.includes("On Leave
 const walidProfile = await (await get("/people/walid-hasan")).text();
 assert.ok(walidProfile.includes("Research Assistant") && walidProfile.includes("Walid Hasan"), "Research Assistant bootstrap profile missing");
 assert.ok((await (await get("/search?q=Shaikot")).text()).includes("Md Shaikot Jahan Shuvo"));
-assert.ok((await (await get("/publications?year=2025")).text()).includes("Perturbative Kähler"));
+// INSPIRE uses the journal publication year (2026), not the 2025 arXiv preprint year.
+assert.ok((await (await get("/publications?year=2026")).text()).includes("Perturbative Kähler"));
 await get("/publications?year=invalid");
 assert.ok((await (await get("/contact")).text()).includes("mailto:majumdar@bracu.ac.bd"));
 const news = await (await get("/news-events")).text();
